@@ -6748,7 +6748,7 @@
 "extra": {
 "github": "",
 "stars": 0,
-"comments": 5
+"comments": 7
 }
 },
 "paper-2611.17321": {
@@ -7832,7 +7832,7 @@
 "alt_url": "https://arxiv.org/abs/2611.21056",
 "date": "2026-11-26",
 "summary": "Recent self-improving coding agents have achieved strong benchmark performance by iteratively modifying their own executable implementations.",
-"score": 4,
+"score": 5,
 "extra": {
 "github": "",
 "stars": 0,
@@ -10232,11 +10232,11 @@
 "alt_url": "https://arxiv.org/abs/2611.27112",
 "date": "2026-11-27",
 "summary": "Teams put a one-page rules file in a repository and call it a control on coding agents. A registered study found agents rarely look up a repository's contribution rules. I asked the security question: what does a rules file do at a boundary, against a gate?",
-"score": 0,
+"score": 1,
 "extra": {
 "github": "",
 "stars": 0,
-"comments": 2
+"comments": 3
 }
 },
 "paper-2611.27193": {
@@ -10744,7 +10744,7 @@
 "alt_url": "https://arxiv.org/abs/2611.28849",
 "date": "2026-11-27",
 "summary": "When visual context makes an ordinary request unsafe to answer as asked, a blanket refusal may leave the user's need unresolved.",
-"score": 2,
+"score": 3,
 "extra": {
 "github": "",
 "stars": 0,
@@ -10859,7 +10859,7 @@
 "score": 0,
 "extra": {
 "github": "https://github.com/ToghrulAbbasov19/look-back",
-"stars": 9,
+"stars": 11,
 "comments": 2
 }
 },
@@ -11064,7 +11064,7 @@
 "alt_url": "https://arxiv.org/abs/2611.29969",
 "date": "2026-11-26",
 "summary": "Situated 3D reasoning requires embodied agents to interpret objects, scene geometry, and viewpoint dependent spatial relations.",
-"score": 1,
+"score": 2,
 "extra": {
 "github": "https://github.com/xiaoqian-UQ/CARE-3D",
 "stars": 2,
@@ -11352,11 +11352,11 @@
 "alt_url": "https://arxiv.org/abs/2611.30494",
 "date": "2026-11-27",
 "summary": "As large language models (LLMs) are used in more and more new tasks, context engineering becomes a fundamental method to efficiently steer LLMs by constructing instruction prompts or metadata without intensive training.",
-"score": 4,
+"score": 6,
 "extra": {
 "github": "https://github.com/costa-nus/LCEBench",
 "stars": 3,
-"comments": 2
+"comments": 5
 }
 },
 "paper-2611.30495": {
@@ -11512,7 +11512,7 @@
 "alt_url": "https://arxiv.org/abs/2611.30723",
 "date": "2026-11-27",
 "summary": "Speech language models (LMs) generate speech as sequences of discrete tokens. Their tokenizer must therefore preserve both acoustic detail and linguistic content at a low bitrate.",
-"score": 1,
+"score": 2,
 "extra": {
 "github": "",
 "stars": 0,
@@ -11579,7 +11579,7 @@
 "score": 73,
 "extra": {
 "github": "https://github.com/OneBoxCream/DyLoMo-DiT",
-"stars": 49,
+"stars": 56,
 "comments": 5
 }
 },
@@ -11672,7 +11672,7 @@
 "alt_url": "https://arxiv.org/abs/2611.30965",
 "date": "2026-11-26",
 "summary": "Large language models (LLMs) that continue improving after deployment (e.g., recursive self-improvement) offer a promising path toward general intelligence.",
-"score": 14,
+"score": 16,
 "extra": {
 "github": "https://github.com/uanu2002/TT-RSI",
 "stars": 1,
@@ -12088,10 +12088,10 @@
 "alt_url": "https://arxiv.org/abs/2611.31619",
 "date": "2026-11-27",
 "summary": "A foundation model for time series is pretrained once and then asked to forecast series it has never seen, so the evidence for it is its score on held-out datasets.",
-"score": 57,
+"score": 59,
 "extra": {
 "github": "https://github.com/therealram18/vernier",
-"stars": 10,
+"stars": 11,
 "comments": 5
 }
 },
@@ -12187,7 +12187,7 @@
 "score": 2,
 "extra": {
 "github": "https://github.com/KAIST-VICLab/PanBase",
-"stars": 4,
+"stars": 5,
 "comments": 2
 }
 },
@@ -12280,7 +12280,7 @@
 "alt_url": "https://arxiv.org/abs/2611.32238",
 "date": "2026-11-27",
 "summary": "Agent-orchestrated robot systems combine the general reasoning capability of multimodal agents with the precise physical control of learned visuomotor policies.",
-"score": 7,
+"score": 8,
 "extra": {
 "github": "",
 "stars": 0,
@@ -12600,11 +12600,11 @@
 "alt_url": "https://arxiv.org/abs/2611.32993",
 "date": "2026-11-27",
 "summary": "Structured clinical decisions from volumetric computed tomography (CT) require anatomically grounded predictions and calibrated confidence estimates.",
-"score": 1,
+"score": 2,
 "extra": {
 "github": "https://github.com/juntaoJianggavin/Radev",
 "stars": 11,
-"comments": 2
+"comments": 3
 }
 },
 "paper-2611.33010": {
@@ -12648,10 +12648,10 @@
 "alt_url": "https://arxiv.org/abs/2611.33093",
 "date": "2026-11-26",
 "summary": "A language-model decoder carries state between decoding steps, and in hardware a wrong state update can leave the current token correct and corrupt the output several tokens later, so a design can pass output tests and still be wrong.",
-"score": 4,
+"score": 5,
 "extra": {
 "github": "https://github.com/frontiereval/AIChipBench",
-"stars": 3,
+"stars": 5,
 "comments": 2
 }
 },
@@ -12664,7 +12664,7 @@
 "alt_url": "https://arxiv.org/abs/2611.33143",
 "date": "2026-11-26",
 "summary": "Embodied spatial intelligence requires agents to gather information through exploration and interaction, then use it to reason and act. Existing benchmarks insufficiently distinguish correct outcomes from completion of these task requirements.",
-"score": 15,
+"score": 16,
 "extra": {
 "github": "https://github.com/rxjfighting/ROAM-Bench",
 "stars": 22,
@@ -12731,7 +12731,7 @@
 "score": 22,
 "extra": {
 "github": "https://github.com/showlab/Play2Evolve",
-"stars": 12,
+"stars": 13,
 "comments": 4
 }
 },
@@ -12744,10 +12744,10 @@
 "alt_url": "https://arxiv.org/abs/2611.33579",
 "date": "2026-11-26",
 "summary": "A growing body of recent work addresses the retargeting of human hand-object demonstrations to robotic hands.",
-"score": 4,
+"score": 5,
 "extra": {
 "github": "https://github.com/wongyun-yu/DexEngine",
-"stars": 7,
+"stars": 8,
 "comments": 2
 }
 },
@@ -12763,7 +12763,7 @@
 "score": 15,
 "extra": {
 "github": "https://github.com/dslisleedh/HiGLR",
-"stars": 8,
+"stars": 9,
 "comments": 3
 }
 },
@@ -12780,7 +12780,7 @@
 "extra": {
 "github": "https://github.com/AIGeeksGroup/3DCoCav3",
 "stars": 0,
-"comments": 2
+"comments": 3
 }
 },
 "paper-2611.33885": {
@@ -12792,7 +12792,7 @@
 "alt_url": "https://arxiv.org/abs/2611.33885",
 "date": "2026-11-27",
 "summary": "3D layout-controlled image editing gives users explicit control over object placement and camera viewpoint. In a sequence of edits, however, the latest image can lose the appearance of an object when it is occluded or leaves view.",
-"score": 0,
+"score": 4,
 "extra": {
 "github": "",
 "stars": 0,
@@ -12811,8 +12811,8 @@
 "score": 2,
 "extra": {
 "github": "https://github.com/alimohammadiamirhossein/selective-image-analogy",
-"stars": 2,
-"comments": 2
+"stars": 3,
+"comments": 3
 }
 },
 "paper-2611.33915": {
@@ -12824,10 +12824,10 @@
 "alt_url": "https://arxiv.org/abs/2611.33915",
 "date": "2026-11-26",
 "summary": "General-purpose multimodal foundation models enable robots to adapt during deployment from observations and execution feedback, without task-specific demonstrations or training. However, the robot retains what it learns only in the model's working context.",
-"score": 12,
+"score": 13,
 "extra": {
 "github": "https://github.com/ZeyangGuan/SEEK-Agentic-Robot-Manipulation",
-"stars": 9,
+"stars": 10,
 "comments": 2
 }
 },
@@ -12856,10 +12856,10 @@
 "alt_url": "https://arxiv.org/abs/2611.33925",
 "date": "2026-11-26",
 "summary": "Robot world models are increasingly used to evaluate and plan policies, yet robot training data are dominated by successful demonstrations.",
-"score": 13,
+"score": 14,
 "extra": {
 "github": "https://github.com/aim-uofa/WorldReforge",
-"stars": 13,
+"stars": 14,
 "comments": 3
 }
 },
@@ -12872,11 +12872,11 @@
 "alt_url": "https://arxiv.org/abs/2611.34051",
 "date": "2026-11-27",
 "summary": "Linear attention offers an efficient solution for long-sequence modeling via linear complexity and fixed-size recurrent states.",
-"score": 128,
+"score": 135,
 "extra": {
 "github": "",
 "stars": 0,
-"comments": 3
+"comments": 4
 }
 },
 "paper-2611.34064": {
@@ -12920,7 +12920,7 @@
 "alt_url": "https://arxiv.org/abs/2611.34128",
 "date": "2026-11-26",
 "summary": "Accurate 3D surface reconstruction from unposed images remains a fundamental challenge in computer vision. Recent feed-forward pointmap methods eliminate the need for camera poses but inherently produce discrete, sparse representations.",
-"score": 17,
+"score": 18,
 "extra": {
 "github": "https://github.com/vLAR-group/FoundSurface",
 "stars": 6,
@@ -12936,10 +12936,10 @@
 "alt_url": "https://arxiv.org/abs/2611.34147",
 "date": "2026-11-26",
 "summary": "Agent harnesses today manage context on the model's behalf: when the window fills, the harness triggers a compaction that summarizes the history.",
-"score": 11,
+"score": 13,
 "extra": {
 "github": "https://github.com/nvidia-nemo/labs-OO-Agents",
-"stars": 2339,
+"stars": 2347,
 "comments": 4
 }
 },
@@ -12952,11 +12952,11 @@
 "alt_url": "https://arxiv.org/abs/2611.34232",
 "date": "2026-11-27",
 "summary": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions.",
-"score": 104,
+"score": 114,
 "extra": {
 "github": "https://github.com/OS-Copilot/OS-Omni",
-"stars": 102,
-"comments": 3
+"stars": 108,
+"comments": 4
 }
 },
 "paper-2611.34237": {
@@ -12971,7 +12971,7 @@
 "score": 58,
 "extra": {
 "github": "https://github.com/Kling-Keye/VibeVideoAgent",
-"stars": 12,
+"stars": 16,
 "comments": 5
 }
 },
@@ -12984,10 +12984,10 @@
 "alt_url": "https://arxiv.org/abs/2611.34290",
 "date": "2026-11-27",
 "summary": "Modern video foundation models generate high-quality short clips, but preserving long-video consistency and correctly depicting event-driven state changes remain challenging.",
-"score": 27,
+"score": 28,
 "extra": {
 "github": "https://github.com/ghost233lism/StateWeaver",
-"stars": 46,
+"stars": 51,
 "comments": 2
 }
 },
@@ -13051,7 +13051,7 @@
 "score": 28,
 "extra": {
 "github": "https://github.com/mossbee/DocSEAM",
-"stars": 21,
+"stars": 23,
 "comments": 4
 }
 },
@@ -13064,10 +13064,10 @@
 "alt_url": "https://arxiv.org/abs/2611.34457",
 "date": "2026-11-27",
 "summary": "Recent video generators produce realistic videos, yet controlling how scenes unfold remains challenging. Structural proxies, such as animated 3D blockouts, guide generation by specifying scene layout, motion, camera behavior, and event order.",
-"score": 36,
+"score": 37,
 "extra": {
 "github": "https://github.com/2kxx/ProxyGenBench",
-"stars": 7,
+"stars": 9,
 "comments": 3
 }
 },
@@ -13083,7 +13083,7 @@
 "score": 20,
 "extra": {
 "github": "https://github.com/YurunChen/EgoUseBench",
-"stars": 34,
+"stars": 39,
 "comments": 2
 }
 },
@@ -13096,10 +13096,10 @@
 "alt_url": "https://arxiv.org/abs/2611.34575",
 "date": "2026-11-26",
 "summary": "Establishing effective scaling laws for medical multimodal large language models (MLLMs) remains a persistent and fundamental challenge.",
-"score": 81,
+"score": 83,
 "extra": {
 "github": "https://github.com/Sage-Med/Sage-Med-Preview",
-"stars": 27,
+"stars": 29,
 "comments": 2
 }
 },
@@ -13131,7 +13131,7 @@
 "score": 10,
 "extra": {
 "github": "https://github.com/kaiknower/RoboEvo2",
-"stars": 5,
+"stars": 6,
 "comments": 2
 }
 },
@@ -13144,10 +13144,10 @@
 "alt_url": "https://arxiv.org/abs/2611.34693",
 "date": "2026-11-27",
 "summary": "Interactive world models must generate video continuously while responding promptly to user actions.",
-"score": 19,
+"score": 22,
 "extra": {
 "github": "https://github.com/showlab/ShowNow",
-"stars": 9,
+"stars": 10,
 "comments": 3
 }
 },
@@ -13240,7 +13240,7 @@
 "alt_url": "https://arxiv.org/abs/2611.34811",
 "date": "2026-11-26",
 "summary": "World-action models jointly predict future observations and actions, yet visual corruption can disrupt the resulting policies.",
-"score": 22,
+"score": 23,
 "extra": {
 "github": "https://github.com/iPPLab/HOG-WAM",
 "stars": 6,
@@ -13256,7 +13256,7 @@
 "alt_url": "https://arxiv.org/abs/2611.34813",
 "date": "2026-11-27",
 "summary": "Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out?",
-"score": 59,
+"score": 63,
 "extra": {
 "github": "",
 "stars": 0,
@@ -13272,10 +13272,10 @@
 "alt_url": "https://arxiv.org/abs/2611.34849",
 "date": "2026-11-26",
 "summary": "Real-to-simulation transfer, which builds simulations from real-world observations, has long been studied in research and industry.",
-"score": 16,
+"score": 18,
 "extra": {
 "github": "https://github.com/Real2SimHub/Real2SimLab",
-"stars": 34,
+"stars": 35,
 "comments": 3
 }
 },
@@ -13288,10 +13288,10 @@
 "alt_url": "https://arxiv.org/abs/2611.34852",
 "date": "2026-11-27",
 "summary": "Deep research agents gather information from multiple sources and synthesize it into reports on complex, open-ended questions.",
-"score": 17,
+"score": 18,
 "extra": {
 "github": "https://github.com/ZJU-REAL/DRBenchPro",
-"stars": 21,
+"stars": 22,
 "comments": 2
 }
 },
@@ -13304,10 +13304,10 @@
 "alt_url": "https://arxiv.org/abs/2611.34907",
 "date": "2026-11-26",
 "summary": "Real-time autoregressive video generators stream minutes of video and accept new prompts on the fly, but struggle to keep people, objects, and places consistent over a long interactive story.",
-"score": 19,
+"score": 26,
 "extra": {
 "github": "https://github.com/NVlabs/LongLive",
-"stars": 2931,
+"stars": 2939,
 "comments": 2
 }
 },
@@ -13323,7 +13323,7 @@
 "score": 3,
 "extra": {
 "github": "https://github.com/MeiGen-AI/LiveVAE",
-"stars": 18,
+"stars": 21,
 "comments": 2
 }
 },
@@ -13336,10 +13336,10 @@
 "alt_url": "https://arxiv.org/abs/2611.34923",
 "date": "2026-11-26",
 "summary": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency.",
-"score": 74,
+"score": 76,
 "extra": {
 "github": "https://github.com/hustvl/MoLT",
-"stars": 97,
+"stars": 114,
 "comments": 2
 }
 },
@@ -13352,10 +13352,10 @@
 "alt_url": "https://arxiv.org/abs/2611.34929",
 "date": "2026-11-26",
 "summary": "Diffusion models have shown strong potential for image matting by transferring generative priors learned from large-scale pretraining.",
-"score": 20,
+"score": 21,
 "extra": {
 "github": "https://github.com/White-YC/pixelmatte",
-"stars": 32,
+"stars": 58,
 "comments": 4
 }
 },
@@ -13371,7 +13371,7 @@
 "score": 1,
 "extra": {
 "github": "https://github.com/royorel/MEMO",
-"stars": 6,
+"stars": 9,
 "comments": 2
 }
 },
@@ -13384,10 +13384,10 @@
 "alt_url": "https://arxiv.org/abs/2611.34941",
 "date": "2026-11-26",
 "summary": "Image editing models can follow a wide range of instructions, but video editing models still lag behind, limited in part by the difficulty of collecting paired source and edited videos.",
-"score": 46,
+"score": 47,
 "extra": {
 "github": "https://github.com/HorizonWind2004/i2v-transfer",
-"stars": 45,
+"stars": 50,
 "comments": 3
 }
 }
