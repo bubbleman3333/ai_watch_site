@@ -10232,11 +10232,11 @@
 "alt_url": "https://arxiv.org/abs/2611.27112",
 "date": "2026-11-27",
 "summary": "Teams put a one-page rules file in a repository and call it a control on coding agents. A registered study found agents rarely look up a repository's contribution rules. I asked the security question: what does a rules file do at a boundary, against a gate?",
-"score": 1,
+"score": 3,
 "extra": {
 "github": "",
 "stars": 0,
-"comments": 3
+"comments": 4
 }
 },
 "paper-2611.27193": {
@@ -10744,7 +10744,7 @@
 "alt_url": "https://arxiv.org/abs/2611.28849",
 "date": "2026-11-27",
 "summary": "When visual context makes an ordinary request unsafe to answer as asked, a blanket refusal may leave the user's need unresolved.",
-"score": 3,
+"score": 4,
 "extra": {
 "github": "",
 "stars": 0,
@@ -11128,7 +11128,7 @@
 "alt_url": "https://arxiv.org/abs/2611.30025",
 "date": "2026-11-27",
 "summary": "Conventional artificial neurons separate spatial feature aggregation from continuous physical time, limiting their ability to model irregular observations.",
-"score": 1,
+"score": 2,
 "extra": {
 "github": "https://github.com/yumakemore/DAWIN",
 "stars": 2,
@@ -11320,11 +11320,11 @@
 "alt_url": "https://arxiv.org/abs/2611.30483",
 "date": "2026-11-27",
 "summary": "AI agents now run statements against production databases, and several of the incidents that followed deleted production data, which came back only through backups or the provider's help.",
-"score": 4,
+"score": 6,
 "extra": {
 "github": "https://github.com/libredb/agent-blast-radius",
 "stars": 2,
-"comments": 4
+"comments": 8
 }
 },
 "paper-2611.30488": {
@@ -11352,11 +11352,11 @@
 "alt_url": "https://arxiv.org/abs/2611.30494",
 "date": "2026-11-27",
 "summary": "As large language models (LLMs) are used in more and more new tasks, context engineering becomes a fundamental method to efficiently steer LLMs by constructing instruction prompts or metadata without intensive training.",
-"score": 6,
+"score": 10,
 "extra": {
 "github": "https://github.com/costa-nus/LCEBench",
 "stars": 3,
-"comments": 5
+"comments": 7
 }
 },
 "paper-2611.30495": {
@@ -11832,7 +11832,7 @@
 "alt_url": "https://arxiv.org/abs/2611.31155",
 "date": "2026-11-27",
 "summary": "A publicly available dataset of 62029 rank-23 schemes for 3times3 matrix multiplication is presented. Every scheme in it has its own rank pattern, an invariant formed by the ranks of the factor matrices of a scheme, so all schemes are pairwise inequivalent.",
-"score": 0,
+"score": 1,
 "extra": {
 "github": "https://github.com/dronperminov/rank23_3x3_dataset",
 "stars": 0,
@@ -12040,7 +12040,7 @@
 "alt_url": "https://arxiv.org/abs/2611.31491",
 "date": "2026-11-27",
 "summary": "Spatial arbitrage pricing theory (S-APT) extends factor models to allow returns to spill over between connected firms, beyond what common risk factors explain.",
-"score": 1,
+"score": 2,
 "extra": {
 "github": "https://github.com/marcusinthesky/free-foundations",
 "stars": 0,
@@ -12056,10 +12056,10 @@
 "alt_url": "https://arxiv.org/abs/2611.31516",
 "date": "2026-11-27",
 "summary": "Initialization-free bundle adjustment (InitFree BA) aims to jointly recover camera poses and scene structure without requiring an initial global estimate.",
-"score": 0,
+"score": 1,
 "extra": {
 "github": "https://github.com/simonwebertum/initfree-sfm",
-"stars": 3,
+"stars": 4,
 "comments": 2
 }
 },
@@ -12088,7 +12088,7 @@
 "alt_url": "https://arxiv.org/abs/2611.31619",
 "date": "2026-11-27",
 "summary": "A foundation model for time series is pretrained once and then asked to forecast series it has never seen, so the evidence for it is its score on held-out datasets.",
-"score": 59,
+"score": 60,
 "extra": {
 "github": "https://github.com/therealram18/vernier",
 "stars": 11,
@@ -12600,11 +12600,11 @@
 "alt_url": "https://arxiv.org/abs/2611.32993",
 "date": "2026-11-27",
 "summary": "Structured clinical decisions from volumetric computed tomography (CT) require anatomically grounded predictions and calibrated confidence estimates.",
-"score": 2,
+"score": 3,
 "extra": {
 "github": "https://github.com/juntaoJianggavin/Radev",
-"stars": 11,
-"comments": 3
+"stars": 12,
+"comments": 4
 }
 },
 "paper-2611.33010": {
@@ -12872,7 +12872,7 @@
 "alt_url": "https://arxiv.org/abs/2611.34051",
 "date": "2026-11-27",
 "summary": "Linear attention offers an efficient solution for long-sequence modeling via linear complexity and fixed-size recurrent states.",
-"score": 135,
+"score": 140,
 "extra": {
 "github": "",
 "stars": 0,
@@ -12952,10 +12952,10 @@
 "alt_url": "https://arxiv.org/abs/2611.34232",
 "date": "2026-11-27",
 "summary": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions.",
-"score": 114,
+"score": 116,
 "extra": {
 "github": "https://github.com/OS-Copilot/OS-Omni",
-"stars": 108,
+"stars": 114,
 "comments": 4
 }
 },
@@ -12984,10 +12984,10 @@
 "alt_url": "https://arxiv.org/abs/2611.34290",
 "date": "2026-11-27",
 "summary": "Modern video foundation models generate high-quality short clips, but preserving long-video consistency and correctly depicting event-driven state changes remain challenging.",
-"score": 28,
+"score": 29,
 "extra": {
 "github": "https://github.com/ghost233lism/StateWeaver",
-"stars": 51,
+"stars": 63,
 "comments": 2
 }
 },
@@ -13144,7 +13144,7 @@
 "alt_url": "https://arxiv.org/abs/2611.34693",
 "date": "2026-11-27",
 "summary": "Interactive world models must generate video continuously while responding promptly to user actions.",
-"score": 22,
+"score": 24,
 "extra": {
 "github": "https://github.com/showlab/ShowNow",
 "stars": 10,
@@ -13163,7 +13163,7 @@
 "score": 2,
 "extra": {
 "github": "https://github.com/yunncheng/ReMoT",
-"stars": 1,
+"stars": 2,
 "comments": 2
 }
 },
@@ -13224,7 +13224,7 @@
 "alt_url": "https://arxiv.org/abs/2611.34782",
 "date": "2026-11-27",
 "summary": "Pretrained visual representations accelerate generative learning by abstracting away appearance and spatial detail. Yet the same abstraction makes the return to pixels far harder, shifting much of the burden onto a larger decoder.",
-"score": 2,
+"score": 5,
 "extra": {
 "github": "",
 "stars": 0,
@@ -13256,11 +13256,11 @@
 "alt_url": "https://arxiv.org/abs/2611.34813",
 "date": "2026-11-27",
 "summary": "Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out?",
-"score": 63,
+"score": 71,
 "extra": {
 "github": "",
 "stars": 0,
-"comments": 5
+"comments": 6
 }
 },
 "paper-2611.34849": {
@@ -13288,11 +13288,11 @@
 "alt_url": "https://arxiv.org/abs/2611.34852",
 "date": "2026-11-27",
 "summary": "Deep research agents gather information from multiple sources and synthesize it into reports on complex, open-ended questions.",
-"score": 18,
+"score": 21,
 "extra": {
 "github": "https://github.com/ZJU-REAL/DRBenchPro",
 "stars": 22,
-"comments": 2
+"comments": 3
 }
 },
 "paper-2611.34907": {

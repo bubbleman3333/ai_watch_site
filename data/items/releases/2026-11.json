@@ -121,7 +121,7 @@
 "publisher": "Ai2",
 "jp": false,
 "task": "",
-"downloads": 365,
+"downloads": 371,
 "lang": "en"
 }
 },
@@ -139,7 +139,7 @@
 "publisher": "Ai2",
 "jp": false,
 "task": "",
-"downloads": 22,
+"downloads": 23,
 "lang": "en"
 }
 },
@@ -313,13 +313,13 @@
 "url": "https://huggingface.co/apple/DepthPro2-coreml",
 "date": "2026-11-09",
 "summary": "",
-"score": 17,
+"score": 18,
 "extra": {
 "org": "apple",
 "publisher": "Apple",
 "jp": false,
 "task": "depth-estimation",
-"downloads": 716,
+"downloads": 764,
 "lang": "en"
 }
 },
@@ -337,7 +337,7 @@
 "publisher": "Apple",
 "jp": false,
 "task": "depth-estimation",
-"downloads": 1268,
+"downloads": 1338,
 "lang": "en"
 }
 },
@@ -349,7 +349,7 @@
 "url": "https://huggingface.co/apple/FastFrames-L",
 "date": "2026-11-16",
 "summary": "",
-"score": 708,
+"score": 713,
 "extra": {
 "org": "apple",
 "publisher": "Apple",
@@ -385,13 +385,13 @@
 "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
 "date": "2026-11-23",
 "summary": "",
-"score": 431,
+"score": 471,
 "extra": {
 "org": "baidu",
 "publisher": "Baidu",
 "jp": false,
 "task": "text-generation",
-"downloads": 3585,
+"downloads": 4711,
 "lang": "en"
 }
 },
@@ -403,13 +403,13 @@
 "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview-BF16",
 "date": "2026-11-23",
 "summary": "",
-"score": 26,
+"score": 28,
 "extra": {
 "org": "baidu",
 "publisher": "Baidu",
 "jp": false,
 "task": "text-generation",
-"downloads": 989,
+"downloads": 1147,
 "lang": "en"
 }
 },
@@ -421,13 +421,13 @@
 "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview-FP8",
 "date": "2026-11-23",
 "summary": "",
-"score": 31,
+"score": 33,
 "extra": {
 "org": "baidu",
 "publisher": "Baidu",
 "jp": false,
 "task": "text-generation",
-"downloads": 953,
+"downloads": 1112,
 "lang": "en"
 }
 },
@@ -457,13 +457,13 @@
 "url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B",
 "date": "2026-11-18",
 "summary": "",
-"score": 408,
+"score": 409,
 "extra": {
 "org": "microsoft",
 "publisher": "Microsoft",
 "jp": false,
 "task": "text-generation",
-"downloads": 7486,
+"downloads": 7944,
 "lang": "en"
 }
 },
@@ -481,7 +481,61 @@
 "publisher": "Microsoft",
 "jp": false,
 "task": "text-generation",
-"downloads": 240,
+"downloads": 246,
+"lang": "en"
+}
+},
+"release-microsoft__CogACT2-LIBERO": {
+"id": "release-microsoft__CogACT2-LIBERO",
+"source": "releases",
+"kind": "release",
+"title": "microsoft/CogACT2-LIBERO",
+"url": "https://huggingface.co/microsoft/CogACT2-LIBERO",
+"date": "2026-11-26",
+"summary": "",
+"score": 0,
+"extra": {
+"org": "microsoft",
+"publisher": "Microsoft",
+"jp": false,
+"task": "",
+"downloads": 26,
+"lang": "en"
+}
+},
+"release-microsoft__CogACT2-RoboTwin-Clean": {
+"id": "release-microsoft__CogACT2-RoboTwin-Clean",
+"source": "releases",
+"kind": "release",
+"title": "microsoft/CogACT2-RoboTwin-Clean",
+"url": "https://huggingface.co/microsoft/CogACT2-RoboTwin-Clean",
+"date": "2026-11-26",
+"summary": "",
+"score": 0,
+"extra": {
+"org": "microsoft",
+"publisher": "Microsoft",
+"jp": false,
+"task": "",
+"downloads": 10,
+"lang": "en"
+}
+},
+"release-microsoft__CogACT2-RoboTwin-CleanRandom": {
+"id": "release-microsoft__CogACT2-RoboTwin-CleanRandom",
+"source": "releases",
+"kind": "release",
+"title": "microsoft/CogACT2-RoboTwin-CleanRandom",
+"url": "https://huggingface.co/microsoft/CogACT2-RoboTwin-CleanRandom",
+"date": "2026-11-26",
+"summary": "",
+"score": 0,
+"extra": {
+"org": "microsoft",
+"publisher": "Microsoft",
+"jp": false,
+"task": "",
+"downloads": 11,
 "lang": "en"
 }
 },
@@ -517,7 +571,7 @@
 "publisher": "NVIDIA",
 "jp": false,
 "task": "",
-"downloads": 303,
+"downloads": 350,
 "lang": "en"
 }
 },
@@ -535,7 +589,7 @@
 "publisher": "NVIDIA",
 "jp": false,
 "task": "",
-"downloads": 222,
+"downloads": 261,
 "lang": "en"
 }
 },
@@ -547,13 +601,13 @@
 "url": "https://huggingface.co/nvidia/Kimi-K3.1-Pro-NVFP4",
 "date": "2026-11-11",
 "summary": "",
-"score": 32,
+"score": 33,
 "extra": {
 "org": "nvidia",
 "publisher": "NVIDIA",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 3158,
+"downloads": 3199,
 "lang": "en"
 }
 },
@@ -571,7 +625,7 @@
 "publisher": "NVIDIA",
 "jp": false,
 "task": "text-generation",
-"downloads": 840,
+"downloads": 1007,
 "lang": "en"
 }
 },
@@ -607,7 +661,7 @@
 "publisher": "NVIDIA",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 291,
+"downloads": 324,
 "lang": "en"
 }
 },
@@ -619,13 +673,13 @@
 "url": "https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-BF16",
 "date": "2026-11-13",
 "summary": "",
-"score": 8,
+"score": 9,
 "extra": {
 "org": "nvidia",
 "publisher": "NVIDIA",
 "jp": false,
 "task": "text-ranking",
-"downloads": 1675,
+"downloads": 1815,
 "lang": "en"
 }
 },
@@ -643,7 +697,7 @@
 "publisher": "NVIDIA",
 "jp": false,
 "task": "text-generation",
-"downloads": 570,
+"downloads": 598,
 "lang": "en"
 }
 },
@@ -661,7 +715,7 @@
 "publisher": "NVIDIA",
 "jp": false,
 "task": "text-generation",
-"downloads": 571,
+"downloads": 602,
 "lang": "en"
 }
 },
@@ -679,7 +733,7 @@
 "publisher": "NVIDIA",
 "jp": false,
 "task": "text-generation",
-"downloads": 625,
+"downloads": 711,
 "lang": "en"
 }
 },
@@ -697,7 +751,7 @@
 "publisher": "NVIDIA",
 "jp": false,
 "task": "text-generation",
-"downloads": 607,
+"downloads": 634,
 "lang": "en"
 }
 },
@@ -715,7 +769,7 @@
 "publisher": "NVIDIA",
 "jp": false,
 "task": "text-generation",
-"downloads": 616,
+"downloads": 646,
 "lang": "en"
 }
 },
@@ -733,7 +787,7 @@
 "publisher": "NVIDIA",
 "jp": false,
 "task": "text-generation",
-"downloads": 621,
+"downloads": 649,
 "lang": "en"
 }
 },
@@ -751,7 +805,7 @@
 "publisher": "NVIDIA",
 "jp": false,
 "task": "text-generation",
-"downloads": 671,
+"downloads": 749,
 "lang": "en"
 }
 },
@@ -769,7 +823,7 @@
 "publisher": "NVIDIA",
 "jp": false,
 "task": "text-generation",
-"downloads": 809,
+"downloads": 853,
 "lang": "en"
 }
 },
@@ -787,7 +841,7 @@
 "publisher": "NVIDIA",
 "jp": false,
 "task": "text-generation",
-"downloads": 1136,
+"downloads": 1225,
 "lang": "en"
 }
 },
@@ -805,7 +859,7 @@
 "publisher": "NVIDIA",
 "jp": false,
 "task": "text-generation",
-"downloads": 775,
+"downloads": 799,
 "lang": "en"
 }
 },
@@ -823,7 +877,7 @@
 "publisher": "NVIDIA",
 "jp": false,
 "task": "text-generation",
-"downloads": 987,
+"downloads": 1046,
 "lang": "en"
 }
 },
@@ -835,13 +889,13 @@
 "url": "https://huggingface.co/nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft",
 "date": "2026-11-11",
 "summary": "",
-"score": 285,
+"score": 286,
 "extra": {
 "org": "nvidia",
 "publisher": "NVIDIA",
 "jp": false,
 "task": "text-generation",
-"downloads": 2744,
+"downloads": 2822,
 "lang": "en"
 }
 },
@@ -895,7 +949,7 @@
 "publisher": "SB Intuitions",
 "jp": true,
 "task": "token-classification",
-"downloads": 26,
+"downloads": 30,
 "lang": "ja"
 }
 },
@@ -913,7 +967,7 @@
 "publisher": "SB Intuitions",
 "jp": true,
 "task": "token-classification",
-"downloads": 32,
+"downloads": 39,
 "lang": "ja"
 }
 },
@@ -931,7 +985,7 @@
 "publisher": "SB Intuitions",
 "jp": true,
 "task": "token-classification",
-"downloads": 48,
+"downloads": 56,
 "lang": "ja"
 }
 },
@@ -949,7 +1003,7 @@
 "publisher": "SB Intuitions",
 "jp": true,
 "task": "token-classification",
-"downloads": 22,
+"downloads": 24,
 "lang": "ja"
 }
 },
@@ -1003,7 +1057,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 1555,
+"downloads": 1633,
 "lang": "en"
 }
 },
@@ -1021,7 +1075,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 1303,
+"downloads": 1362,
 "lang": "en"
 }
 },
@@ -1087,13 +1141,13 @@
 "url": "https://huggingface.co/tencent/OmniEVIE-4B",
 "date": "2026-11-24",
 "summary": "",
-"score": 31,
+"score": 66,
 "extra": {
 "org": "tencent",
 "publisher": "Tencent",
 "jp": false,
 "task": "feature-extraction",
-"downloads": 861,
+"downloads": 975,
 "lang": "en"
 }
 },
@@ -1129,7 +1183,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 1658,
+"downloads": 1926,
 "lang": "en"
 }
 },
@@ -1147,7 +1201,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 485,
+"downloads": 565,
 "lang": "en"
 }
 },
@@ -1165,7 +1219,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 1470,
+"downloads": 2033,
 "lang": "en"
 }
 },
@@ -1183,7 +1237,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 1096,
+"downloads": 1297,
 "lang": "en"
 }
 },
@@ -1201,7 +1255,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 1037,
+"downloads": 1247,
 "lang": "en"
 }
 },
@@ -1219,7 +1273,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 453,
+"downloads": 518,
 "lang": "en"
 }
 },
@@ -1237,7 +1291,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 1541,
+"downloads": 2689,
 "lang": "en"
 }
 },
@@ -1255,7 +1309,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 1205,
+"downloads": 1420,
 "lang": "en"
 }
 },
@@ -1267,13 +1321,13 @@
 "url": "https://huggingface.co/tencent/WeMM-Ecom-35B-A3B",
 "date": "2026-11-18",
 "summary": "",
-"score": 25,
+"score": 26,
 "extra": {
 "org": "tencent",
 "publisher": "Tencent",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 2191,
+"downloads": 2484,
 "lang": "en"
 }
 },
@@ -1291,7 +1345,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 1189,
+"downloads": 1366,
 "lang": "en"
 }
 },
@@ -1309,7 +1363,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 6308,
+"downloads": 17317,
 "lang": "en"
 }
 },
@@ -1327,7 +1381,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 1113,
+"downloads": 1322,
 "lang": "en"
 }
 },
@@ -1345,7 +1399,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 1280,
+"downloads": 1513,
 "lang": "en"
 }
 },
@@ -1363,7 +1417,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 583,
+"downloads": 682,
 "lang": "en"
 }
 },
@@ -1381,7 +1435,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 1721,
+"downloads": 3625,
 "lang": "en"
 }
 },
@@ -1399,7 +1453,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 685,
+"downloads": 789,
 "lang": "en"
 }
 },
@@ -1411,13 +1465,13 @@
 "url": "https://huggingface.co/tencent/WeMM-Ecom-9B",
 "date": "2026-11-18",
 "summary": "",
-"score": 9,
+"score": 10,
 "extra": {
 "org": "tencent",
 "publisher": "Tencent",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 1475,
+"downloads": 1709,
 "lang": "en"
 }
 },
@@ -1435,7 +1489,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 545,
+"downloads": 627,
 "lang": "en"
 }
 },
@@ -1453,7 +1507,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 2185,
+"downloads": 5712,
 "lang": "en"
 }
 },
@@ -1471,7 +1525,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 1351,
+"downloads": 1572,
 "lang": "en"
 }
 },
@@ -1507,7 +1561,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "video-text-to-text",
-"downloads": 273,
+"downloads": 285,
 "lang": "en"
 }
 },
@@ -1525,7 +1579,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "video-text-to-text",
-"downloads": 181,
+"downloads": 191,
 "lang": "en"
 }
 },
@@ -1543,7 +1597,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "video-text-to-text",
-"downloads": 12835,
+"downloads": 16544,
 "lang": "en"
 }
 },
@@ -1561,7 +1615,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "video-text-to-text",
-"downloads": 174,
+"downloads": 183,
 "lang": "en"
 }
 },
@@ -1849,7 +1903,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 224,
+"downloads": 263,
 "lang": "en"
 }
 },
@@ -1867,7 +1921,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 253,
+"downloads": 312,
 "lang": "en"
 }
 },
@@ -1903,7 +1957,7 @@
 "publisher": "Swallow（科学大）",
 "jp": true,
 "task": "",
-"downloads": 40,
+"downloads": 53,
 "lang": "ja"
 }
 },
@@ -1921,7 +1975,7 @@
 "publisher": "Swallow（科学大）",
 "jp": true,
 "task": "",
-"downloads": 70,
+"downloads": 100,
 "lang": "ja"
 }
 },
@@ -1939,7 +1993,7 @@
 "publisher": "Swallow（科学大）",
 "jp": true,
 "task": "",
-"downloads": 186,
+"downloads": 257,
 "lang": "ja"
 }
 },
@@ -1957,7 +2011,7 @@
 "publisher": "Swallow（科学大）",
 "jp": true,
 "task": "",
-"downloads": 22,
+"downloads": 30,
 "lang": "ja"
 }
 },
@@ -1975,7 +2029,7 @@
 "publisher": "Swallow（科学大）",
 "jp": true,
 "task": "",
-"downloads": 20,
+"downloads": 26,
 "lang": "ja"
 }
 },
@@ -1993,7 +2047,7 @@
 "publisher": "Swallow（科学大）",
 "jp": true,
 "task": "",
-"downloads": 17,
+"downloads": 26,
 "lang": "ja"
 }
 },
@@ -2011,7 +2065,7 @@
 "publisher": "Swallow（科学大）",
 "jp": true,
 "task": "",
-"downloads": 53,
+"downloads": 67,
 "lang": "ja"
 }
 },
@@ -2029,7 +2083,7 @@
 "publisher": "Swallow（科学大）",
 "jp": true,
 "task": "",
-"downloads": 49,
+"downloads": 62,
 "lang": "ja"
 }
 },
@@ -2047,7 +2101,7 @@
 "publisher": "Swallow（科学大）",
 "jp": true,
 "task": "",
-"downloads": 81,
+"downloads": 103,
 "lang": "ja"
 }
 },
@@ -2065,7 +2119,7 @@
 "publisher": "Swallow（科学大）",
 "jp": true,
 "task": "",
-"downloads": 49,
+"downloads": 73,
 "lang": "ja"
 }
 }
