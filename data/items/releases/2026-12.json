@@ -1,4 +1,58 @@
 {
+"release-allenai__Molmo3-8B": {
+"id": "release-allenai__Molmo3-8B",
+"source": "releases",
+"kind": "release",
+"title": "allenai/Molmo3-8B",
+"url": "https://huggingface.co/allenai/Molmo3-8B",
+"date": "2026-12-02",
+"summary": "",
+"score": 13,
+"extra": {
+"org": "allenai",
+"publisher": "Ai2",
+"jp": false,
+"task": "image-text-to-text",
+"downloads": 4,
+"lang": "en"
+}
+},
+"release-google__medgemma-2-26B-A4B-it": {
+"id": "release-google__medgemma-2-26B-A4B-it",
+"source": "releases",
+"kind": "release",
+"title": "google/medgemma-2-26B-A4B-it",
+"url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+"date": "2026-12-01",
+"summary": "",
+"score": 55,
+"extra": {
+"org": "google",
+"publisher": "Google",
+"jp": false,
+"task": "image-text-to-text",
+"downloads": 1,
+"lang": "en"
+}
+},
+"release-google__medgemma-2-E4B-it": {
+"id": "release-google__medgemma-2-E4B-it",
+"source": "releases",
+"kind": "release",
+"title": "google/medgemma-2-E4B-it",
+"url": "https://huggingface.co/google/medgemma-2-E4B-it",
+"date": "2026-12-01",
+"summary": "",
+"score": 45,
+"extra": {
+"org": "google",
+"publisher": "Google",
+"jp": false,
+"task": "any-to-any",
+"downloads": 10,
+"lang": "en"
+}
+},
 "release-ibm-granite__granite-vision-5.0-4b-GGUF": {
 "id": "release-ibm-granite__granite-vision-5.0-4b-GGUF",
 "source": "releases",
@@ -7,13 +61,31 @@
 "url": "https://huggingface.co/ibm-granite/granite-vision-5.0-4b-GGUF",
 "date": "2026-12-01",
 "summary": "",
-"score": 4,
+"score": 14,
 "extra": {
 "org": "ibm-granite",
 "publisher": "IBM Granite",
 "jp": false,
 "task": "",
-"downloads": 321,
+"downloads": 2286,
+"lang": "en"
+}
+},
+"release-nvidia__asenavln-4b": {
+"id": "release-nvidia__asenavln-4b",
+"source": "releases",
+"kind": "release",
+"title": "nvidia/asenavln-4b",
+"url": "https://huggingface.co/nvidia/asenavln-4b",
+"date": "2026-12-02",
+"summary": "",
+"score": 0,
+"extra": {
+"org": "nvidia",
+"publisher": "NVIDIA",
+"jp": false,
+"task": "image-text-to-text",
+"downloads": 235,
 "lang": "en"
 }
 }

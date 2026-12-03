@@ -12153,9 +12153,9 @@
 "url": "https://dev.to/gde/native-webmcp-or-a-polyfill-build-a-comparison-you-can-trust-577n",
 "date": "2026-11-28",
 "summary": "A React demo exposes a tool, an inspector discovers it, and a call returns the expected event title....",
-"score": 22,
+"score": 23,
 "extra": {
-"comments": 17,
+"comments": 18,
 "publisher": "DEV Community",
 "topics": [
 "mcp",
@@ -12174,9 +12174,9 @@
 "url": "https://dev.to/gde/a-webmcp-tool-is-registered-but-failing-debug-the-contract-in-chrome-187k",
 "date": "2026-11-29",
 "summary": "The agent finds the right tool. Chrome shows a registration. The application still returns...",
-"score": 23,
+"score": 26,
 "extra": {
-"comments": 16,
+"comments": 20,
 "publisher": "DEV Community",
 "topics": [
 "mcp",
@@ -12195,9 +12195,9 @@
 "url": "https://dev.to/gde/what-does-the-mcp-apps-21-webmcp-bridge-actually-expose-5aaa",
 "date": "2026-11-30",
 "summary": "An embedded MCP App can now encounter two tool surfaces: the tools it registers through the MCP Apps...",
-"score": 31,
+"score": 34,
 "extra": {
-"comments": 18,
+"comments": 32,
 "publisher": "DEV Community",
 "topics": [
 "mcp",
@@ -14138,9 +14138,9 @@
 "url": "https://dev.to/gde/under-the-hood-of-google-cloud-data-agent-kit-mcp-tools-skillmd-playbooks-custom-guardrails-4568",
 "date": "2026-11-27",
 "summary": "Welcome&nbsp;! In Part 1, we set up Google Cloud Data Agent Kit (DAK) in Antigravity IDE and stayed...",
-"score": 18,
+"score": 19,
 "extra": {
-"comments": 4,
+"comments": 5,
 "publisher": "DEV Community",
 "topics": [
 "agents",
@@ -14350,7 +14350,7 @@
 "summary": "Six times. A small triage helper I run on my laptop listed the same five GitHub issues six times in a...",
 "score": 19,
 "extra": {
-"comments": 62,
+"comments": 64,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -14371,7 +14371,7 @@
 "summary": "I've spent the last several months building DeepSeeker-Code — an open-source, local-first AI coding...",
 "score": 8,
 "extra": {
-"comments": 11,
+"comments": 25,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -14390,9 +14390,9 @@
 "url": "https://dev.to/gde/harnessing-google-workspace-mcp-servers-with-google-apps-script-4ikl",
 "date": "2026-11-27",
 "summary": "Step-by-step guide to using Google Workspace MCP servers with Google Apps Script and GASADK On...",
-"score": 14,
+"score": 15,
 "extra": {
-"comments": 2,
+"comments": 5,
 "publisher": "DEV Community",
 "topics": [
 "gemini",
@@ -14432,9 +14432,9 @@
 "url": "https://dev.to/cloudwerx/how-i-built-my-own-os-942",
 "date": "2026-11-27",
 "summary": "I run my own operating system now. Not a fork with a new wallpaper and a different logo in the...",
-"score": 94,
+"score": 96,
 "extra": {
-"comments": 29,
+"comments": 30,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -14476,7 +14476,7 @@
 "summary": "docs-rag-mcp is an MCP server in C# that lets Claude, GitHub Copilot and Cursor search your own...",
 "score": 1,
 "extra": {
-"comments": 6,
+"comments": 7,
 "publisher": "DEV Community",
 "topics": [
 "rag",
@@ -14663,9 +14663,9 @@
 "url": "https://dev.to/gde/zero-repeat-regressions-the-golden-metric-the-future-of-agentic-trust-4857",
 "date": "2026-11-27",
 "summary": "Why we don't code by majority vote, opening our 375-ticket empirical ledger (including what broke), Barry Boehm's $1 : $500 : $25,000 token defect curve, the 4-Layer Verification Stack that lets you…",
-"score": 45,
+"score": 48,
 "extra": {
-"comments": 62,
+"comments": 65,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -14684,9 +14684,9 @@
 "url": "https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli",
 "date": "2026-11-28",
 "summary": "Introduction With the advent of AI, documentation has taken a more important place than...",
-"score": 24,
+"score": 25,
 "extra": {
-"comments": 52,
+"comments": 53,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -14801,6 +14801,27 @@
 "lang": "en"
 }
 },
+"devto-5134765": {
+"id": "devto-5134765",
+"source": "community",
+"kind": "community",
+"title": "I built an open-source LLM gateway for the JVM, and measured everything, including where it falls short",
+"url": "https://dev.to/ashish-codejourney/i-built-an-open-source-llm-gateway-for-the-jvm-and-measured-everything-including-where-it-falls-51mk",
+"date": "2026-11-27",
+"summary": "Most teams calling LLMs end up writing the same plumbing again and again: retry and fall back to...",
+"score": 8,
+"extra": {
+"comments": 2,
+"publisher": "DEV Community",
+"topics": [
+"opensource",
+"java",
+"llm",
+"codenewbiestory"
+],
+"lang": "en"
+}
+},
 "devto-5135113": {
 "id": "devto-5135113",
 "source": "community",
@@ -14839,6 +14860,27 @@
 "security",
 "tutorial",
 "rust"
+],
+"lang": "en"
+}
+},
+"devto-5135299": {
+"id": "devto-5135299",
+"source": "community",
+"kind": "community",
+"title": "BM25 vs Semantic Search vs Hybrid RAG: What My Benchmarks Revealed",
+"url": "https://dev.to/borjanladinski/bm25-vs-semantic-search-vs-hybrid-rag-what-my-benchmarks-revealed-2klk",
+"date": "2026-11-27",
+"summary": "I built a codebase RAG system using BM25, semantic search, reciprocal rank fusion (RRF), and...",
+"score": 1,
+"extra": {
+"comments": 2,
+"publisher": "DEV Community",
+"topics": [
+"ai",
+"machinelearning",
+"python",
+"rag"
 ],
 "lang": "en"
 }
@@ -14893,7 +14935,7 @@
 "url": "https://dev.to/earlgreyhot1701d/two-sisters-tinctures-now-in-motion-an-ai-ad-made-with-migoo-3lo7",
 "date": "2026-11-28",
 "summary": "Spike the story first. Spend the credits on the shots. TL;DR: I entered the B.E.L.L.E x Migoo AI...",
-"score": 29,
+"score": 30,
 "extra": {
 "comments": 6,
 "publisher": "DEV Community",
@@ -15040,7 +15082,7 @@
 "url": "https://dev.to/gdg/build-a-portfolio-that-opens-doors-and-launch-it-as-a-website-with-ai-2e2a",
 "date": "2026-11-28",
 "summary": "What I taught at Google DevFest 2026, written up as a practical playbook: decide the goal,...",
-"score": 7,
+"score": 9,
 "extra": {
 "comments": 0,
 "publisher": "DEV Community",
@@ -15081,9 +15123,9 @@
 "url": "https://dev.to/shubham399/your-mcp-tool-is-an-api-for-an-unreliable-caller-i54",
 "date": "2026-11-28",
 "summary": "Five named tools with typed inputs and stable error codes beat one ledger_admin tool hiding twelve actions.",
-"score": 15,
+"score": 16,
 "extra": {
-"comments": 73,
+"comments": 81,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -15136,6 +15178,27 @@
 "lang": "en"
 }
 },
+"devto-5140780": {
+"id": "devto-5140780",
+"source": "community",
+"kind": "community",
+"title": "I Built a Cybersecurity Threat Detector on AWS SageMaker. Here's What Worked, What Broke, and What I Worked Around",
+"url": "https://dev.to/bilal_bukhari_75aeb34a969/i-built-a-cybersecurity-threat-detector-on-aws-sagemaker-heres-what-worked-what-broke-and-what-3bch",
+"date": "2026-11-28",
+"summary": "I wanted to build a network threat detection system on AWS that takes traffic data, trains a model,...",
+"score": 2,
+"extra": {
+"comments": 5,
+"publisher": "DEV Community",
+"topics": [
+"aws",
+"machinelearning",
+"datascience",
+"python"
+],
+"lang": "en"
+}
+},
 "devto-5140828": {
 "id": "devto-5140828",
 "source": "community",
@@ -15144,9 +15207,9 @@
 "url": "https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
 "date": "2026-11-28",
 "summary": "Math says always. Code says until it doesn't. TL;DR: I read a WIRED story about using math to prove...",
-"score": 69,
+"score": 75,
 "extra": {
-"comments": 36,
+"comments": 38,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -15174,6 +15237,27 @@
 "terraform",
 "llm",
 "security"
+],
+"lang": "en"
+}
+},
+"devto-5141390": {
+"id": "devto-5141390",
+"source": "community",
+"kind": "community",
+"title": "We are Stuck In an Infinite Loop of Building & Destroying God",
+"url": "https://dev.to/wiseai/we-are-stuck-in-an-infinite-loop-of-building-destroying-god-1h14",
+"date": "2026-11-28",
+"summary": "🚨 Important Note: I know this one will make a lot of people uncomfortable, and I know some of you...",
+"score": 10,
+"extra": {
+"comments": 0,
+"publisher": "DEV Community",
+"topics": [
+"ai",
+"llm",
+"lmm",
+"science"
 ],
 "lang": "en"
 }
@@ -15419,7 +15503,7 @@
 "summary": "My Notes from \"You don't need long context\"",
 "score": 10,
 "extra": {
-"comments": 1,
+"comments": 2,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -15501,7 +15585,7 @@
 "url": "https://dev.to/gdg/i-want-to-become-a-google-developer-expert-heres-my-plan-43e4",
 "date": "2026-11-29",
 "summary": "Hi dev.to! I'm Sergi Olives, a problem solver who uses software development to make the world a bit...",
-"score": 10,
+"score": 12,
 "extra": {
 "comments": 7,
 "publisher": "DEV Community",
@@ -15625,9 +15709,9 @@
 "url": "https://dev.to/rajan_nishad/i-let-ai-agents-run-my-production-site-for-6-months-heres-everything-they-broke-1mdh",
 "date": "2026-11-30",
 "summary": "I'm a student and I run ryzenstudy.com on my own. Students at my university (AKTU) use it to download...",
-"score": 14,
+"score": 16,
 "extra": {
-"comments": 44,
+"comments": 46,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -15688,9 +15772,9 @@
 "url": "https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e",
 "date": "2026-11-29",
 "summary": "One static page registers four WebMCP tools. A type check, a headless Chrome test and Google's webmcp-evals smoke runner verify them with no model and no API key. Driven by webmcp-extension with Gemi…",
-"score": 28,
+"score": 31,
 "extra": {
-"comments": 16,
+"comments": 19,
 "publisher": "DEV Community",
 "topics": [
 "webmcp",
@@ -15711,7 +15795,7 @@
 "summary": "A user watches an answer stream in, decides it's going the wrong way, and clicks Regenerate before it...",
 "score": 8,
 "extra": {
-"comments": 6,
+"comments": 7,
 "publisher": "DEV Community",
 "topics": [
 "webdev",
@@ -15753,7 +15837,7 @@
 "summary": "An agent on Windows runs echo \"home=$HOME\" and gets back the literal string \"home=$HOME\". The model...",
 "score": 16,
 "extra": {
-"comments": 35,
+"comments": 41,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -15793,7 +15877,7 @@
 "url": "https://dev.to/thethirdcup/the-third-cup-still-unfinished-things-2fia",
 "date": "2026-11-30",
 "summary": "A Young Visitor, an Old Story, and a Conversation That Continues. It was a quiet Monday afternoon...",
-"score": 101,
+"score": 103,
 "extra": {
 "comments": 52,
 "publisher": "DEV Community",
@@ -15837,7 +15921,7 @@
 "summary": "I sent 1,210 real yes/no decisions to three \"decision model\" APIs, two general LLMs and an XGBoost...",
 "score": 2,
 "extra": {
-"comments": 2,
+"comments": 4,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -15898,7 +15982,7 @@
 "url": "https://dev.to/aws-builders/aws-simplifying-external-tool-integration-for-agentcore-harness-with-connections-agentcore-4l9p",
 "date": "2026-11-30",
 "summary": "This article is a machine translation of the contents of the following URL, which I wrote in...",
-"score": 9,
+"score": 10,
 "extra": {
 "comments": 1,
 "publisher": "DEV Community",
@@ -15942,7 +16026,7 @@
 "summary": "Treat each agent as its own suspendable machine, or run its brain as a web service driving remote sandboxes. A guide to the trade-offs around guardrails, idle time, and state.",
 "score": 16,
 "extra": {
-"comments": 12,
+"comments": 13,
 "publisher": "DEV Community",
 "topics": [
 "agents",
@@ -15982,9 +16066,9 @@
 "url": "https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2",
 "date": "2026-11-30",
 "summary": "Someone made six Google accounts to keep playing my AI game for free. Catching them took me deep into what your browser tells any website about you, without asking.",
-"score": 52,
+"score": 74,
 "extra": {
-"comments": 75,
+"comments": 109,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -16272,7 +16356,7 @@
 "alt_url": "https://lobste.rs/s/qtjgym/introduction_probabilistic",
 "date": "2026-11-30",
 "summary": "",
-"score": 4,
+"score": 5,
 "extra": {
 "comments": 2,
 "publisher": "Lobsters",
@@ -16327,7 +16411,7 @@
 "alt_url": "https://lobste.rs/s/svneem/sleep_framework_new_way_for_llms_retain",
 "date": "2026-11-18",
 "summary": "",
-"score": 5,
+"score": 6,
 "extra": {
 "comments": 1,
 "publisher": "Lobsters",

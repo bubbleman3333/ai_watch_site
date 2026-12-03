@@ -1,4 +1,184 @@
 {
+"repo-BesideBird__Anilist_monitor_resp": {
+"id": "repo-BesideBird__Anilist_monitor_resp",
+"source": "github",
+"kind": "repo",
+"title": "BesideBird/Anilist_monitor_resp",
+"url": "https://github.com/BesideBird/Anilist_monitor_resp",
+"date": "2026-12-02",
+"summary": "A desktop-native Windows system tray Telegram bot that monitors AniList for new anime announcements and releases with network auto-recovery, single-instance protection, and zero-spam baseline caching…",
+"score": 57,
+"extra": {
+"lang": "HTML",
+"topics": [
+"acp",
+"agent-client-protocol",
+"aiogram",
+"computer-vision",
+"drone",
+"fastapi",
+"intellij-idea",
+"intellij-idea-ai",
+"notifier",
+"object-detection"
+],
+"license": ""
+}
+},
+"repo-PrivateInverter__ComfyUI": {
+"id": "repo-PrivateInverter__ComfyUI",
+"source": "github",
+"kind": "repo",
+"title": "PrivateInverter/ComfyUI",
+"url": "https://github.com/PrivateInverter/ComfyUI",
+"date": "2026-12-02",
+"summary": "Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows. Fast, modular, reproducible.",
+"score": 214,
+"extra": {
+"lang": "",
+"topics": [
+"ai",
+"comfyui",
+"custom-nodes",
+"desktop-app",
+"diffusion",
+"flux",
+"generative-ai",
+"gpu",
+"image-generation",
+"img2img"
+],
+"license": "GPL-3.0"
+}
+},
+"repo-Skywalker-yqz__CodingDINO": {
+"id": "repo-Skywalker-yqz__CodingDINO",
+"source": "github",
+"kind": "repo",
+"title": "Skywalker-yqz/CodingDINO",
+"url": "https://github.com/Skywalker-yqz/CodingDINO",
+"date": "2026-12-01",
+"summary": "We introduce CodingDINO, a unified agentic reinforcement learning (RL) framework for learning internal visual representations through code-based reconstruction. Inspired by DINO, our approach uses ob…",
+"score": 45,
+"extra": {
+"lang": "Python",
+"topics": [
+"agentic-rl",
+"code-generation",
+"computer-vision",
+"grpo",
+"image-to-code",
+"reinforcement-learning",
+"representation-learning",
+"video-to-code",
+"vision-language-model",
+"vision-to-code"
+],
+"license": "Apache-2.0"
+}
+},
+"repo-UCSC-VLAA__OpenEmbed": {
+"id": "repo-UCSC-VLAA__OpenEmbed",
+"source": "github",
+"kind": "repo",
+"title": "UCSC-VLAA/OpenEmbed",
+"url": "https://github.com/UCSC-VLAA/OpenEmbed",
+"date": "2026-12-01",
+"summary": "OpenEmbed: frontier multimodal embedding models (0.8B to 9B) with open data, code, and weights",
+"score": 44,
+"extra": {
+"lang": "Python",
+"topics": [
+"document-retrieval",
+"jax",
+"mteb",
+"multimodal-embeddings",
+"pytorch",
+"rag",
+"retrieval",
+"sentence-transformers",
+"tpu",
+"transformers"
+],
+"license": "Apache-2.0"
+}
+},
+"repo-seeARMS__keystone": {
+"id": "repo-seeARMS__keystone",
+"source": "github",
+"kind": "repo",
+"title": "seeARMS/keystone",
+"url": "https://github.com/seeARMS/keystone",
+"date": "2026-12-01",
+"summary": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+"score": 81,
+"extra": {
+"lang": "Python",
+"topics": [
+"ai-key",
+"computer-vision",
+"home-assistant",
+"homelab",
+"local-ai",
+"nvr",
+"ollama",
+"onvif",
+"pgvector",
+"proxmox"
+],
+"license": "Apache-2.0"
+}
+},
+"repo-svetlovtech__capsa": {
+"id": "repo-svetlovtech__capsa",
+"source": "github",
+"kind": "repo",
+"title": "svetlovtech/capsa",
+"url": "https://github.com/svetlovtech/capsa",
+"date": "2026-12-02",
+"summary": "Encrypted memory and knowledge base for AI agents: OKF markdown bundles in PostgreSQL with pgvector, served over MCP.",
+"score": 44,
+"extra": {
+"lang": "Go",
+"topics": [
+"agent-memory",
+"ai-agents",
+"claude-code",
+"embeddings",
+"encrypted-at-rest",
+"encryption",
+"go",
+"golang",
+"knowledge-base",
+"local-first"
+],
+"license": "Apache-2.0"
+}
+},
+"repo-wrong-nebula__forma": {
+"id": "repo-wrong-nebula__forma",
+"source": "github",
+"kind": "repo",
+"title": "wrong-nebula/forma",
+"url": "https://github.com/wrong-nebula/forma",
+"date": "2026-12-02",
+"summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+"score": 4463,
+"extra": {
+"lang": "Rust",
+"topics": [
+"3d",
+"3mf",
+"ai-agents",
+"cad",
+"gltf",
+"mcp",
+"rust",
+"step"
+],
+"license": "GPL-3.0"
+}
+},
 "repo-yaojingang__boss-ai": {
 "id": "repo-yaojingang__boss-ai",
 "source": "github",
@@ -7,7 +187,7 @@
 "url": "https://github.com/yaojingang/boss-ai",
 "date": "2026-12-01",
 "summary": "BOSS AI｜团队 AI 工作台账与 OKR 目标管理。汇总 Codex、Claude Code 用量、任务与产出，支持日报、价值评估、Git / Skill / Agent 接入和企业独立部署。",
-"score": 48,
+"score": 49,
 "extra": {
 "lang": "TypeScript",
 "topics": [
