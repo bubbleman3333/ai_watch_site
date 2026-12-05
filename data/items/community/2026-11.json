@@ -12155,7 +12155,7 @@
 "summary": "A React demo exposes a tool, an inspector discovers it, and a call returns the expected event title....",
 "score": 23,
 "extra": {
-"comments": 18,
+"comments": 19,
 "publisher": "DEV Community",
 "topics": [
 "mcp",
@@ -12176,7 +12176,7 @@
 "summary": "The agent finds the right tool. Chrome shows a registration. The application still returns...",
 "score": 26,
 "extra": {
-"comments": 20,
+"comments": 21,
 "publisher": "DEV Community",
 "topics": [
 "mcp",
@@ -12197,7 +12197,7 @@
 "summary": "An embedded MCP App can now encounter two tool surfaces: the tools it registers through the MCP Apps...",
 "score": 34,
 "extra": {
-"comments": 32,
+"comments": 36,
 "publisher": "DEV Community",
 "topics": [
 "mcp",
@@ -14684,9 +14684,9 @@
 "url": "https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli",
 "date": "2026-11-28",
 "summary": "Introduction With the advent of AI, documentation has taken a more important place than...",
-"score": 25,
+"score": 26,
 "extra": {
-"comments": 53,
+"comments": 54,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -15032,6 +15032,27 @@
 "lang": "en"
 }
 },
+"devto-5137804": {
+"id": "devto-5137804",
+"source": "community",
+"kind": "community",
+"title": "Your agent's token expired mid-run. A retry minted two active sessions.",
+"url": "https://dev.to/dhrubojyoti/your-agents-token-expired-mid-run-a-retry-minted-two-active-sessions-o2m",
+"date": "2026-11-28",
+"summary": "Why concurrent retries, silent refresh failures, and shared needs-auth caches break agent OAuth mid-run — verified from FastMCP v4.2.4 (GHSA-78c8-3jhx-5mg7), LangSmith Fleet, Claude Code v2.1.326/v2.…",
+"score": 2,
+"extra": {
+"comments": 6,
+"publisher": "DEV Community",
+"topics": [
+"ai",
+"agents",
+"mcp",
+"security"
+],
+"lang": "en"
+}
+},
 "devto-5138813": {
 "id": "devto-5138813",
 "source": "community",
@@ -15125,7 +15146,7 @@
 "summary": "Five named tools with typed inputs and stable error codes beat one ledger_admin tool hiding twelve actions.",
 "score": 16,
 "extra": {
-"comments": 81,
+"comments": 85,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -15207,9 +15228,9 @@
 "url": "https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
 "date": "2026-11-28",
 "summary": "Math says always. Code says until it doesn't. TL;DR: I read a WIRED story about using math to prove...",
-"score": 75,
+"score": 77,
 "extra": {
-"comments": 38,
+"comments": 40,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -15501,7 +15522,7 @@
 "url": "https://dev.to/susheem-k/2026-11-29-you-dont-need-long-context-or-do-you-29ke",
 "date": "2026-11-29",
 "summary": "My Notes from \"You don't need long context\"",
-"score": 10,
+"score": 13,
 "extra": {
 "comments": 2,
 "publisher": "DEV Community",
@@ -15545,7 +15566,7 @@
 "summary": "A support agent forwarded me a ticket last month: a customer had been quoted a refund window that the...",
 "score": 0,
 "extra": {
-"comments": 1,
+"comments": 2,
 "publisher": "DEV Community",
 "topics": [
 "rag",
@@ -15638,6 +15659,27 @@
 "lang": "en"
 }
 },
+"devto-5145096": {
+"id": "devto-5145096",
+"source": "community",
+"kind": "community",
+"title": "Hugging Face Banned Me Twice.",
+"url": "https://dev.to/sumama-jameel/hugging-face-banned-me-twice-4dpk",
+"date": "2026-11-29",
+"summary": "If you tried to pull MegaBit-trajectories off Hugging Face this week and got nothing, that is not...",
+"score": 6,
+"extra": {
+"comments": 0,
+"publisher": "DEV Community",
+"topics": [
+"opensource",
+"ai",
+"machinelearning",
+"github"
+],
+"lang": "en"
+}
+},
 "devto-5145541": {
 "id": "devto-5145541",
 "source": "community",
@@ -15648,7 +15690,7 @@
 "summary": "An in-depth, practical guide to model checking, formal proofs, and checking the rules software must...",
 "score": 9,
 "extra": {
-"comments": 2,
+"comments": 4,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -15669,7 +15711,7 @@
 "summary": "Sarvar Nadaf built a gate that rejects an AI agent's pull request when the agent cannot prove the...",
 "score": 9,
 "extra": {
-"comments": 16,
+"comments": 19,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -15711,7 +15753,7 @@
 "summary": "I'm a student and I run ryzenstudy.com on my own. Students at my university (AKTU) use it to download...",
 "score": 16,
 "extra": {
-"comments": 46,
+"comments": 49,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -15772,9 +15814,9 @@
 "url": "https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e",
 "date": "2026-11-29",
 "summary": "One static page registers four WebMCP tools. A type check, a headless Chrome test and Google's webmcp-evals smoke runner verify them with no model and no API key. Driven by webmcp-extension with Gemi…",
-"score": 31,
+"score": 34,
 "extra": {
-"comments": 19,
+"comments": 21,
 "publisher": "DEV Community",
 "topics": [
 "webmcp",
@@ -15795,7 +15837,7 @@
 "summary": "A user watches an answer stream in, decides it's going the wrong way, and clicks Regenerate before it...",
 "score": 8,
 "extra": {
-"comments": 7,
+"comments": 8,
 "publisher": "DEV Community",
 "topics": [
 "webdev",
@@ -15835,9 +15877,9 @@
 "url": "https://dev.to/kidkender/your-agent-remembers-things-that-never-happened-53bg",
 "date": "2026-11-30",
 "summary": "An agent on Windows runs echo \"home=$HOME\" and gets back the literal string \"home=$HOME\". The model...",
-"score": 16,
+"score": 23,
 "extra": {
-"comments": 41,
+"comments": 48,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -15858,7 +15900,7 @@
 "summary": "A PDF describes where ink goes on a printed page. It never says \"this is a heading\" or \"these cells...",
 "score": 0,
 "extra": {
-"comments": 3,
+"comments": 4,
 "publisher": "DEV Community",
 "topics": [
 "rag",
@@ -16026,7 +16068,7 @@
 "summary": "Treat each agent as its own suspendable machine, or run its brain as a web service driving remote sandboxes. A guide to the trade-offs around guardrails, idle time, and state.",
 "score": 16,
 "extra": {
-"comments": 13,
+"comments": 15,
 "publisher": "DEV Community",
 "topics": [
 "agents",
@@ -16066,9 +16108,9 @@
 "url": "https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2",
 "date": "2026-11-30",
 "summary": "Someone made six Google accounts to keep playing my AI game for free. Catching them took me deep into what your browser tells any website about you, without asking.",
-"score": 74,
+"score": 99,
 "extra": {
-"comments": 109,
+"comments": 144,
 "publisher": "DEV Community",
 "topics": [
 "ai",

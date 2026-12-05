@@ -1,4 +1,40 @@
 {
+"release-Qwen__Qwen4-35B-A3B": {
+"id": "release-Qwen__Qwen4-35B-A3B",
+"source": "releases",
+"kind": "release",
+"title": "Qwen/Qwen4-35B-A3B",
+"url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+"date": "2026-12-03",
+"summary": "",
+"score": 4343,
+"extra": {
+"org": "Qwen",
+"publisher": "Qwen（Alibaba）",
+"jp": false,
+"task": "image-text-to-text",
+"downloads": 33535,
+"lang": "en"
+}
+},
+"release-Qwen__Qwen4-35B-A3B-FP8": {
+"id": "release-Qwen__Qwen4-35B-A3B-FP8",
+"source": "releases",
+"kind": "release",
+"title": "Qwen/Qwen4-35B-A3B-FP8",
+"url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+"date": "2026-12-03",
+"summary": "",
+"score": 443,
+"extra": {
+"org": "Qwen",
+"publisher": "Qwen（Alibaba）",
+"jp": false,
+"task": "image-text-to-text",
+"downloads": 18379,
+"lang": "en"
+}
+},
 "release-allenai__Molmo3-8B": {
 "id": "release-allenai__Molmo3-8B",
 "source": "releases",
@@ -7,13 +43,49 @@
 "url": "https://huggingface.co/allenai/Molmo3-8B",
 "date": "2026-12-02",
 "summary": "",
-"score": 13,
+"score": 38,
 "extra": {
 "org": "allenai",
 "publisher": "Ai2",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 4,
+"downloads": 1290,
+"lang": "en"
+}
+},
+"release-allenai__vernier": {
+"id": "release-allenai__vernier",
+"source": "releases",
+"kind": "release",
+"title": "allenai/vernier",
+"url": "https://huggingface.co/allenai/vernier",
+"date": "2026-12-02",
+"summary": "",
+"score": 0,
+"extra": {
+"org": "allenai",
+"publisher": "Ai2",
+"jp": false,
+"task": "",
+"downloads": 0,
+"lang": "en"
+}
+},
+"release-black-forest-labs__flung-8b": {
+"id": "release-black-forest-labs__flung-8b",
+"source": "releases",
+"kind": "release",
+"title": "black-forest-labs/flung-8b",
+"url": "https://huggingface.co/black-forest-labs/flung-8b",
+"date": "2026-12-04",
+"summary": "",
+"score": 110,
+"extra": {
+"org": "black-forest-labs",
+"publisher": "Black Forest Labs",
+"jp": false,
+"task": "text-generation",
+"downloads": 223,
 "lang": "en"
 }
 },
@@ -25,13 +97,13 @@
 "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
 "date": "2026-12-01",
 "summary": "",
-"score": 55,
+"score": 279,
 "extra": {
 "org": "google",
 "publisher": "Google",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 1,
+"downloads": 2280,
 "lang": "en"
 }
 },
@@ -43,13 +115,13 @@
 "url": "https://huggingface.co/google/medgemma-2-E4B-it",
 "date": "2026-12-01",
 "summary": "",
-"score": 45,
+"score": 182,
 "extra": {
 "org": "google",
 "publisher": "Google",
 "jp": false,
 "task": "any-to-any",
-"downloads": 10,
+"downloads": 1886,
 "lang": "en"
 }
 },
@@ -61,13 +133,85 @@
 "url": "https://huggingface.co/ibm-granite/granite-vision-5.0-4b-GGUF",
 "date": "2026-12-01",
 "summary": "",
-"score": 14,
+"score": 18,
 "extra": {
 "org": "ibm-granite",
 "publisher": "IBM Granite",
 "jp": false,
 "task": "",
-"downloads": 2286,
+"downloads": 4660,
+"lang": "en"
+}
+},
+"release-microsoft__Sico-GUI-0.8B": {
+"id": "release-microsoft__Sico-GUI-0.8B",
+"source": "releases",
+"kind": "release",
+"title": "microsoft/Sico-GUI-0.8B",
+"url": "https://huggingface.co/microsoft/Sico-GUI-0.8B",
+"date": "2026-12-04",
+"summary": "",
+"score": 5,
+"extra": {
+"org": "microsoft",
+"publisher": "Microsoft",
+"jp": false,
+"task": "image-text-to-text",
+"downloads": 58,
+"lang": "en"
+}
+},
+"release-microsoft__Sico-GUI-2B": {
+"id": "release-microsoft__Sico-GUI-2B",
+"source": "releases",
+"kind": "release",
+"title": "microsoft/Sico-GUI-2B",
+"url": "https://huggingface.co/microsoft/Sico-GUI-2B",
+"date": "2026-12-04",
+"summary": "",
+"score": 4,
+"extra": {
+"org": "microsoft",
+"publisher": "Microsoft",
+"jp": false,
+"task": "image-text-to-text",
+"downloads": 52,
+"lang": "en"
+}
+},
+"release-microsoft__Sico-GUI-4B": {
+"id": "release-microsoft__Sico-GUI-4B",
+"source": "releases",
+"kind": "release",
+"title": "microsoft/Sico-GUI-4B",
+"url": "https://huggingface.co/microsoft/Sico-GUI-4B",
+"date": "2026-12-04",
+"summary": "",
+"score": 20,
+"extra": {
+"org": "microsoft",
+"publisher": "Microsoft",
+"jp": false,
+"task": "image-text-to-text",
+"downloads": 50,
+"lang": "en"
+}
+},
+"release-microsoft__Sico-GUI-9B": {
+"id": "release-microsoft__Sico-GUI-9B",
+"source": "releases",
+"kind": "release",
+"title": "microsoft/Sico-GUI-9B",
+"url": "https://huggingface.co/microsoft/Sico-GUI-9B",
+"date": "2026-12-04",
+"summary": "",
+"score": 8,
+"extra": {
+"org": "microsoft",
+"publisher": "Microsoft",
+"jp": false,
+"task": "image-text-to-text",
+"downloads": 38,
 "lang": "en"
 }
 },
@@ -85,7 +229,25 @@
 "publisher": "NVIDIA",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 235,
+"downloads": 524,
+"lang": "en"
+}
+},
+"release-nvidia__failure-gen-yam-bimanual-inference": {
+"id": "release-nvidia__failure-gen-yam-bimanual-inference",
+"source": "releases",
+"kind": "release",
+"title": "nvidia/failure-gen-yam-bimanual-inference",
+"url": "https://huggingface.co/nvidia/failure-gen-yam-bimanual-inference",
+"date": "2026-12-03",
+"summary": "",
+"score": 0,
+"extra": {
+"org": "nvidia",
+"publisher": "NVIDIA",
+"jp": false,
+"task": "robotics",
+"downloads": 0,
 "lang": "en"
 }
 }

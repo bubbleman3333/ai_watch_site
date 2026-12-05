@@ -33,7 +33,7 @@
 "url": "https://github.com/PrivateInverter/ComfyUI",
 "date": "2026-12-02",
 "summary": "Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows. Fast, modular, reproducible.",
-"score": 214,
+"score": 213,
 "extra": {
 "lang": "",
 "topics": [
@@ -59,7 +59,7 @@
 "url": "https://github.com/Skywalker-yqz/CodingDINO",
 "date": "2026-12-01",
 "summary": "We introduce CodingDINO, a unified agentic reinforcement learning (RL) framework for learning internal visual representations through code-based reconstruction. Inspired by DINO, our approach uses ob…",
-"score": 45,
+"score": 56,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -85,7 +85,7 @@
 "url": "https://github.com/UCSC-VLAA/OpenEmbed",
 "date": "2026-12-01",
 "summary": "OpenEmbed: frontier multimodal embedding models (0.8B to 9B) with open data, code, and weights",
-"score": 44,
+"score": 53,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -103,6 +103,83 @@
 "license": "Apache-2.0"
 }
 },
+"repo-l0K1ngg__how-to-train-your-gpt-zh": {
+"id": "repo-l0K1ngg__how-to-train-your-gpt-zh",
+"source": "github",
+"kind": "repo",
+"title": "l0K1ngg/how-to-train-your-gpt-zh",
+"url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+"date": "2026-12-01",
+"summary": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+"score": 379,
+"extra": {
+"lang": "Jupyter Notebook",
+"topics": [
+"chinese",
+"deep-learning",
+"from-scratch",
+"gpt",
+"llm",
+"lora",
+"pytorch",
+"transformer",
+"tutorial"
+],
+"license": "MIT"
+}
+},
+"repo-okimesem1983__blender-ai-mcp-addon": {
+"id": "repo-okimesem1983__blender-ai-mcp-addon",
+"source": "github",
+"kind": "repo",
+"title": "okimesem1983/blender-ai-mcp-addon",
+"url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+"date": "2026-12-04",
+"summary": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python script…",
+"score": 333,
+"extra": {
+"lang": "",
+"topics": [
+"ai-agents",
+"ai-assistant",
+"blender",
+"blender-addon",
+"blender-ai",
+"blender-automation",
+"blender-mcp",
+"blender-plugin",
+"blender-scripting",
+"bpy"
+],
+"license": "MIT"
+}
+},
+"repo-rinbayconra1977__mit-institute-free-ai-api": {
+"id": "repo-rinbayconra1977__mit-institute-free-ai-api",
+"source": "github",
+"kind": "repo",
+"title": "rinbayconra1977/mit-institute-free-ai-api",
+"url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+"date": "2026-12-04",
+"summary": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+"score": 330,
+"extra": {
+"lang": "",
+"topics": [
+"ai-api",
+"ai-models",
+"api-gateway",
+"artificial-intelligence",
+"chatbot",
+"claude",
+"developer-tools",
+"free-ai",
+"free-api",
+"free-llm"
+],
+"license": "MIT"
+}
+},
 "repo-seeARMS__keystone": {
 "id": "repo-seeARMS__keystone",
 "source": "github",
@@ -111,7 +188,7 @@
 "url": "https://github.com/seeARMS/keystone",
 "date": "2026-12-01",
 "summary": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
-"score": 81,
+"score": 703,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -137,7 +214,7 @@
 "url": "https://github.com/svetlovtech/capsa",
 "date": "2026-12-02",
 "summary": "Encrypted memory and knowledge base for AI agents: OKF markdown bundles in PostgreSQL with pgvector, served over MCP.",
-"score": 44,
+"score": 45,
 "extra": {
 "lang": "Go",
 "topics": [
@@ -163,7 +240,7 @@
 "url": "https://github.com/wrong-nebula/forma",
 "date": "2026-12-02",
 "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-"score": 4463,
+"score": 7854,
 "extra": {
 "lang": "Rust",
 "topics": [
@@ -187,7 +264,7 @@
 "url": "https://github.com/yaojingang/boss-ai",
 "date": "2026-12-01",
 "summary": "BOSS AI｜团队 AI 工作台账与 OKR 目标管理。汇总 Codex、Claude Code 用量、任务与产出，支持日报、价值评估、Git / Skill / Agent 接入和企业独立部署。",
-"score": 49,
+"score": 52,
 "extra": {
 "lang": "TypeScript",
 "topics": [
