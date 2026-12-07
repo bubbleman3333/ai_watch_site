@@ -315,7 +315,7 @@
 "score": 6,
 "extra": {
 "github": "https://github.com/FofGofx/sol3",
-"stars": 28,
+"stars": 29,
 "comments": 2
 }
 },
@@ -488,11 +488,11 @@
 "alt_url": "https://arxiv.org/abs/2611.34778",
 "date": "2026-12-04",
 "summary": "Recent vision-language models (VLMs) can act as robot-use agents that understand diverse scenes and control robots through policy code and tools. However, they predict 3D gripper poses poorly even with extended reasoning, struggling with precise manipulation.",
-"score": 8,
+"score": 9,
 "extra": {
 "github": "https://github.com/google-research/x-as-policies",
-"stars": 65,
-"comments": 2
+"stars": 75,
+"comments": 3
 }
 },
 "paper-2611.34785": {
@@ -1464,7 +1464,7 @@
 "alt_url": "https://arxiv.org/abs/2611.38866",
 "date": "2026-12-04",
 "summary": "Robots, drones and web agents act by pointing, yet vision-language models (VLMs) point by generating coordinate tokens one at a time: each point costs a chain of dependent forward passes, and its token probabilities are only a rough guide to whether it is rig…",
-"score": 11,
+"score": 13,
 "extra": {
 "github": "https://github.com/naver-ai/ReadPoint",
 "stars": 2,
@@ -2088,7 +2088,7 @@
 "alt_url": "https://arxiv.org/abs/2611.40816",
 "date": "2026-12-04",
 "summary": "Active reasoning matters. High-resolution visual tasks require models to seek local evidence and adapt their next move to what they observe.",
-"score": 9,
+"score": 10,
 "extra": {
 "github": "https://github.com/Skywalker-yqz/ZoomLynx",
 "stars": 8,
@@ -2104,10 +2104,10 @@
 "alt_url": "https://arxiv.org/abs/2611.40817",
 "date": "2026-12-04",
 "summary": "Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represented in the same medium.",
-"score": 13,
+"score": 15,
 "extra": {
 "github": "https://github.com/Skywalker-yqz/CodingDINO",
-"stars": 61,
+"stars": 63,
 "comments": 2
 }
 },
@@ -2347,7 +2347,7 @@
 "score": 13,
 "extra": {
 "github": "https://github.com/Shadow-Weave/PMM",
-"stars": 21,
+"stars": 25,
 "comments": 2
 }
 },
@@ -2488,11 +2488,11 @@
 "alt_url": "https://arxiv.org/abs/2611.41659",
 "date": "2026-12-04",
 "summary": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption.",
-"score": 272,
+"score": 275,
 "extra": {
 "github": "https://github.com/DANG-ai/ScreenSpot-Efficiency-Code",
 "stars": 37,
-"comments": 9
+"comments": 10
 }
 },
 "paper-2611.41664": {
@@ -2968,7 +2968,7 @@
 "alt_url": "https://arxiv.org/abs/2612.00725",
 "date": "2026-12-04",
 "summary": "As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do more than interpret a curated frame: they must actively explore an environment, synthesize scattered clues, and act reliably as their own interventions…",
-"score": 234,
+"score": 238,
 "extra": {
 "github": "https://github.com/r1234chen/PuzzleMixEscape",
 "stars": 5,
@@ -3467,7 +3467,7 @@
 "score": 9,
 "extra": {
 "github": "https://github.com/hku-sail/SdLIP",
-"stars": 37,
+"stars": 54,
 "comments": 2
 }
 },
@@ -3531,7 +3531,7 @@
 "score": 5,
 "extra": {
 "github": "https://github.com/LumineResearch/Lumine2",
-"stars": 653,
+"stars": 891,
 "comments": 2
 }
 },
@@ -3819,7 +3819,7 @@
 "score": 1,
 "extra": {
 "github": "https://github.com/nicolasugrinovic/ARC3D",
-"stars": 24,
+"stars": 31,
 "comments": 2
 }
 },
@@ -3864,11 +3864,11 @@
 "alt_url": "https://arxiv.org/abs/2612.02821",
 "date": "2026-12-04",
 "summary": "Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale. Repeated live web search API calls make long rollouts slow and costly, and synthesizing realistic tasks beyond entity-centric web questions remains difficult.",
-"score": 26,
+"score": 31,
 "extra": {
 "github": "https://github.com/allenai/dr-tulu2",
-"stars": 80,
-"comments": 2
+"stars": 89,
+"comments": 3
 }
 },
 "paper-2612.02878": {
@@ -4024,7 +4024,7 @@
 "alt_url": "https://arxiv.org/abs/2612.03306",
 "date": "2026-12-04",
 "summary": "Vision-language models (VLMs) excel at interpreting what they see, but the evidence a question needs is often out of view, e.g., inside a closed container or behind an occluding object.",
-"score": 29,
+"score": 32,
 "extra": {
 "github": "https://github.com/Leesangoh/rethinking-active-perception-code",
 "stars": 1,
@@ -4072,11 +4072,11 @@
 "alt_url": "https://arxiv.org/abs/2612.03411",
 "date": "2026-12-04",
 "summary": "Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects that combine physically different parts. Existing generators cannot give every part of an object its own physical model.",
-"score": 45,
+"score": 47,
 "extra": {
 "github": "https://github.com/NVlabs/USDCraft",
-"stars": 170,
-"comments": 2
+"stars": 217,
+"comments": 3
 }
 },
 "paper-2612.03426": {
@@ -4155,7 +4155,7 @@
 "score": 2,
 "extra": {
 "github": "https://github.com/Ziruiwang409/Complete3D",
-"stars": 10,
+"stars": 17,
 "comments": 2
 }
 },
@@ -4171,7 +4171,7 @@
 "score": 2,
 "extra": {
 "github": "https://github.com/shamangary/lpegs",
-"stars": 2,
+"stars": 3,
 "comments": 2
 }
 },
@@ -4232,10 +4232,10 @@
 "alt_url": "https://arxiv.org/abs/2612.03907",
 "date": "2026-12-04",
 "summary": "Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes.",
-"score": 125,
+"score": 131,
 "extra": {
 "github": "https://github.com/zgcagi/Recurloop",
-"stars": 77,
+"stars": 78,
 "comments": 2
 }
 },
@@ -4248,7 +4248,7 @@
 "alt_url": "https://arxiv.org/abs/2612.04123",
 "date": "2026-12-04",
 "summary": "Sentence embeddings represent meaning as a single fixed-size vector, regardless of the complexity of the input sentence.",
-"score": 9,
+"score": 10,
 "extra": {
 "github": "https://github.com/SapienzaNLP/APE",
 "stars": 7,
@@ -4395,7 +4395,7 @@
 "score": 12,
 "extra": {
 "github": "https://github.com/CIntellifusion/Native-AR-Video",
-"stars": 21,
+"stars": 22,
 "comments": 2
 }
 },
@@ -4411,7 +4411,7 @@
 "score": 18,
 "extra": {
 "github": "https://github.com/aim-uofa/TTT-Drive",
-"stars": 10,
+"stars": 11,
 "comments": 2
 }
 },
@@ -4456,7 +4456,7 @@
 "alt_url": "https://arxiv.org/abs/2612.04357",
 "date": "2026-12-04",
 "summary": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons.",
-"score": 39,
+"score": 42,
 "extra": {
 "github": "https://github.com/yanghyeonseo/GPL",
 "stars": 4,
@@ -4523,7 +4523,7 @@
 "score": 4,
 "extra": {
 "github": "https://github.com/InSync-robotics/InSync",
-"stars": 37,
+"stars": 47,
 "comments": 2
 }
 },
@@ -4568,10 +4568,10 @@
 "alt_url": "https://arxiv.org/abs/2612.04657",
 "date": "2026-12-04",
 "summary": "From pre-training on human-written tokens to reinforcement learning on verifiable rewards (RLVR), obtaining cheaply verifiable data is the fuel for current large language models.",
-"score": 13,
+"score": 14,
 "extra": {
 "github": "https://github.com/ProjectPixelProof/PixelProof",
-"stars": 5,
+"stars": 6,
 "comments": 1
 }
 },
@@ -4587,7 +4587,7 @@
 "score": 2,
 "extra": {
 "github": "https://github.com/BinCVER/nostos",
-"stars": 2,
+"stars": 5,
 "comments": 2
 }
 },
@@ -4600,10 +4600,10 @@
 "alt_url": "https://arxiv.org/abs/2612.04814",
 "date": "2026-12-04",
 "summary": "Long-form generation is increasingly the dominant cost in high-throughput LLM serving and online reinforcement learning with verifiable rewards (RLVR).",
-"score": 3,
+"score": 4,
 "extra": {
 "github": "https://github.com/apple-aiml-research/ml-dStreamer",
-"stars": 21,
+"stars": 22,
 "comments": 2
 }
 },
@@ -4632,7 +4632,7 @@
 "alt_url": "https://arxiv.org/abs/2612.04936",
 "date": "2026-12-04",
 "summary": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development.",
-"score": 2,
+"score": 3,
 "extra": {
 "github": "",
 "stars": 0,
@@ -4680,10 +4680,10 @@
 "alt_url": "https://arxiv.org/abs/2612.05086",
 "date": "2026-12-04",
 "summary": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it.",
-"score": 96,
+"score": 103,
 "extra": {
 "github": "https://github.com/naver-ai/seoul-world-model-2",
-"stars": 63,
+"stars": 78,
 "comments": 3
 }
 },
@@ -4712,11 +4712,11 @@
 "alt_url": "https://arxiv.org/abs/2612.05163",
 "date": "2026-12-04",
 "summary": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments.",
-"score": 39,
+"score": 42,
 "extra": {
 "github": "",
 "stars": 0,
-"comments": 2
+"comments": 3
 }
 },
 "paper-2612.05164": {
@@ -4776,7 +4776,7 @@
 "alt_url": "https://arxiv.org/abs/2612.05396",
 "date": "2026-12-04",
 "summary": "Interactive world models must follow navigation commands and preserve spatial memory over long interactions. Existing benchmarks rarely evaluate interactions beyond several minutes.",
-"score": 32,
+"score": 33,
 "extra": {
 "github": "https://github.com/meituan-longcat/WBench-Long",
 "stars": 2,
@@ -4808,7 +4808,7 @@
 "alt_url": "https://arxiv.org/abs/2612.05439",
 "date": "2026-12-04",
 "summary": "Fine-grained vehicle recognition has largely been studied from ground-level views, while vision systems for future three-dimensional traffic will need to recognize vehicles from a wider range of viewpoints.",
-"score": 25,
+"score": 27,
 "extra": {
 "github": "",
 "stars": 0,
@@ -4856,7 +4856,7 @@
 "alt_url": "https://arxiv.org/abs/2612.05524",
 "date": "2026-12-04",
 "summary": "Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlow still suffer from diversity loss.",
-"score": 49,
+"score": 50,
 "extra": {
 "github": "",
 "stars": 0,
@@ -4872,10 +4872,10 @@
 "alt_url": "https://arxiv.org/abs/2612.05654",
 "date": "2026-12-04",
 "summary": "GPU kernels are the computational core of modern AI, yet a single correctness bug can silently corrupt frontier models and ML frameworks, putting training and inference at risk.",
-"score": 11,
+"score": 12,
 "extra": {
 "github": "https://github.com/TensorLean/TensorLean",
-"stars": 239,
+"stars": 249,
 "comments": 2
 }
 },
@@ -4888,7 +4888,7 @@
 "alt_url": "https://arxiv.org/abs/2612.05675",
 "date": "2026-12-04",
 "summary": "Over the past week, frontier AI labs and independent researchers have reported a series of results suggesting that general-purpose AI agents can draw on knowledge of proteins to perform tasks ranging from sequence understanding to protein design.",
-"score": 24,
+"score": 26,
 "extra": {
 "github": "https://github.com/google-research/dream-folding-bench",
 "stars": 7,
@@ -4904,10 +4904,10 @@
 "alt_url": "https://arxiv.org/abs/2612.05810",
 "date": "2026-12-04",
 "summary": "Transformers process information through deterministic token representations, leaving their associated uncertainty implicit.",
-"score": 12,
+"score": 14,
 "extra": {
 "github": "https://github.com/Hleephilip/ProbFormer_public",
-"stars": 5,
+"stars": 11,
 "comments": 2
 }
 },
@@ -4936,7 +4936,7 @@
 "alt_url": "https://arxiv.org/abs/2612.05986",
 "date": "2026-12-04",
 "summary": "The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state and shapes what follows.",
-"score": 23,
+"score": 24,
 "extra": {
 "github": "",
 "stars": 0,
@@ -4952,7 +4952,7 @@
 "alt_url": "https://arxiv.org/abs/2612.06003",
 "date": "2026-12-04",
 "summary": "We give a scalable recipe for training language flow models from scratch, geared toward the discrete nature of language and guided by an analysis of the noise level at which a token becomes decodable from its noisy embedding.",
-"score": 6,
+"score": 7,
 "extra": {
 "github": "",
 "stars": 0,
@@ -4984,11 +4984,11 @@
 "alt_url": "https://arxiv.org/abs/2612.06137",
 "date": "2026-12-04",
 "summary": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding…",
-"score": 37,
+"score": 40,
 "extra": {
 "github": "",
 "stars": 0,
-"comments": 2
+"comments": 3
 }
 },
 "paper-2612.06161": {
@@ -5019,7 +5019,7 @@
 "score": 7,
 "extra": {
 "github": "https://github.com/phai-lab/ViewNext",
-"stars": 88,
+"stars": 101,
 "comments": 4
 }
 },
@@ -5051,7 +5051,7 @@
 "score": 2,
 "extra": {
 "github": "https://github.com/phai-lab/IPE",
-"stars": 3,
+"stars": 5,
 "comments": 2
 }
 },
@@ -5064,11 +5064,11 @@
 "alt_url": "https://arxiv.org/abs/2612.06293",
 "date": "2026-12-04",
 "summary": "Many visual question answering (VQA) tasks on video depend on how specific objects move, change and interact, such as which one moved, what hit it, how many landed in a basket, or whether what happened was physically plausible.",
-"score": 3,
+"score": 4,
 "extra": {
 "github": "https://github.com/insait-institute/halotok",
 "stars": 1,
-"comments": 2
+"comments": 3
 }
 },
 "paper-2612.06298": {
@@ -5083,7 +5083,7 @@
 "score": 3,
 "extra": {
 "github": "https://github.com/viiika/DDMD-V",
-"stars": 4,
+"stars": 6,
 "comments": 2
 }
 },
@@ -5096,7 +5096,7 @@
 "alt_url": "https://arxiv.org/abs/2612.06302",
 "date": "2026-12-04",
 "summary": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited.",
-"score": 4,
+"score": 5,
 "extra": {
 "github": "",
 "stars": 0,
@@ -5112,7 +5112,7 @@
 "alt_url": "https://arxiv.org/abs/2612.06310",
 "date": "2026-12-04",
 "summary": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video.",
-"score": 34,
+"score": 35,
 "extra": {
 "github": "",
 "stars": 0,
@@ -5131,7 +5131,7 @@
 "score": 5,
 "extra": {
 "github": "https://github.com/PLAN-Lab/WDDQ",
-"stars": 7,
+"stars": 14,
 "comments": 2
 }
 },
@@ -5163,7 +5163,7 @@
 "score": 12,
 "extra": {
 "github": "https://github.com/samynhn/LiteCa",
-"stars": 11,
+"stars": 13,
 "comments": 2
 }
 },
@@ -5176,7 +5176,7 @@
 "alt_url": "https://arxiv.org/abs/2612.06322",
 "date": "2026-12-04",
 "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure.",
-"score": 77,
+"score": 81,
 "extra": {
 "github": "",
 "stars": 0,
