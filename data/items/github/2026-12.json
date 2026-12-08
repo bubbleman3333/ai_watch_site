@@ -7,7 +7,7 @@
 "url": "https://github.com/0xTaoZ/brain-recall",
 "date": "2026-12-04",
 "summary": "Raw-RAG memory framework for coding agents. Your agents forget; brain-recall remembers for all of them: Claude Code, Codex, Gemini CLI, OpenCode, Cursor. Any past answer in <1 ms with ~2k tokens inst…",
-"score": 38,
+"score": 39,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -51,6 +51,32 @@
 "license": ""
 }
 },
+"repo-EL4CTEO__rust-blender-mcp": {
+"id": "repo-EL4CTEO__rust-blender-mcp",
+"source": "github",
+"kind": "repo",
+"title": "EL4CTEO/rust-blender-mcp",
+"url": "https://github.com/EL4CTEO/rust-blender-mcp",
+"date": "2026-12-03",
+"summary": "Blender MCP, in Rust. 20x faster tool calls.",
+"score": 828,
+"extra": {
+"lang": "Rust",
+"topics": [
+"3d",
+"3d-modeling",
+"ai-agents",
+"blender",
+"blender-addon",
+"claude",
+"claude-code",
+"gamedev",
+"llm",
+"mcp"
+],
+"license": "Apache-2.0"
+}
+},
 "repo-HKUDS__Game-Anything": {
 "id": "repo-HKUDS__Game-Anything",
 "source": "github",
@@ -59,7 +85,7 @@
 "url": "https://github.com/HKUDS/Game-Anything",
 "date": "2026-12-06",
 "summary": "Game-Anything: Play Games. Learn Anything",
-"score": 791,
+"score": 2869,
 "extra": {
 "lang": "JavaScript",
 "topics": [
@@ -77,6 +103,26 @@
 "license": "MIT"
 }
 },
+"repo-Luban-Agents__Luban": {
+"id": "repo-Luban-Agents__Luban",
+"source": "github",
+"kind": "repo",
+"title": "Luban-Agents/Luban",
+"url": "https://github.com/Luban-Agents/Luban",
+"date": "2026-12-07",
+"summary": "Luban · 具身智能体框架 / Composable embodied agents with observable closed-loop execution.",
+"score": 42,
+"extra": {
+"lang": "Python",
+"topics": [
+"agents",
+"embodied-ai",
+"llm",
+"robotics"
+],
+"license": "Apache-2.0"
+}
+},
 "repo-PrivateInverter__ComfyUI": {
 "id": "repo-PrivateInverter__ComfyUI",
 "source": "github",
@@ -85,7 +131,7 @@
 "url": "https://github.com/PrivateInverter/ComfyUI",
 "date": "2026-12-02",
 "summary": "Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows. Fast, modular, reproducible.",
-"score": 208,
+"score": 205,
 "extra": {
 "lang": "",
 "topics": [
@@ -111,7 +157,7 @@
 "url": "https://github.com/Skywalker-yqz/CodingDINO",
 "date": "2026-12-01",
 "summary": "We introduce CodingDINO, a unified agentic reinforcement learning (RL) framework for learning internal visual representations through code-based reconstruction. Inspired by DINO, our approach uses ob…",
-"score": 67,
+"score": 75,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -137,7 +183,7 @@
 "url": "https://github.com/UCSC-VLAA/OpenEmbed",
 "date": "2026-12-01",
 "summary": "OpenEmbed: frontier multimodal embedding models (0.8B to 9B) with open data, code, and weights",
-"score": 54,
+"score": 58,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -155,6 +201,72 @@
 "license": "Apache-2.0"
 }
 },
+"repo-aporiafox__AI-Xue": {
+"id": "repo-aporiafox__AI-Xue",
+"source": "github",
+"kind": "repo",
+"title": "aporiafox/AI-Xue",
+"url": "https://github.com/aporiafox/AI-Xue",
+"date": "2026-12-04",
+"summary": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
+"score": 540,
+"extra": {
+"lang": "Typst",
+"topics": [
+"ai",
+"chinese",
+"education",
+"high-school",
+"llm",
+"textbook",
+"typst"
+],
+"license": "NOASSERTION"
+}
+},
+"repo-d3xvn__pawn": {
+"id": "repo-d3xvn__pawn",
+"source": "github",
+"kind": "repo",
+"title": "d3xvn/pawn",
+"url": "https://github.com/d3xvn/pawn",
+"date": "2026-12-06",
+"summary": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
+"score": 304,
+"extra": {
+"lang": "Python",
+"topics": [
+"ai",
+"chess",
+"chess-engine",
+"llm",
+"transformers"
+],
+"license": "MIT"
+}
+},
+"repo-felipebossolani__roadmap-engenharia-ia": {
+"id": "repo-felipebossolani__roadmap-engenharia-ia",
+"source": "github",
+"kind": "repo",
+"title": "felipebossolani/roadmap-engenharia-ia",
+"url": "https://github.com/felipebossolani/roadmap-engenharia-ia",
+"date": "2026-12-07",
+"summary": "Roadmap de Engenharia de IA em português, do backend à produção, com fontes para cada etapa",
+"score": 65,
+"extra": {
+"lang": "",
+"topics": [
+"agents",
+"ai-engineering",
+"llm",
+"portugues",
+"rag",
+"roadmap"
+],
+"license": "NOASSERTION"
+}
+},
 "repo-frontier-ai-next__ESpaDa": {
 "id": "repo-frontier-ai-next__ESpaDa",
 "source": "github",
@@ -163,7 +275,7 @@
 "url": "https://github.com/frontier-ai-next/ESpaDa",
 "date": "2026-12-04",
 "summary": "Egocentric image annotation pipeline and VLM-to-VLA transfer experiments.",
-"score": 39,
+"score": 40,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -181,6 +293,32 @@
 "license": "Apache-2.0"
 }
 },
+"repo-keirioriawy1989__freelane": {
+"id": "repo-keirioriawy1989__freelane",
+"source": "github",
+"kind": "repo",
+"title": "keirioriawy1989/freelane",
+"url": "https://github.com/keirioriawy1989/freelane",
+"date": "2026-12-06",
+"summary": "Free AI API for developers: 13 top models behind one OpenAI-compatible endpoint. Chat right in PowerShell or set up OpenCode with every model in one command.",
+"score": 67,
+"extra": {
+"lang": "",
+"topics": [
+"ai-api",
+"ai-coding-agent",
+"ai-gateway",
+"chat-completions",
+"coding-assistant",
+"dev",
+"developer-tools",
+"free-ai-api",
+"free-llm",
+"large-language-models"
+],
+"license": "MIT"
+}
+},
 "repo-l0K1ngg__how-to-train-your-gpt-zh": {
 "id": "repo-l0K1ngg__how-to-train-your-gpt-zh",
 "source": "github",
@@ -189,7 +327,7 @@
 "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
 "date": "2026-12-01",
 "summary": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
-"score": 472,
+"score": 591,
 "extra": {
 "lang": "Jupyter Notebook",
 "topics": [
@@ -202,6 +340,32 @@
 "pytorch",
 "transformer",
 "tutorial"
+],
+"license": "MIT"
+}
+},
+"repo-liebridunin1973__meshmuse": {
+"id": "repo-liebridunin1973__meshmuse",
+"source": "github",
+"kind": "repo",
+"title": "liebridunin1973/meshmuse",
+"url": "https://github.com/liebridunin1973/meshmuse",
+"date": "2026-12-07",
+"summary": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+"score": 565,
+"extra": {
+"lang": "",
+"topics": [
+"3d-modeling",
+"ai-3d",
+"ai-assistant",
+"automation",
+"blender",
+"blender-addon",
+"blender-extension",
+"creative-tools",
+"lighting",
+"llm"
 ],
 "license": "MIT"
 }
@@ -232,6 +396,32 @@
 "license": "MIT"
 }
 },
+"repo-mrnote-ai__MRNote": {
+"id": "repo-mrnote-ai__MRNote",
+"source": "github",
+"kind": "repo",
+"title": "mrnote-ai/MRNote",
+"url": "https://github.com/mrnote-ai/MRNote",
+"date": "2026-12-02",
+"summary": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built…",
+"score": 324,
+"extra": {
+"lang": "TypeScript",
+"topics": [
+"ai",
+"app",
+"crdt",
+"docx",
+"editor",
+"electron",
+"knowledge-base",
+"markdown",
+"mcp",
+"miro"
+],
+"license": "AGPL-3.0"
+}
+},
 "repo-okimesem1983__blender-ai-mcp-addon": {
 "id": "repo-okimesem1983__blender-ai-mcp-addon",
 "source": "github",
@@ -256,6 +446,32 @@
 "bpy"
 ],
 "license": "MIT"
+}
+},
+"repo-onuncapca1973__patchmind-free-api-for-blender": {
+"id": "repo-onuncapca1973__patchmind-free-api-for-blender",
+"source": "github",
+"kind": "repo",
+"title": "onuncapca1973/patchmind-free-api-for-blender",
+"url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+"date": "2026-12-07",
+"summary": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
+"score": 417,
+"extra": {
+"lang": "",
+"topics": [
+"3d-modeling",
+"3d-sculpting",
+"ai",
+"ai-materials",
+"ai-texturing",
+"blender",
+"blender-addon",
+"blender-extension",
+"creative-tools",
+"free-api"
+],
+"license": "GPL-3.0"
 }
 },
 "repo-rinbayconra1977__mit-institute-free-ai-api": {
@@ -284,6 +500,32 @@
 "license": "MIT"
 }
 },
+"repo-sarvarbekabdupattoyev__dictator-win": {
+"id": "repo-sarvarbekabdupattoyev__dictator-win",
+"source": "github",
+"kind": "repo",
+"title": "sarvarbekabdupattoyev/dictator-win",
+"url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+"date": "2026-12-03",
+"summary": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+"score": 819,
+"extra": {
+"lang": "Python",
+"topics": [
+"agent-memory",
+"ai-agent",
+"computer-use",
+"desktop-automation",
+"dictation",
+"docker",
+"hermes-agent",
+"mcp",
+"telegram",
+"telegram-bot"
+],
+"license": "Apache-2.0"
+}
+},
 "repo-seeARMS__keystone": {
 "id": "repo-seeARMS__keystone",
 "source": "github",
@@ -292,20 +534,20 @@
 "url": "https://github.com/seeARMS/keystone",
 "date": "2026-12-01",
 "summary": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
-"score": 1203,
+"score": 1339,
 "extra": {
 "lang": "Python",
 "topics": [
 "ai-key",
+"ai-port",
 "computer-vision",
+"face-recognition",
 "home-assistant",
 "homelab",
+"license-plate-recognition",
 "local-ai",
 "nvr",
-"ollama",
-"onvif",
-"pgvector",
-"proxmox"
+"ollama"
 ],
 "license": "Apache-2.0"
 }
@@ -318,7 +560,7 @@
 "url": "https://github.com/svetlovtech/capsa",
 "date": "2026-12-02",
 "summary": "Encrypted memory and knowledge base for AI agents: OKF markdown bundles in PostgreSQL with pgvector, served over MCP.",
-"score": 45,
+"score": 46,
 "extra": {
 "lang": "Go",
 "topics": [
@@ -344,7 +586,7 @@
 "url": "https://github.com/uni-medical/Sage-Med-Harness",
 "date": "2026-12-02",
 "summary": "An open component ecosystem for medical AI agents: discover capabilities, build agents, improve through task feedback.",
-"score": 40,
+"score": 62,
 "extra": {
 "lang": "JavaScript",
 "topics": [
@@ -356,6 +598,32 @@
 "skills"
 ],
 "license": "CC0-1.0"
+}
+},
+"repo-wquguru__cine-director": {
+"id": "repo-wquguru__cine-director",
+"source": "github",
+"kind": "repo",
+"title": "wquguru/cine-director",
+"url": "https://github.com/wquguru/cine-director",
+"date": "2026-12-03",
+"summary": "顶级视频创意工作者的SKILL（蒸馏版）",
+"score": 33,
+"extra": {
+"lang": "",
+"topics": [
+"agent-skills",
+"agents",
+"ai-video",
+"character-sheet",
+"claude-code",
+"codex",
+"gpt-image",
+"magi-2",
+"nano-banana",
+"prompt-engineering"
+],
+"license": "MIT"
 }
 },
 "repo-wrong-nebula__forma": {
@@ -382,6 +650,30 @@
 "license": "GPL-3.0"
 }
 },
+"repo-wrong-nebula__sculta": {
+"id": "repo-wrong-nebula__sculta",
+"source": "github",
+"kind": "repo",
+"title": "wrong-nebula/sculta",
+"url": "https://github.com/wrong-nebula/sculta",
+"date": "2026-12-02",
+"summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+"score": 13124,
+"extra": {
+"lang": "Rust",
+"topics": [
+"3d",
+"3mf",
+"ai-agents",
+"cad",
+"gltf",
+"mcp",
+"rust",
+"step"
+],
+"license": "GPL-3.0"
+}
+},
 "repo-yaojingang__boss-ai": {
 "id": "repo-yaojingang__boss-ai",
 "source": "github",
@@ -390,7 +682,7 @@
 "url": "https://github.com/yaojingang/boss-ai",
 "date": "2026-12-01",
 "summary": "BOSS AI｜团队 AI 工作台账与 OKR 目标管理。汇总 Codex、Claude Code 用量、任务与产出，支持日报、价值评估、Git / Skill / Agent 接入和企业独立部署。",
-"score": 53,
+"score": 71,
 "extra": {
 "lang": "TypeScript",
 "topics": [
@@ -404,6 +696,32 @@
 "nestjs",
 "okr",
 "react"
+],
+"license": "Apache-2.0"
+}
+},
+"repo-zjmdong__studypal": {
+"id": "repo-zjmdong__studypal",
+"source": "github",
+"kind": "repo",
+"title": "zjmdong/studypal",
+"url": "https://github.com/zjmdong/studypal",
+"date": "2026-12-04",
+"summary": "👆 Point at a step on paper, ask out loud, get a hint for that step. A nonintrusive multi-modal AI tutor · 会看纸面的无感多模态AI 学习伙伴",
+"score": 38,
+"extra": {
+"lang": "JavaScript",
+"topics": [
+"ai-tutor",
+"computer-vision",
+"deepseek",
+"edtech",
+"education",
+"homework-helper",
+"llm",
+"math",
+"multimodal",
+"onnxruntime"
 ],
 "license": "Apache-2.0"
 }
