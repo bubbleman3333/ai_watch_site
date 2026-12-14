@@ -33,7 +33,7 @@
 "url": "https://github.com/51bodila/all-uncensored-ai",
 "date": "2026-12-10",
 "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-"score": 5972,
+"score": 6420,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -59,7 +59,7 @@
 "url": "https://github.com/51bodila/awesome-chatgpt-trading",
 "date": "2026-12-11",
 "summary": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull…",
-"score": 924,
+"score": 1012,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -75,6 +75,28 @@
 "openai"
 ],
 "license": "NOASSERTION"
+}
+},
+"repo-51bodila__jailbreak-ai": {
+"id": "repo-51bodila__jailbreak-ai",
+"source": "github",
+"kind": "repo",
+"title": "51bodila/jailbreak-ai",
+"url": "https://github.com/51bodila/jailbreak-ai",
+"date": "2026-12-10",
+"summary": "Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt.",
+"score": 264,
+"extra": {
+"lang": "Python",
+"topics": [
+"abliteration",
+"gguf",
+"heretic",
+"llm",
+"mlx",
+"ollama"
+],
+"license": "AGPL-3.0"
 }
 },
 "repo-AvenueDamselBarrow__Voice-Mod": {
@@ -137,7 +159,7 @@
 "url": "https://github.com/BinCVER/nostos",
 "date": "2026-12-04",
 "summary": "Interactive AI world model with persistent 3D scene memory — explore, leave, and return to a consistent world while actors keep moving (Open Weights + Windows 11 single-GPU playable app)",
-"score": 113,
+"score": 152,
 "extra": {
 "lang": "",
 "topics": [
@@ -163,7 +185,7 @@
 "url": "https://github.com/DominikScholz/walzer",
 "date": "2026-12-07",
 "summary": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
-"score": 761,
+"score": 794,
 "extra": {
 "lang": "TypeScript",
 "topics": [
@@ -188,7 +210,7 @@
 "url": "https://github.com/EL4CTEO/rust-blender-mcp",
 "date": "2026-12-03",
 "summary": "Blender MCP, in Rust. 20x faster tool calls.",
-"score": 1390,
+"score": 1431,
 "extra": {
 "lang": "Rust",
 "topics": [
@@ -214,7 +236,7 @@
 "url": "https://github.com/FareedKhan-dev/thirty-agents",
 "date": "2026-12-02",
 "summary": "Thirty AI agent architectures, each built on the production problem it exists for and tested against the simplest design that could solve it. Every answer cached, so the course replays for free.",
-"score": 46,
+"score": 50,
 "extra": {
 "lang": "Jupyter Notebook",
 "topics": [
@@ -240,7 +262,7 @@
 "url": "https://github.com/Generated-Computers/GCPU",
 "date": "2026-12-09",
 "summary": "The operating system for AI agents, running entirely inside the GPU.",
-"score": 94,
+"score": 197,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -265,7 +287,7 @@
 "url": "https://github.com/HKUDS/Game-Anything",
 "date": "2026-12-06",
 "summary": "Game-Anything: Play Games. Learn Anything",
-"score": 6696,
+"score": 7190,
 "extra": {
 "lang": "JavaScript",
 "topics": [
@@ -283,6 +305,31 @@
 "license": "MIT"
 }
 },
+"repo-HansenChow__SafeLens": {
+"id": "repo-HansenChow__SafeLens",
+"source": "github",
+"kind": "repo",
+"title": "HansenChow/SafeLens",
+"url": "https://github.com/HansenChow/SafeLens",
+"date": "2026-12-14",
+"summary": "Factory visual safety monitoring MVP: YOLOv8 + ByteTrack restricted-zone & fire detection with 3-frame VLM verification and 10s H.264 MP4 evidence clips.",
+"score": 52,
+"extra": {
+"lang": "Python",
+"topics": [
+"computer-vision",
+"docker",
+"fastapi",
+"mediamtx",
+"ollama",
+"rtsp",
+"safety-monitoring",
+"vlm",
+"yolo"
+],
+"license": "MIT"
+}
+},
 "repo-Hazrat-Ali9__RAG-Embeddings-Semantic-Search": {
 "id": "repo-Hazrat-Ali9__RAG-Embeddings-Semantic-Search",
 "source": "github",
@@ -291,7 +338,7 @@
 "url": "https://github.com/Hazrat-Ali9/RAG-Embeddings-Semantic-Search",
 "date": "2026-12-10",
 "summary": "🐯 RAG 🦊 Embeddings 🐷 Semantic 🦫 Search 🐣 Engineering 🦜 is 🐸 a 🦖 comprehensive 🐲 knowledge 🦋 and 🐍 engineering 🐙 dedicated 🌺 to 🐛 designing 🌹 implementing 🪲 evaluating 🏵 and 🐳 optimizing 🦆 intelligent…",
-"score": 55,
+"score": 56,
 "extra": {
 "lang": "",
 "topics": [
@@ -339,7 +386,7 @@
 "url": "https://github.com/InternLM/Sage-Evolve",
 "date": "2026-12-01",
 "summary": "A post-training self-evolving framework, utilizes a dual-loop mechanism mutually driven by model optimization and dynamic observation to continuously identify capability gaps and validate optimizatio…",
-"score": 31,
+"score": 32,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -384,7 +431,7 @@
 "url": "https://github.com/Mr-Skeleton-Max/Ledger",
 "date": "2026-12-08",
 "summary": "Ledger: Sublinear KV-Cache Attention via Token Last Occurrences",
-"score": 83,
+"score": 102,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -409,7 +456,7 @@
 "url": "https://github.com/NVlabs/nanolize",
 "date": "2026-12-04",
 "summary": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors. Discord: https://discord.com/invite/dfVuTAB4GD",
-"score": 1026,
+"score": 1149,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -424,6 +471,32 @@
 "license": "Apache-2.0"
 }
 },
+"repo-O2eg__prompt-and-agent-engineering": {
+"id": "repo-O2eg__prompt-and-agent-engineering",
+"source": "github",
+"kind": "repo",
+"title": "O2eg/prompt-and-agent-engineering",
+"url": "https://github.com/O2eg/prompt-and-agent-engineering",
+"date": "2026-12-10",
+"summary": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+"score": 572,
+"extra": {
+"lang": "Python",
+"topics": [
+"agent-skills",
+"agentic-coding",
+"ai-agents",
+"code-review",
+"context-engineering",
+"large-language-models",
+"llm-evaluation",
+"prompt-engineering",
+"spec-driven-development",
+"textbook"
+],
+"license": "Apache-2.0"
+}
+},
 "repo-OpenDCAI__Coding2Anything": {
 "id": "repo-OpenDCAI__Coding2Anything",
 "source": "github",
@@ -432,7 +505,7 @@
 "url": "https://github.com/OpenDCAI/Coding2Anything",
 "date": "2026-12-10",
 "summary": "Coding2Anything: a survey of code as an interface for generation and control across seven application domains.",
-"score": 41,
+"score": 45,
 "extra": {
 "lang": "HTML",
 "topics": [
@@ -442,6 +515,31 @@
 "survey"
 ],
 "license": ""
+}
+},
+"repo-PavelCirkvencic__prolaz-alpr": {
+"id": "repo-PavelCirkvencic__prolaz-alpr",
+"source": "github",
+"kind": "repo",
+"title": "PavelCirkvencic/prolaz-alpr",
+"url": "https://github.com/PavelCirkvencic/prolaz-alpr",
+"date": "2026-12-12",
+"summary": "Offline Desktop ALPR & Simulated Access Control (YOLOv9-t + CCT-S v2, ONNX, PySide6, SQLite)",
+"score": 41,
+"extra": {
+"lang": "Python",
+"topics": [
+"alpr",
+"computer-vision",
+"macos",
+"ocr",
+"onnx",
+"pyside6",
+"python",
+"sqlite",
+"yolov9"
+],
+"license": "NOASSERTION"
 }
 },
 "repo-PentagonHunterSpike__GPT-Crawler-Knowledge": {
@@ -556,7 +654,7 @@
 "url": "https://github.com/Skywalker-yqz/CodingDINO",
 "date": "2026-12-01",
 "summary": "We introduce CodingDINO, a unified agentic reinforcement learning (RL) framework for learning internal visual representations through code-based reconstruction. Inspired by DINO, our approach uses ob…",
-"score": 89,
+"score": 91,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -582,7 +680,7 @@
 "url": "https://github.com/Steelman-Labs/dexter",
 "date": "2026-12-10",
 "summary": "Steelman Labs Dexter-1: a visual-language-action model for computer use",
-"score": 155,
+"score": 170,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -601,7 +699,7 @@
 "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
 "date": "2026-12-08",
 "summary": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
-"score": 359,
+"score": 396,
 "extra": {
 "lang": "Swift",
 "topics": [
@@ -627,7 +725,7 @@
 "url": "https://github.com/UCSC-VLAA/OpenEmbed",
 "date": "2026-12-01",
 "summary": "OpenEmbed: frontier multimodal embedding models (0.8B to 9B) with open data, code, and weights",
-"score": 66,
+"score": 67,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -645,6 +743,32 @@
 "license": "Apache-2.0"
 }
 },
+"repo-Zonghang-FU__Meeting-Me": {
+"id": "repo-Zonghang-FU__Meeting-Me",
+"source": "github",
+"kind": "repo",
+"title": "Zonghang-FU/Meeting-Me",
+"url": "https://github.com/Zonghang-FU/Meeting-Me",
+"date": "2026-12-07",
+"summary": "Tiny native macOS Swift AI meeting assistant & free Cluely alternative — near-human local real-time bilingual translation, GPU transcription, local Micro-RAG & live web-search Q&A.",
+"score": 47,
+"extra": {
+"lang": "Swift",
+"topics": [
+"ai-meeting-assistant",
+"apple-silicon",
+"bilingual-subtitles",
+"cluely-alternative",
+"live-translation",
+"local-rag",
+"macos",
+"meeting-assistant",
+"mlx",
+"offline-ai"
+],
+"license": "MIT"
+}
+},
 "repo-aporiafox__AI-Xue": {
 "id": "repo-aporiafox__AI-Xue",
 "source": "github",
@@ -653,7 +777,7 @@
 "url": "https://github.com/aporiafox/AI-Xue",
 "date": "2026-12-04",
 "summary": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
-"score": 888,
+"score": 919,
 "extra": {
 "lang": "Typst",
 "topics": [
@@ -728,7 +852,7 @@
 "url": "https://github.com/borealisalastor-byte/ai-vision-lab",
 "date": "2026-12-06",
 "summary": "Vestra: detect 191 everyday objects in any photo, entirely in your browser. YOLO-World + ONNX Runtime Web.",
-"score": 332,
+"score": 336,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -754,7 +878,7 @@
 "url": "https://github.com/clipy-recorder/video-to-markdown",
 "date": "2026-12-06",
 "summary": "Convert any video to Markdown for AI agents: YouTube, Loom or MP4 to a timestamped transcript, key moments and screenshots. Open source, no account. Powered by Clipy.",
-"score": 89,
+"score": 229,
 "extra": {
 "lang": "Shell",
 "topics": [
@@ -780,7 +904,7 @@
 "url": "https://github.com/d3xvn/pawn",
 "date": "2026-12-06",
 "summary": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
-"score": 377,
+"score": 380,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -801,7 +925,7 @@
 "url": "https://github.com/dyfcalid/code-any-shape",
 "date": "2026-12-07",
 "summary": "✏️ Code Any Shape: one image in, an editable 3D program out. A 4B vision-language model that writes GeoFunc programs (executed in Blender) in a single forward pass.",
-"score": 170,
+"score": 185,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -827,7 +951,7 @@
 "url": "https://github.com/erkamyaman/sleepytoken",
 "date": "2026-12-08",
 "summary": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-"score": 1111,
+"score": 1299,
 "extra": {
 "lang": "Rust",
 "topics": [
@@ -923,7 +1047,7 @@
 "url": "https://github.com/gogoymh/ontology-anything",
 "date": "2026-12-06",
 "summary": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
-"score": 434,
+"score": 580,
 "extra": {
 "lang": "Rust",
 "topics": [
@@ -949,7 +1073,7 @@
 "url": "https://github.com/hejingzhouai/geminidock",
 "date": "2026-12-12",
 "summary": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
-"score": 591,
+"score": 736,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -975,7 +1099,7 @@
 "url": "https://github.com/jibrinismail610/coregold-usdt-vcc-openai-aws-bedrock-astra-codex-managed-agents-billing-guide",
 "date": "2026-12-04",
 "summary": "OpenAI 与 AWS 扩大合作，开发者可在 Amazon Bedrock 直接调用 Astra 与 Codex 并体验长周期托管智能体——拓展聊聊云端跑大模型与托管 Agent 时，怎么用 CoreGold 虚拟卡 稳过 AWS 绑卡并防超支。",
-"score": 87,
+"score": 83,
 "extra": {
 "lang": "",
 "topics": [
@@ -1024,7 +1148,7 @@
 "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
 "date": "2026-12-01",
 "summary": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
-"score": 715,
+"score": 737,
 "extra": {
 "lang": "Jupyter Notebook",
 "topics": [
@@ -1049,7 +1173,7 @@
 "url": "https://github.com/liebridunin1973/meshmuse",
 "date": "2026-12-07",
 "summary": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-"score": 1438,
+"score": 1451,
 "extra": {
 "lang": "",
 "topics": [
@@ -1101,7 +1225,7 @@
 "url": "https://github.com/mingzi206-gh/GemBridge",
 "date": "2026-12-06",
 "summary": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run…",
-"score": 504,
+"score": 617,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -1126,7 +1250,7 @@
 "url": "https://github.com/mirabase/mirabase",
 "date": "2026-12-07",
 "summary": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
-"score": 157,
+"score": 200,
 "extra": {
 "lang": "TypeScript",
 "topics": [
@@ -1152,7 +1276,7 @@
 "url": "https://github.com/mrnote-ai/MRNote",
 "date": "2026-12-02",
 "summary": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built…",
-"score": 2593,
+"score": 2832,
 "extra": {
 "lang": "TypeScript",
 "topics": [
@@ -1178,7 +1302,7 @@
 "url": "https://github.com/nanafy/memhole",
 "date": "2026-12-03",
 "summary": "Your agent knows everything you ever did with it. With receipts. Works in Claude Code, Codex, Antigravity, pi and opencode. Runs on your machine, no account, no API key.",
-"score": 40,
+"score": 66,
 "extra": {
 "lang": "TypeScript",
 "topics": [
@@ -1230,7 +1354,7 @@
 "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
 "date": "2026-12-07",
 "summary": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
-"score": 716,
+"score": 717,
 "extra": {
 "lang": "",
 "topics": [
@@ -1256,7 +1380,7 @@
 "url": "https://github.com/otnc/discord-mcp-cli",
 "date": "2026-12-02",
 "summary": "Discord operations from the command line and MCP, with bot, webhook and OAuth2 auth.",
-"score": 76,
+"score": 80,
 "extra": {
 "lang": "TypeScript",
 "topics": [
@@ -1282,7 +1406,7 @@
 "url": "https://github.com/pihedy/laravel-cobol",
 "date": "2026-12-02",
 "summary": "The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally.",
-"score": 273,
+"score": 274,
 "extra": {
 "lang": "COBOL",
 "topics": [
@@ -1308,7 +1432,7 @@
 "url": "https://github.com/priyankavergadia/fde-cookbook",
 "date": "2026-12-11",
 "summary": "How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you.",
-"score": 85,
+"score": 162,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -1412,7 +1536,7 @@
 "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
 "date": "2026-12-03",
 "summary": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
-"score": 830,
+"score": 828,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -1438,7 +1562,7 @@
 "url": "https://github.com/savefimvasil/segsmith",
 "date": "2026-12-08",
 "summary": "Label thousands of photos locally with text prompts — SAM 3 masks cross-checked by OneFormer, exported to COCO, YOLO and Label Studio; no cloud.",
-"score": 129,
+"score": 130,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -1464,7 +1588,7 @@
 "url": "https://github.com/seeARMS/keystone",
 "date": "2026-12-01",
 "summary": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
-"score": 1483,
+"score": 1525,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -1490,7 +1614,7 @@
 "url": "https://github.com/simonice102-ctrl/coregold-usdt-vcc-tsinghua-future-city-forum-ai-digital-twins-compute-guide",
 "date": "2026-12-09",
 "summary": "At Tsinghua University's inaugural Future City Forum (Dec 9, 2026), scholars highlighted AI-driven urban digital twins and multi-source data modeling—see how simulation engineers, architects, and res…",
-"score": 47,
+"score": 50,
 "extra": {
 "lang": "",
 "topics": [
@@ -1538,7 +1662,7 @@
 "url": "https://github.com/synvia-corp/Open-Higgsfield",
 "date": "2026-12-04",
 "summary": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on…",
-"score": 289,
+"score": 293,
 "extra": {
 "lang": "JavaScript",
 "topics": [
@@ -1564,7 +1688,7 @@
 "url": "https://github.com/taskdeskdev/taskdesk",
 "date": "2026-12-03",
 "summary": "Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps.",
-"score": 78,
+"score": 121,
 "extra": {
 "lang": "TypeScript",
 "topics": [
@@ -1590,7 +1714,7 @@
 "url": "https://github.com/uni-medical/Sage-Med-Harness",
 "date": "2026-12-02",
 "summary": "An open component ecosystem for medical AI agents: discover capabilities, build agents, improve through task feedback.",
-"score": 82,
+"score": 83,
 "extra": {
 "lang": "JavaScript",
 "topics": [
@@ -1612,7 +1736,7 @@
 "url": "https://github.com/warpdotdev/open-factory-spec",
 "date": "2026-12-09",
 "summary": "Open Factory Spec is an open, declarative specification for building software factories.",
-"score": 1132,
+"score": 1271,
 "extra": {
 "lang": "",
 "topics": [
@@ -1635,7 +1759,7 @@
 "url": "https://github.com/withabdul/eling",
 "date": "2026-12-06",
 "summary": "Local-first, high-recall long-term memory engine for AI coding agents (Antigravity, Codex CLI, Cursor, OpenCode, and any MCP client) — built in Rust as a single SQLite-backed binary.",
-"score": 70,
+"score": 71,
 "extra": {
 "lang": "Rust",
 "topics": [
@@ -1661,7 +1785,7 @@
 "url": "https://github.com/wquguru/cine-director",
 "date": "2026-12-03",
 "summary": "顶级视频创意工作者的SKILL（蒸馏版）",
-"score": 49,
+"score": 50,
 "extra": {
 "lang": "",
 "topics": [
@@ -1711,7 +1835,7 @@
 "url": "https://github.com/wrong-nebula/sculta",
 "date": "2026-12-02",
 "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-"score": 21281,
+"score": 24745,
 "extra": {
 "lang": "Rust",
 "topics": [
@@ -1735,7 +1859,7 @@
 "url": "https://github.com/yaojingang/boss-ai",
 "date": "2026-12-01",
 "summary": "BOSS AI｜团队 AI 工作台账与 OKR 目标管理。汇总 Codex、Claude Code 用量、任务与产出，支持日报、价值评估、Git / Skill / Agent 接入和企业独立部署。",
-"score": 99,
+"score": 100,
 "extra": {
 "lang": "TypeScript",
 "topics": [
@@ -1761,7 +1885,7 @@
 "url": "https://github.com/zjmdong/studypal",
 "date": "2026-12-04",
 "summary": "👆 Point at a step on paper, ask out loud, get a hint for that step. A nonintrusive multi-modal AI tutor · 会看纸面的无感多模态AI 学习伙伴",
-"score": 73,
+"score": 82,
 "extra": {
 "lang": "Rust",
 "topics": [
