@@ -25,7 +25,7 @@
 "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
 "date": "2026-12-04",
 "summary": "",
-"score": 1070,
+"score": 1113,
 "extra": {
 "org": "CohereLabs",
 "publisher": "Cohere",
@@ -43,7 +43,7 @@
 "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
 "date": "2026-12-04",
 "summary": "",
-"score": 574,
+"score": 613,
 "extra": {
 "org": "CohereLabs",
 "publisher": "Cohere",
@@ -97,7 +97,7 @@
 "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
 "date": "2026-12-03",
 "summary": "",
-"score": 9817,
+"score": 10019,
 "extra": {
 "org": "Qwen",
 "publisher": "Qwen（Alibaba）",
@@ -115,7 +115,7 @@
 "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
 "date": "2026-12-03",
 "summary": "",
-"score": 1065,
+"score": 1101,
 "extra": {
 "org": "Qwen",
 "publisher": "Qwen（Alibaba）",
@@ -151,7 +151,7 @@
 "url": "https://huggingface.co/allenai/Molmo3-8B",
 "date": "2026-12-02",
 "summary": "",
-"score": 232,
+"score": 233,
 "extra": {
 "org": "allenai",
 "publisher": "Ai2",
@@ -187,7 +187,7 @@
 "url": "https://huggingface.co/allenai/specter3-base",
 "date": "2026-12-04",
 "summary": "",
-"score": 9,
+"score": 10,
 "extra": {
 "org": "allenai",
 "publisher": "Ai2",
@@ -269,6 +269,132 @@
 "lang": "en"
 }
 },
+"release-apple__FLiTo": {
+"id": "release-apple__FLiTo",
+"source": "releases",
+"kind": "release",
+"title": "apple/FLiTo",
+"url": "https://huggingface.co/apple/FLiTo",
+"date": "2026-12-14",
+"summary": "",
+"score": 17,
+"extra": {
+"org": "apple",
+"publisher": "Apple",
+"jp": false,
+"task": "image-to-3d",
+"downloads": 0,
+"lang": "en"
+}
+},
+"release-apple__simplefold2_155m": {
+"id": "release-apple__simplefold2_155m",
+"source": "releases",
+"kind": "release",
+"title": "apple/simplefold2_155m",
+"url": "https://huggingface.co/apple/simplefold2_155m",
+"date": "2026-12-08",
+"summary": "",
+"score": 0,
+"extra": {
+"org": "apple",
+"publisher": "Apple",
+"jp": false,
+"task": "",
+"downloads": 4,
+"lang": "en"
+}
+},
+"release-apple__simplefold2_3b": {
+"id": "release-apple__simplefold2_3b",
+"source": "releases",
+"kind": "release",
+"title": "apple/simplefold2_3b",
+"url": "https://huggingface.co/apple/simplefold2_3b",
+"date": "2026-12-08",
+"summary": "",
+"score": 2,
+"extra": {
+"org": "apple",
+"publisher": "Apple",
+"jp": false,
+"task": "",
+"downloads": 2,
+"lang": "en"
+}
+},
+"release-apple__simplefold2_3b_pdbonly": {
+"id": "release-apple__simplefold2_3b_pdbonly",
+"source": "releases",
+"kind": "release",
+"title": "apple/simplefold2_3b_pdbonly",
+"url": "https://huggingface.co/apple/simplefold2_3b_pdbonly",
+"date": "2026-12-08",
+"summary": "",
+"score": 0,
+"extra": {
+"org": "apple",
+"publisher": "Apple",
+"jp": false,
+"task": "",
+"downloads": 2,
+"lang": "en"
+}
+},
+"release-apple__simplefold2_410m": {
+"id": "release-apple__simplefold2_410m",
+"source": "releases",
+"kind": "release",
+"title": "apple/simplefold2_410m",
+"url": "https://huggingface.co/apple/simplefold2_410m",
+"date": "2026-12-08",
+"summary": "",
+"score": 0,
+"extra": {
+"org": "apple",
+"publisher": "Apple",
+"jp": false,
+"task": "",
+"downloads": 2,
+"lang": "en"
+}
+},
+"release-apple__simplefold2_850m": {
+"id": "release-apple__simplefold2_850m",
+"source": "releases",
+"kind": "release",
+"title": "apple/simplefold2_850m",
+"url": "https://huggingface.co/apple/simplefold2_850m",
+"date": "2026-12-08",
+"summary": "",
+"score": 0,
+"extra": {
+"org": "apple",
+"publisher": "Apple",
+"jp": false,
+"task": "",
+"downloads": 2,
+"lang": "en"
+}
+},
+"release-apple__simplefold2_confidence": {
+"id": "release-apple__simplefold2_confidence",
+"source": "releases",
+"kind": "release",
+"title": "apple/simplefold2_confidence",
+"url": "https://huggingface.co/apple/simplefold2_confidence",
+"date": "2026-12-08",
+"summary": "",
+"score": 0,
+"extra": {
+"org": "apple",
+"publisher": "Apple",
+"jp": false,
+"task": "",
+"downloads": 2,
+"lang": "en"
+}
+},
 "release-black-forest-labs__flung-8b": {
 "id": "release-black-forest-labs__flung-8b",
 "source": "releases",
@@ -277,7 +403,7 @@
 "url": "https://huggingface.co/black-forest-labs/flung-8b",
 "date": "2026-12-04",
 "summary": "",
-"score": 644,
+"score": 645,
 "extra": {
 "org": "black-forest-labs",
 "publisher": "Black Forest Labs",
@@ -295,7 +421,7 @@
 "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
 "date": "2026-12-12",
 "summary": "",
-"score": 2636,
+"score": 3011,
 "extra": {
 "org": "deepseek-ai",
 "publisher": "DeepSeek",
@@ -313,7 +439,7 @@
 "url": "https://huggingface.co/google/magenta-realtime-3",
 "date": "2026-12-07",
 "summary": "",
-"score": 555,
+"score": 601,
 "extra": {
 "org": "google",
 "publisher": "Google",
@@ -331,7 +457,7 @@
 "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
 "date": "2026-12-01",
 "summary": "",
-"score": 972,
+"score": 1012,
 "extra": {
 "org": "google",
 "publisher": "Google",
@@ -349,7 +475,7 @@
 "url": "https://huggingface.co/google/medgemma-2-E4B-it",
 "date": "2026-12-01",
 "summary": "",
-"score": 894,
+"score": 941,
 "extra": {
 "org": "google",
 "publisher": "Google",
@@ -547,13 +673,31 @@
 "url": "https://huggingface.co/microsoft/moge-3-vitl",
 "date": "2026-12-11",
 "summary": "",
-"score": 3,
+"score": 4,
 "extra": {
 "org": "microsoft",
 "publisher": "Microsoft",
 "jp": false,
 "task": "depth-estimation",
 "downloads": 0,
+"lang": "en"
+}
+},
+"release-nvidia__Amazon-FMR-Ergo-NVFP4": {
+"id": "release-nvidia__Amazon-FMR-Ergo-NVFP4",
+"source": "releases",
+"kind": "release",
+"title": "nvidia/Amazon-FMR-Ergo-NVFP4",
+"url": "https://huggingface.co/nvidia/Amazon-FMR-Ergo-NVFP4",
+"date": "2026-12-11",
+"summary": "",
+"score": 5,
+"extra": {
+"org": "nvidia",
+"publisher": "NVIDIA",
+"jp": false,
+"task": "text-generation",
+"downloads": 4,
 "lang": "en"
 }
 },
@@ -565,7 +709,7 @@
 "url": "https://huggingface.co/nvidia/EgoHand-v2-EA",
 "date": "2026-12-08",
 "summary": "",
-"score": 2,
+"score": 3,
 "extra": {
 "org": "nvidia",
 "publisher": "NVIDIA",
@@ -590,6 +734,24 @@
 "jp": false,
 "task": "graph-ml",
 "downloads": 0,
+"lang": "en"
+}
+},
+"release-nvidia__Qwen4-35B-A3B-NVFP4": {
+"id": "release-nvidia__Qwen4-35B-A3B-NVFP4",
+"source": "releases",
+"kind": "release",
+"title": "nvidia/Qwen4-35B-A3B-NVFP4",
+"url": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4",
+"date": "2026-12-14",
+"summary": "",
+"score": 65,
+"extra": {
+"org": "nvidia",
+"publisher": "NVIDIA",
+"jp": false,
+"task": "text-generation",
+"downloads": 7,
 "lang": "en"
 }
 },
@@ -637,7 +799,7 @@
 "url": "https://huggingface.co/nvidia/scenefields",
 "date": "2026-12-12",
 "summary": "",
-"score": 0,
+"score": 3,
 "extra": {
 "org": "nvidia",
 "publisher": "NVIDIA",
@@ -709,7 +871,7 @@
 "url": "https://huggingface.co/tencent/LIVoice-Simul-4B",
 "date": "2026-12-14",
 "summary": "",
-"score": 3,
+"score": 10,
 "extra": {
 "org": "tencent",
 "publisher": "Tencent",
@@ -781,7 +943,7 @@
 "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-0.9B",
 "date": "2026-12-07",
 "summary": "",
-"score": 42,
+"score": 44,
 "extra": {
 "org": "tencent",
 "publisher": "Tencent",
@@ -997,7 +1159,7 @@
 "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-9B",
 "date": "2026-12-07",
 "summary": "",
-"score": 21,
+"score": 22,
 "extra": {
 "org": "tencent",
 "publisher": "Tencent",
