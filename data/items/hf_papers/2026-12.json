@@ -216,7 +216,7 @@
 "alt_url": "https://arxiv.org/abs/2611.09218",
 "date": "2026-12-17",
 "summary": "Automated harness optimization improves agents by learning from trajectories and task feedback. Existing offline methods use reference answers to optimize harnesses for reuse on held-out tasks.",
-"score": 28,
+"score": 29,
 "extra": {
 "github": "",
 "stars": 0,
@@ -7531,7 +7531,7 @@
 "score": 4,
 "extra": {
 "github": "https://github.com/YeyingLab/LoopHR",
-"stars": 15,
+"stars": 17,
 "comments": 2
 }
 },
@@ -8232,7 +8232,7 @@
 "alt_url": "https://arxiv.org/abs/2612.11030",
 "date": "2026-12-18",
 "summary": "Language agents are now given work that runs far longer than one context window. Such work depends on state, what has been received, decided and promised so far, and agent systems hold it by compacting the context and by letting the agent write files.",
-"score": 3,
+"score": 4,
 "extra": {
 "github": "https://github.com/R0k1e/vendor-onboarding",
 "stars": 4,
@@ -8504,10 +8504,10 @@
 "alt_url": "https://arxiv.org/abs/2612.11568",
 "date": "2026-12-17",
 "summary": "AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and collaborative cost.",
-"score": 105,
+"score": 109,
 "extra": {
 "github": "https://github.com/Linxi000/attention-misalignment",
-"stars": 58,
+"stars": 59,
 "comments": 3
 }
 },
@@ -11112,7 +11112,7 @@
 "alt_url": "https://arxiv.org/abs/2612.17885",
 "date": "2026-12-18",
 "summary": "Interactive dashboards are critical for data analysis in healthcare, business, and other domains.",
-"score": 8,
+"score": 10,
 "extra": {
 "github": "https://github.com/DabiriAghdam/DashWorld",
 "stars": 2,
@@ -11480,7 +11480,7 @@
 "alt_url": "https://arxiv.org/abs/2612.19034",
 "date": "2026-12-17",
 "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery.",
-"score": 5,
+"score": 6,
 "extra": {
 "github": "https://github.com/sarapieri/plami",
 "stars": 11,
@@ -11960,11 +11960,11 @@
 "alt_url": "https://arxiv.org/abs/2612.21511",
 "date": "2026-12-18",
 "summary": "Users who hand a task to an LLM-based agent often depend on its final message to learn how the work went.",
-"score": 3,
+"score": 4,
 "extra": {
 "github": "",
 "stars": 0,
-"comments": 2
+"comments": 3
 }
 },
 "paper-2612.21677": {
@@ -11976,7 +11976,7 @@
 "alt_url": "https://arxiv.org/abs/2612.21677",
 "date": "2026-12-18",
 "summary": "Inspired by the success of vision-language models (VLMs), vision-language-action models (VLAs) have been proposed to extend pretrained VLMs to embodied decision-making with action prediction heads by training on robot data.",
-"score": 17,
+"score": 19,
 "extra": {
 "github": "https://github.com/Lydia-yang/ActAlign",
 "stars": 2,
@@ -11992,7 +11992,7 @@
 "alt_url": "https://arxiv.org/abs/2612.21694",
 "date": "2026-12-18",
 "summary": "Training-based instruction-guided video editing relies on paired supervision to learn the desired transformations while preserving unrelated content.",
-"score": 16,
+"score": 17,
 "extra": {
 "github": "",
 "stars": 0,
@@ -12056,7 +12056,7 @@
 "alt_url": "https://arxiv.org/abs/2612.21769",
 "date": "2026-12-17",
 "summary": "Autoregressive (AR) image generators represent images as sequences of discrete tokens produced by a vector-quantized (VQ) tokenizer.",
-"score": 42,
+"score": 43,
 "extra": {
 "github": "",
 "stars": 0,
@@ -12280,7 +12280,7 @@
 "alt_url": "https://arxiv.org/abs/2612.22854",
 "date": "2026-12-18",
 "summary": "Frontier large language models (LLMs) possess rich acoustic knowledge, yet can they truly read and write sound? We introduce AudioGram, a benchmark with 618 cases across 12 tasks in speech, general audio, and music.",
-"score": 20,
+"score": 21,
 "extra": {
 "github": "https://github.com/MM-Speech/AudioGram",
 "stars": 23,
@@ -12299,7 +12299,7 @@
 "score": 3,
 "extra": {
 "github": "https://github.com/facebookresearch/surround",
-"stars": 84,
+"stars": 105,
 "comments": 2
 }
 },
@@ -12376,7 +12376,7 @@
 "alt_url": "https://arxiv.org/abs/2612.23279",
 "date": "2026-12-18",
 "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed.",
-"score": 77,
+"score": 101,
 "extra": {
 "github": "https://github.com/lab260ai/AASIST4",
 "stars": 6,
@@ -12408,7 +12408,7 @@
 "alt_url": "https://arxiv.org/abs/2612.23707",
 "date": "2026-12-18",
 "summary": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies.",
-"score": 1,
+"score": 2,
 "extra": {
 "github": "https://github.com/facebookresearch/parry",
 "stars": 0,
@@ -12440,7 +12440,7 @@
 "alt_url": "https://arxiv.org/abs/2612.23913",
 "date": "2026-12-17",
 "summary": "World-action models (WAMs) couple future forecasting with robotic control, but their reliance on large video generators makes training costly and slows inference with iterative future synthesis.",
-"score": 37,
+"score": 38,
 "extra": {
 "github": "",
 "stars": 0,
@@ -12792,7 +12792,7 @@
 "alt_url": "https://arxiv.org/abs/2612.25282",
 "date": "2026-12-17",
 "summary": "Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering a path to automated improvement with less manual engineering.",
-"score": 17,
+"score": 18,
 "extra": {
 "github": "",
 "stars": 0,
@@ -12811,7 +12811,7 @@
 "score": 10,
 "extra": {
 "github": "https://github.com/brownvc/R3GAN2",
-"stars": 17,
+"stars": 22,
 "comments": 2
 }
 },
@@ -12840,7 +12840,7 @@
 "alt_url": "https://arxiv.org/abs/2612.25628",
 "date": "2026-12-18",
 "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next.",
-"score": 51,
+"score": 53,
 "extra": {
 "github": "",
 "stars": 0,
@@ -12872,7 +12872,7 @@
 "alt_url": "https://arxiv.org/abs/2612.25663",
 "date": "2026-12-17",
 "summary": "Automated harness optimization is a central research direction in the recursive self-improvement (RSI) of large language model (LLM) agents, aiming to improve agent capabilities through iterative harness modifications without updating model weights.",
-"score": 4,
+"score": 6,
 "extra": {
 "github": "https://github.com/UCSB-AI/NavRSI",
 "stars": 5,
@@ -12888,7 +12888,7 @@
 "alt_url": "https://arxiv.org/abs/2612.25719",
 "date": "2026-12-17",
 "summary": "A robot localizing a lumbar vertebra under a limited acquisition budget must choose each probe motion before it can see the candidate images. A clear view may repeat a boundary already observed and do little to reduce localization error.",
-"score": 15,
+"score": 16,
 "extra": {
 "github": "",
 "stars": 0,
@@ -12936,11 +12936,11 @@
 "alt_url": "https://arxiv.org/abs/2612.25928",
 "date": "2026-12-18",
 "summary": "In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no single reference answer exists.",
-"score": 18,
+"score": 19,
 "extra": {
 "github": "https://github.com/SpeedAI-Lab/Codar-Bio-Bench",
-"stars": 16,
-"comments": 4
+"stars": 17,
+"comments": 5
 }
 },
 "paper-2612.25958": {
@@ -12968,7 +12968,7 @@
 "alt_url": "https://arxiv.org/abs/2612.26075",
 "date": "2026-12-17",
 "summary": "Streaming video understanding (SVU) requires multimodal large language models (MLLMs) to answer queries over an unbounded video stream under a fixed memory budget.",
-"score": 43,
+"score": 44,
 "extra": {
 "github": "https://github.com/PolyU-VCLab/StreamDuo",
 "stars": 35,
@@ -13003,7 +13003,7 @@
 "score": 1,
 "extra": {
 "github": "https://github.com/yandanshu/AA-LIO",
-"stars": 17,
+"stars": 18,
 "comments": 2
 }
 },
@@ -13016,7 +13016,7 @@
 "alt_url": "https://arxiv.org/abs/2612.26190",
 "date": "2026-12-17",
 "summary": "Adapting Video Large Language Models (VideoLLMs) to new domains and tasks requires large-scale training data comprising relevant videos and reliable annotations, yet manually constructing such data is labor-intensive and prohibitively expensive.",
-"score": 20,
+"score": 22,
 "extra": {
 "github": "https://github.com/mlvlab/VideoFoundry",
 "stars": 15,
@@ -13099,7 +13099,7 @@
 "score": 3,
 "extra": {
 "github": "https://github.com/MidbrainAI/online-context-distillation",
-"stars": 2,
+"stars": 3,
 "comments": 2
 }
 },
@@ -13112,7 +13112,7 @@
 "alt_url": "https://arxiv.org/abs/2612.26425",
 "date": "2026-12-18",
 "summary": "Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates.",
-"score": 5,
+"score": 6,
 "extra": {
 "github": "",
 "stars": 0,
@@ -13131,7 +13131,7 @@
 "score": 13,
 "extra": {
 "github": "https://github.com/bminixhofer/implicit-neural-tokenizers",
-"stars": 13,
+"stars": 14,
 "comments": 2
 }
 },
@@ -13160,10 +13160,10 @@
 "alt_url": "https://arxiv.org/abs/2612.26709",
 "date": "2026-12-17",
 "summary": "In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations.",
-"score": 37,
+"score": 39,
 "extra": {
 "github": "https://github.com/NoizAI/AuraWorld",
-"stars": 182,
+"stars": 274,
 "comments": 2
 }
 },
@@ -13195,7 +13195,7 @@
 "score": 3,
 "extra": {
 "github": "https://github.com/sdkyuanpanda/FWEM",
-"stars": 4,
+"stars": 7,
 "comments": 4
 }
 },
@@ -13208,7 +13208,7 @@
 "alt_url": "https://arxiv.org/abs/2612.27215",
 "date": "2026-12-17",
 "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames.",
-"score": 19,
+"score": 20,
 "extra": {
 "github": "https://github.com/NVlabs/fastgen",
 "stars": 1163,
@@ -13227,7 +13227,7 @@
 "score": 17,
 "extra": {
 "github": "https://github.com/facebookresearch/DeFormer",
-"stars": 231,
+"stars": 354,
 "comments": 2
 }
 },
@@ -13240,10 +13240,10 @@
 "alt_url": "https://arxiv.org/abs/2612.27224",
 "date": "2026-12-17",
 "summary": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across diverse real-world scenes.",
-"score": 3,
+"score": 4,
 "extra": {
 "github": "https://github.com/fanegg/NanoRelive",
-"stars": 23,
+"stars": 27,
 "comments": 2
 }
 },
@@ -13272,7 +13272,7 @@
 "alt_url": "https://arxiv.org/abs/2612.27231",
 "date": "2026-12-17",
 "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma.",
-"score": 8,
+"score": 9,
 "extra": {
 "github": "",
 "stars": 0,
@@ -13288,11 +13288,11 @@
 "alt_url": "https://arxiv.org/abs/2612.27258",
 "date": "2026-12-18",
 "summary": "We propose Understudy, a training-free method that prevents text-to-image models from generating a protected IP, such as a copyrighted character, while preserving the rest of the user's request and IP-unrelated outputs.",
-"score": 4,
+"score": 5,
 "extra": {
 "github": "https://github.com/SonyResearch/Understudy",
 "stars": 0,
-"comments": 1
+"comments": 2
 }
 },
 "paper-2612.27404": {
@@ -13307,8 +13307,8 @@
 "score": 50,
 "extra": {
 "github": "https://github.com/worv-ai/COOK-E",
-"stars": 18,
-"comments": 2
+"stars": 20,
+"comments": 4
 }
 },
 "paper-2612.27478": {
@@ -13324,7 +13324,7 @@
 "extra": {
 "github": "https://github.com/Hansxsourse/PixelPrism",
 "stars": 3,
-"comments": 1
+"comments": 2
 }
 },
 "paper-2612.27545": {
@@ -13340,7 +13340,7 @@
 "extra": {
 "github": "",
 "stars": 0,
-"comments": 1
+"comments": 2
 }
 },
 "paper-2612.27713": {
@@ -13356,7 +13356,7 @@
 "extra": {
 "github": "",
 "stars": 0,
-"comments": 1
+"comments": 2
 }
 },
 "paper-2612.27739": {
@@ -13372,7 +13372,7 @@
 "extra": {
 "github": "https://github.com/bastoscostadavi/bsm-atlas",
 "stars": 1,
-"comments": 1
+"comments": 2
 }
 },
 "paper-2612.28028": {
@@ -13388,7 +13388,7 @@
 "extra": {
 "github": "",
 "stars": 0,
-"comments": 1
+"comments": 2
 }
 },
 "paper-2612.28044": {
@@ -13400,11 +13400,11 @@
 "alt_url": "https://arxiv.org/abs/2612.28044",
 "date": "2026-12-18",
 "summary": "As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harnesses, and environments under fixed tasks and grading criteria while persisting execution state to handle interruptions and enable process reus…",
-"score": 7,
+"score": 8,
 "extra": {
 "github": "https://github.com/ZJU-REAL/ageval",
 "stars": 87,
-"comments": 4
+"comments": 5
 }
 },
 "paper-2612.28106": {
@@ -13420,7 +13420,7 @@
 "extra": {
 "github": "https://github.com/tazolabs/DECIDE",
 "stars": 5,
-"comments": 1
+"comments": 2
 }
 },
 "paper-2612.28238": {
@@ -13436,7 +13436,7 @@
 "extra": {
 "github": "https://github.com/ModalityDance/Depth-MOPD",
 "stars": 0,
-"comments": 2
+"comments": 3
 }
 },
 "paper-2612.28290": {
@@ -13448,11 +13448,11 @@
 "alt_url": "https://arxiv.org/abs/2612.28290",
 "date": "2026-12-18",
 "summary": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps.",
-"score": 12,
+"score": 14,
 "extra": {
 "github": "https://github.com/cirrus-agents/cirrus-search",
-"stars": 75,
-"comments": 2
+"stars": 103,
+"comments": 3
 }
 },
 "paper-2612.28528": {
@@ -13468,7 +13468,7 @@
 "extra": {
 "github": "",
 "stars": 0,
-"comments": 1
+"comments": 2
 }
 },
 "paper-2612.28590": {
@@ -13483,8 +13483,8 @@
 "score": 22,
 "extra": {
 "github": "https://github.com/UNIA0735/roboforcing-code",
-"stars": 0,
-"comments": 2
+"stars": 1,
+"comments": 3
 }
 },
 "paper-2612.28814": {
@@ -13500,7 +13500,7 @@
 "extra": {
 "github": "https://github.com/ShawnChenn/FaithProfileBench",
 "stars": 1,
-"comments": 1
+"comments": 2
 }
 },
 "paper-2612.28817": {
@@ -13512,11 +13512,11 @@
 "alt_url": "https://arxiv.org/abs/2612.28817",
 "date": "2026-12-18",
 "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments?",
-"score": 82,
+"score": 88,
 "extra": {
 "github": "https://github.com/Tulirous/ARC-AGI-3D",
-"stars": 5,
-"comments": 2
+"stars": 7,
+"comments": 4
 }
 },
 "paper-2612.28819": {
@@ -13528,11 +13528,11 @@
 "alt_url": "https://arxiv.org/abs/2612.28819",
 "date": "2026-12-18",
 "summary": "Latent chain-of-thought (CoT) reasoning methods train LLMs to reason with continuous latent states, reducing language CoT tokens to a small fixed budget.",
-"score": 3,
+"score": 4,
 "extra": {
 "github": "https://github.com/Newiz430/Geometric-Decomposition",
 "stars": 1,
-"comments": 1
+"comments": 3
 }
 },
 "paper-2612.28870": {
@@ -13547,8 +13547,8 @@
 "score": 2,
 "extra": {
 "github": "https://github.com/yuqunw/PhyState",
-"stars": 1,
-"comments": 1
+"stars": 2,
+"comments": 2
 }
 },
 "paper-2612.28983": {
@@ -13564,7 +13564,7 @@
 "extra": {
 "github": "https://github.com/Open-X-Humanoid/Pelican-Sim2.0",
 "stars": 1,
-"comments": 1
+"comments": 2
 }
 },
 "paper-2612.29005": {
@@ -13576,11 +13576,11 @@
 "alt_url": "https://arxiv.org/abs/2612.29005",
 "date": "2026-12-18",
 "summary": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context.",
-"score": 42,
+"score": 43,
 "extra": {
 "github": "https://github.com/CoderChen01/agentic-behavioral-perception",
-"stars": 11,
-"comments": 1
+"stars": 18,
+"comments": 2
 }
 },
 "paper-2612.29037": {
@@ -13595,8 +13595,8 @@
 "score": 19,
 "extra": {
 "github": "https://github.com/iPPLab/DirectAct",
-"stars": 13,
-"comments": 1
+"stars": 14,
+"comments": 2
 }
 },
 "paper-2612.29072": {
@@ -13608,11 +13608,11 @@
 "alt_url": "https://arxiv.org/abs/2612.29072",
 "date": "2026-12-18",
 "summary": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward.",
-"score": 46,
+"score": 49,
 "extra": {
 "github": "https://github.com/czg1225/PEAR-Go",
-"stars": 58,
-"comments": 2
+"stars": 65,
+"comments": 3
 }
 },
 "paper-2612.29130": {
@@ -13624,11 +13624,11 @@
 "alt_url": "https://arxiv.org/abs/2612.29130",
 "date": "2026-12-18",
 "summary": "Stereoscopic video generation requires two views that agree on shared surfaces while coherently synthesizing regions visible to only one eye.",
-"score": 22,
+"score": 25,
 "extra": {
 "github": "https://github.com/IsraelBenDavid/StereoGraft",
-"stars": 18,
-"comments": 1
+"stars": 20,
+"comments": 2
 }
 },
 "paper-2612.29132": {
@@ -13640,11 +13640,11 @@
 "alt_url": "https://arxiv.org/abs/2612.29132",
 "date": "2026-12-18",
 "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements.",
-"score": 49,
+"score": 52,
 "extra": {
 "github": "https://github.com/LARK-AI-Lab/Recurva",
-"stars": 43,
-"comments": 1
+"stars": 47,
+"comments": 2
 }
 },
 "paper-2612.29142": {
@@ -13660,7 +13660,7 @@
 "extra": {
 "github": "https://github.com/UCR-Vision-and-Learning-Group/EMCoP",
 "stars": 9,
-"comments": 1
+"comments": 2
 }
 },
 "paper-2612.29160": {
@@ -13672,11 +13672,11 @@
 "alt_url": "https://arxiv.org/abs/2612.29160",
 "date": "2026-12-18",
 "summary": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging.",
-"score": 66,
+"score": 69,
 "extra": {
 "github": "https://github.com/DAGroup-PKU/ESPA",
-"stars": 24,
-"comments": 2
+"stars": 28,
+"comments": 3
 }
 },
 "paper-2612.29238": {
@@ -13688,11 +13688,11 @@
 "alt_url": "https://arxiv.org/abs/2612.29238",
 "date": "2026-12-18",
 "summary": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control.",
-"score": 58,
+"score": 59,
 "extra": {
 "github": "https://github.com/OpenEnvision/WorldAtlas",
-"stars": 177,
-"comments": 2
+"stars": 178,
+"comments": 3
 }
 },
 "paper-2612.29253": {
@@ -13708,7 +13708,7 @@
 "extra": {
 "github": "https://github.com/mazihan880/CodeVerifier",
 "stars": 2,
-"comments": 1
+"comments": 2
 }
 },
 "paper-2612.29300": {
@@ -13720,11 +13720,11 @@
 "alt_url": "https://arxiv.org/abs/2612.29300",
 "date": "2026-12-18",
 "summary": "About 250 poisoned documents backdoor language models regardless of corpus size, but in that finding the trigger never occurs in clean text. We vary counter-evidence: clean documents in which the trigger is followed by ordinary text.",
-"score": 4,
+"score": 5,
 "extra": {
 "github": "",
 "stars": 0,
-"comments": 1
+"comments": 2
 }
 },
 "paper-2612.29327": {
@@ -13736,11 +13736,11 @@
 "alt_url": "https://arxiv.org/abs/2612.29327",
 "date": "2026-12-18",
 "summary": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions.",
-"score": 3,
+"score": 4,
 "extra": {
 "github": "https://github.com/sambalshikhar/WelllLogBench",
-"stars": 0,
-"comments": 1
+"stars": 1,
+"comments": 3
 }
 },
 "paper-2612.29360": {
@@ -13756,7 +13756,7 @@
 "extra": {
 "github": "https://github.com/naver-ai/ICL4DepthPruning",
 "stars": 1,
-"comments": 1
+"comments": 2
 }
 },
 "paper-2612.29367": {
@@ -13768,11 +13768,11 @@
 "alt_url": "https://arxiv.org/abs/2612.29367",
 "date": "2026-12-18",
 "summary": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation.",
-"score": 3,
+"score": 5,
 "extra": {
 "github": "",
 "stars": 0,
-"comments": 1
+"comments": 2
 }
 },
 "paper-2612.29393": {
@@ -13784,11 +13784,11 @@
 "alt_url": "https://arxiv.org/abs/2612.29393",
 "date": "2026-12-18",
 "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments.",
-"score": 8,
+"score": 12,
 "extra": {
 "github": "https://github.com/apple-aiml-research/ml-flint",
 "stars": 3,
-"comments": 1
+"comments": 2
 }
 },
 "paper-2612.29408": {
@@ -13800,11 +13800,11 @@
 "alt_url": "https://arxiv.org/abs/2612.29408",
 "date": "2026-12-18",
 "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale.",
-"score": 47,
+"score": 48,
 "extra": {
 "github": "https://github.com/mbzuai-oryx/autocv-bench",
-"stars": 42,
-"comments": 3
+"stars": 48,
+"comments": 4
 }
 },
 "paper-2612.29437": {
@@ -13819,8 +13819,8 @@
 "score": 5,
 "extra": {
 "github": "https://github.com/yhsure/joint-discrete-diffusion",
-"stars": 4,
-"comments": 1
+"stars": 5,
+"comments": 2
 }
 },
 "paper-2612.29445": {
@@ -13832,11 +13832,11 @@
 "alt_url": "https://arxiv.org/abs/2612.29445",
 "date": "2026-12-18",
 "summary": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics.",
-"score": 10,
+"score": 11,
 "extra": {
 "github": "",
 "stars": 0,
-"comments": 1
+"comments": 2
 }
 },
 "paper-2612.29446": {
@@ -13848,11 +13848,11 @@
 "alt_url": "https://arxiv.org/abs/2612.29446",
 "date": "2026-12-18",
 "summary": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent answer serves as a self-de…",
-"score": 7,
+"score": 8,
 "extra": {
 "github": "https://github.com/mbzuai-oryx/Grounded-Self-Evolving-Curriculum",
-"stars": 7,
-"comments": 1
+"stars": 8,
+"comments": 2
 }
 },
 "paper-2612.29449": {
@@ -13867,8 +13867,8 @@
 "score": 2,
 "extra": {
 "github": "https://github.com/Inception3D/aMoMo",
-"stars": 11,
-"comments": 1
+"stars": 22,
+"comments": 2
 }
 }
 }
