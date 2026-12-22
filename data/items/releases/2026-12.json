@@ -13,7 +13,7 @@
 "publisher": "Cohere",
 "jp": false,
 "task": "",
-"downloads": 500,
+"downloads": 552,
 "lang": "en"
 }
 },
@@ -25,13 +25,13 @@
 "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
 "date": "2026-12-04",
 "summary": "",
-"score": 1242,
+"score": 1292,
 "extra": {
 "org": "CohereLabs",
 "publisher": "Cohere",
 "jp": false,
 "task": "automatic-speech-recognition",
-"downloads": 47635,
+"downloads": 49780,
 "lang": "en"
 }
 },
@@ -43,13 +43,13 @@
 "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
 "date": "2026-12-04",
 "summary": "",
-"score": 615,
+"score": 623,
 "extra": {
 "org": "CohereLabs",
 "publisher": "Cohere",
 "jp": false,
 "task": "automatic-speech-recognition",
-"downloads": 32673,
+"downloads": 33909,
 "lang": "en"
 }
 },
@@ -67,7 +67,7 @@
 "publisher": "Cohere",
 "jp": false,
 "task": "automatic-speech-recognition",
-"downloads": 1823,
+"downloads": 1886,
 "lang": "en"
 }
 },
@@ -85,7 +85,151 @@
 "publisher": "Cohere",
 "jp": false,
 "task": "automatic-speech-recognition",
-"downloads": 5405,
+"downloads": 5756,
+"lang": "en"
+}
+},
+"release-LiquidAI__LFM3-1.7B-DFlash2": {
+"id": "release-LiquidAI__LFM3-1.7B-DFlash2",
+"source": "releases",
+"kind": "release",
+"title": "LiquidAI/LFM3-1.7B-DFlash2",
+"url": "https://huggingface.co/LiquidAI/LFM3-1.7B-DFlash2",
+"date": "2026-12-04",
+"summary": "",
+"score": 17,
+"extra": {
+"org": "LiquidAI",
+"publisher": "Liquid AI",
+"jp": false,
+"task": "text-generation",
+"downloads": 12,
+"lang": "en"
+}
+},
+"release-LiquidAI__LFM3-1.7B-DFlash2-GGUF": {
+"id": "release-LiquidAI__LFM3-1.7B-DFlash2-GGUF",
+"source": "releases",
+"kind": "release",
+"title": "LiquidAI/LFM3-1.7B-DFlash2-GGUF",
+"url": "https://huggingface.co/LiquidAI/LFM3-1.7B-DFlash2-GGUF",
+"date": "2026-12-15",
+"summary": "",
+"score": 13,
+"extra": {
+"org": "LiquidAI",
+"publisher": "Liquid AI",
+"jp": false,
+"task": "text-generation",
+"downloads": 8,
+"lang": "en"
+}
+},
+"release-LiquidAI__LFM3-1.7B-DSpark": {
+"id": "release-LiquidAI__LFM3-1.7B-DSpark",
+"source": "releases",
+"kind": "release",
+"title": "LiquidAI/LFM3-1.7B-DSpark",
+"url": "https://huggingface.co/LiquidAI/LFM3-1.7B-DSpark",
+"date": "2026-12-05",
+"summary": "",
+"score": 10,
+"extra": {
+"org": "LiquidAI",
+"publisher": "Liquid AI",
+"jp": false,
+"task": "text-generation",
+"downloads": 8,
+"lang": "en"
+}
+},
+"release-LiquidAI__LFM3-1.7B-DSpark-GGUF": {
+"id": "release-LiquidAI__LFM3-1.7B-DSpark-GGUF",
+"source": "releases",
+"kind": "release",
+"title": "LiquidAI/LFM3-1.7B-DSpark-GGUF",
+"url": "https://huggingface.co/LiquidAI/LFM3-1.7B-DSpark-GGUF",
+"date": "2026-12-17",
+"summary": "",
+"score": 10,
+"extra": {
+"org": "LiquidAI",
+"publisher": "Liquid AI",
+"jp": false,
+"task": "text-generation",
+"downloads": 0,
+"lang": "en"
+}
+},
+"release-LiquidAI__LFM3-VL-2B-DFlash2": {
+"id": "release-LiquidAI__LFM3-VL-2B-DFlash2",
+"source": "releases",
+"kind": "release",
+"title": "LiquidAI/LFM3-VL-2B-DFlash2",
+"url": "https://huggingface.co/LiquidAI/LFM3-VL-2B-DFlash2",
+"date": "2026-12-04",
+"summary": "",
+"score": 13,
+"extra": {
+"org": "LiquidAI",
+"publisher": "Liquid AI",
+"jp": false,
+"task": "image-text-to-text",
+"downloads": 4,
+"lang": "en"
+}
+},
+"release-LiquidAI__LFM3-VL-2B-DFlash2-GGUF": {
+"id": "release-LiquidAI__LFM3-VL-2B-DFlash2-GGUF",
+"source": "releases",
+"kind": "release",
+"title": "LiquidAI/LFM3-VL-2B-DFlash2-GGUF",
+"url": "https://huggingface.co/LiquidAI/LFM3-VL-2B-DFlash2-GGUF",
+"date": "2026-12-15",
+"summary": "",
+"score": 12,
+"extra": {
+"org": "LiquidAI",
+"publisher": "Liquid AI",
+"jp": false,
+"task": "image-text-to-text",
+"downloads": 4,
+"lang": "en"
+}
+},
+"release-LiquidAI__LFM3-VL-2B-DSpark": {
+"id": "release-LiquidAI__LFM3-VL-2B-DSpark",
+"source": "releases",
+"kind": "release",
+"title": "LiquidAI/LFM3-VL-2B-DSpark",
+"url": "https://huggingface.co/LiquidAI/LFM3-VL-2B-DSpark",
+"date": "2026-12-05",
+"summary": "",
+"score": 10,
+"extra": {
+"org": "LiquidAI",
+"publisher": "Liquid AI",
+"jp": false,
+"task": "image-text-to-text",
+"downloads": 6,
+"lang": "en"
+}
+},
+"release-LiquidAI__LFM3-VL-2B-DSpark-GGUF": {
+"id": "release-LiquidAI__LFM3-VL-2B-DSpark-GGUF",
+"source": "releases",
+"kind": "release",
+"title": "LiquidAI/LFM3-VL-2B-DSpark-GGUF",
+"url": "https://huggingface.co/LiquidAI/LFM3-VL-2B-DSpark-GGUF",
+"date": "2026-12-17",
+"summary": "",
+"score": 9,
+"extra": {
+"org": "LiquidAI",
+"publisher": "Liquid AI",
+"jp": false,
+"task": "image-text-to-text",
+"downloads": 0,
 "lang": "en"
 }
 },
@@ -97,13 +241,13 @@
 "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
 "date": "2026-12-03",
 "summary": "",
-"score": 10916,
+"score": 11119,
 "extra": {
 "org": "Qwen",
 "publisher": "Qwen（Alibaba）",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 439362,
+"downloads": 455790,
 "lang": "en"
 }
 },
@@ -115,13 +259,13 @@
 "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
 "date": "2026-12-03",
 "summary": "",
-"score": 1135,
+"score": 1143,
 "extra": {
 "org": "Qwen",
 "publisher": "Qwen（Alibaba）",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 449286,
+"downloads": 456751,
 "lang": "en"
 }
 },
@@ -139,7 +283,7 @@
 "publisher": "Ai2",
 "jp": false,
 "task": "",
-"downloads": 615,
+"downloads": 655,
 "lang": "en"
 }
 },
@@ -151,13 +295,13 @@
 "url": "https://huggingface.co/allenai/Molmo3-8B",
 "date": "2026-12-02",
 "summary": "",
-"score": 226,
+"score": 227,
 "extra": {
 "org": "allenai",
 "publisher": "Ai2",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 11906,
+"downloads": 12382,
 "lang": "en"
 }
 },
@@ -169,13 +313,13 @@
 "url": "https://huggingface.co/allenai/Olmo-Research-Preview-72B-A4B-Base",
 "date": "2026-12-15",
 "summary": "",
-"score": 18,
+"score": 21,
 "extra": {
 "org": "allenai",
 "publisher": "Ai2",
 "jp": false,
 "task": "text-generation",
-"downloads": 4,
+"downloads": 9,
 "lang": "en"
 }
 },
@@ -193,7 +337,7 @@
 "publisher": "Ai2",
 "jp": false,
 "task": "",
-"downloads": 145,
+"downloads": 151,
 "lang": "en"
 }
 },
@@ -211,7 +355,7 @@
 "publisher": "Ai2",
 "jp": false,
 "task": "text-classification",
-"downloads": 416,
+"downloads": 447,
 "lang": "en"
 }
 },
@@ -223,13 +367,13 @@
 "url": "https://huggingface.co/allenai/molmoweb2_2B",
 "date": "2026-12-12",
 "summary": "",
-"score": 20,
+"score": 21,
 "extra": {
 "org": "allenai",
 "publisher": "Ai2",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 626,
+"downloads": 750,
 "lang": "en"
 }
 },
@@ -247,7 +391,7 @@
 "publisher": "Ai2",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 281,
+"downloads": 343,
 "lang": "en"
 }
 },
@@ -265,7 +409,7 @@
 "publisher": "Ai2",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 283,
+"downloads": 346,
 "lang": "en"
 }
 },
@@ -283,7 +427,7 @@
 "publisher": "Ai2",
 "jp": false,
 "task": "feature-extraction",
-"downloads": 1665,
+"downloads": 1730,
 "lang": "en"
 }
 },
@@ -301,7 +445,7 @@
 "publisher": "Ai2",
 "jp": false,
 "task": "feature-extraction",
-"downloads": 1235,
+"downloads": 1283,
 "lang": "en"
 }
 },
@@ -319,7 +463,7 @@
 "publisher": "Ai2",
 "jp": false,
 "task": "feature-extraction",
-"downloads": 640,
+"downloads": 679,
 "lang": "en"
 }
 },
@@ -337,7 +481,7 @@
 "publisher": "Ai2",
 "jp": false,
 "task": "feature-extraction",
-"downloads": 1478,
+"downloads": 1505,
 "lang": "en"
 }
 },
@@ -367,7 +511,7 @@
 "url": "https://huggingface.co/apple/FLiTo",
 "date": "2026-12-14",
 "summary": "",
-"score": 630,
+"score": 774,
 "extra": {
 "org": "apple",
 "publisher": "Apple",
@@ -409,7 +553,7 @@
 "publisher": "Apple",
 "jp": false,
 "task": "",
-"downloads": 40,
+"downloads": 44,
 "lang": "en"
 }
 },
@@ -427,7 +571,7 @@
 "publisher": "Apple",
 "jp": false,
 "task": "",
-"downloads": 11,
+"downloads": 13,
 "lang": "en"
 }
 },
@@ -445,7 +589,7 @@
 "publisher": "Apple",
 "jp": false,
 "task": "",
-"downloads": 8,
+"downloads": 9,
 "lang": "en"
 }
 },
@@ -463,7 +607,7 @@
 "publisher": "Apple",
 "jp": false,
 "task": "",
-"downloads": 9,
+"downloads": 11,
 "lang": "en"
 }
 },
@@ -481,7 +625,7 @@
 "publisher": "Apple",
 "jp": false,
 "task": "",
-"downloads": 24,
+"downloads": 26,
 "lang": "en"
 }
 },
@@ -493,13 +637,13 @@
 "url": "https://huggingface.co/black-forest-labs/flung-8b",
 "date": "2026-12-04",
 "summary": "",
-"score": 626,
+"score": 628,
 "extra": {
 "org": "black-forest-labs",
 "publisher": "Black Forest Labs",
 "jp": false,
 "task": "text-generation",
-"downloads": 8579,
+"downloads": 8939,
 "lang": "en"
 }
 },
@@ -511,13 +655,13 @@
 "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
 "date": "2026-12-12",
 "summary": "",
-"score": 4301,
+"score": 4553,
 "extra": {
 "org": "deepseek-ai",
 "publisher": "DeepSeek",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 121760,
+"downloads": 134345,
 "lang": "en"
 }
 },
@@ -535,7 +679,7 @@
 "publisher": "Google",
 "jp": false,
 "task": "",
-"downloads": 16989,
+"downloads": 31182,
 "lang": "en"
 }
 },
@@ -547,13 +691,13 @@
 "url": "https://huggingface.co/google/gmr-v4",
 "date": "2026-12-16",
 "summary": "",
-"score": 83,
+"score": 135,
 "extra": {
 "org": "google",
 "publisher": "Google",
 "jp": false,
 "task": "",
-"downloads": 23814,
+"downloads": 43613,
 "lang": "en"
 }
 },
@@ -571,7 +715,7 @@
 "publisher": "Google",
 "jp": false,
 "task": "",
-"downloads": 1719,
+"downloads": 2809,
 "lang": "en"
 }
 },
@@ -583,7 +727,7 @@
 "url": "https://huggingface.co/google/gnm-v4",
 "date": "2026-12-15",
 "summary": "",
-"score": 47,
+"score": 49,
 "extra": {
 "org": "google",
 "publisher": "Google",
@@ -601,13 +745,13 @@
 "url": "https://huggingface.co/google/magenta-realtime-3",
 "date": "2026-12-07",
 "summary": "",
-"score": 704,
+"score": 725,
 "extra": {
 "org": "google",
 "publisher": "Google",
 "jp": false,
 "task": "audio-to-audio",
-"downloads": 25496,
+"downloads": 26336,
 "lang": "en"
 }
 },
@@ -619,13 +763,13 @@
 "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
 "date": "2026-12-01",
 "summary": "",
-"score": 1033,
+"score": 1038,
 "extra": {
 "org": "google",
 "publisher": "Google",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 17796,
+"downloads": 18262,
 "lang": "en"
 }
 },
@@ -637,13 +781,13 @@
 "url": "https://huggingface.co/google/medgemma-2-E4B-it",
 "date": "2026-12-01",
 "summary": "",
-"score": 1029,
+"score": 1044,
 "extra": {
 "org": "google",
 "publisher": "Google",
 "jp": false,
 "task": "any-to-any",
-"downloads": 21152,
+"downloads": 21896,
 "lang": "en"
 }
 },
@@ -661,7 +805,7 @@
 "publisher": "IBM Granite",
 "jp": false,
 "task": "text-generation",
-"downloads": 496,
+"downloads": 638,
 "lang": "en"
 }
 },
@@ -679,7 +823,7 @@
 "publisher": "IBM Granite",
 "jp": false,
 "task": "",
-"downloads": 13908,
+"downloads": 14145,
 "lang": "en"
 }
 },
@@ -691,13 +835,13 @@
 "url": "https://huggingface.co/microsoft/Sico-GUI-0.8B",
 "date": "2026-12-04",
 "summary": "",
-"score": 14,
+"score": 15,
 "extra": {
 "org": "microsoft",
 "publisher": "Microsoft",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 1990,
+"downloads": 2059,
 "lang": "en"
 }
 },
@@ -715,7 +859,7 @@
 "publisher": "Microsoft",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 2886,
+"downloads": 2960,
 "lang": "en"
 }
 },
@@ -733,7 +877,7 @@
 "publisher": "Microsoft",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 3832,
+"downloads": 3936,
 "lang": "en"
 }
 },
@@ -745,13 +889,13 @@
 "url": "https://huggingface.co/microsoft/Sico-GUI-9B",
 "date": "2026-12-04",
 "summary": "",
-"score": 26,
+"score": 27,
 "extra": {
 "org": "microsoft",
 "publisher": "Microsoft",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 7069,
+"downloads": 7138,
 "lang": "en"
 }
 },
@@ -781,7 +925,7 @@
 "url": "https://huggingface.co/microsoft/moge-2-vitl",
 "date": "2026-12-11",
 "summary": "",
-"score": 13,
+"score": 14,
 "extra": {
 "org": "microsoft",
 "publisher": "Microsoft",
@@ -835,7 +979,7 @@
 "url": "https://huggingface.co/microsoft/moge-3-vitg",
 "date": "2026-12-11",
 "summary": "",
-"score": 25,
+"score": 28,
 "extra": {
 "org": "microsoft",
 "publisher": "Microsoft",
@@ -853,7 +997,7 @@
 "url": "https://huggingface.co/microsoft/moge-3-vitl",
 "date": "2026-12-11",
 "summary": "",
-"score": 7,
+"score": 8,
 "extra": {
 "org": "microsoft",
 "publisher": "Microsoft",
@@ -871,13 +1015,13 @@
 "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
 "date": "2026-12-16",
 "summary": "",
-"score": 731,
+"score": 823,
 "extra": {
 "org": "mistralai",
 "publisher": "Mistral AI",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 5548,
+"downloads": 6537,
 "lang": "en"
 }
 },
@@ -889,13 +1033,13 @@
 "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
 "date": "2026-12-16",
 "summary": "",
-"score": 1980,
+"score": 2234,
 "extra": {
 "org": "mistralai",
 "publisher": "Mistral AI",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 20465,
+"downloads": 24547,
 "lang": "en"
 }
 },
@@ -913,7 +1057,7 @@
 "publisher": "NVIDIA",
 "jp": false,
 "task": "text-generation",
-"downloads": 446,
+"downloads": 495,
 "lang": "en"
 }
 },
@@ -925,7 +1069,7 @@
 "url": "https://huggingface.co/nvidia/DenseReward",
 "date": "2026-12-08",
 "summary": "",
-"score": 3,
+"score": 5,
 "extra": {
 "org": "nvidia",
 "publisher": "NVIDIA",
@@ -979,13 +1123,31 @@
 "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
 "date": "2026-12-18",
 "summary": "",
-"score": 434,
+"score": 742,
 "extra": {
 "org": "nvidia",
 "publisher": "NVIDIA",
 "jp": false,
 "task": "text-generation",
-"downloads": 4868,
+"downloads": 7907,
+"lang": "en"
+}
+},
+"release-nvidia__Qwen4-35B-A3B-FP4-Local": {
+"id": "release-nvidia__Qwen4-35B-A3B-FP4-Local",
+"source": "releases",
+"kind": "release",
+"title": "nvidia/Qwen4-35B-A3B-FP4-Local",
+"url": "https://huggingface.co/nvidia/Qwen4-35B-A3B-FP4-Local",
+"date": "2026-12-16",
+"summary": "",
+"score": 4,
+"extra": {
+"org": "nvidia",
+"publisher": "NVIDIA",
+"jp": false,
+"task": "image-text-to-text",
+"downloads": 19,
 "lang": "en"
 }
 },
@@ -997,13 +1159,13 @@
 "url": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4",
 "date": "2026-12-14",
 "summary": "",
-"score": 320,
+"score": 370,
 "extra": {
 "org": "nvidia",
 "publisher": "NVIDIA",
 "jp": false,
 "task": "text-generation",
-"downloads": 10551,
+"downloads": 11685,
 "lang": "en"
 }
 },
@@ -1021,7 +1183,7 @@
 "publisher": "NVIDIA",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 3587,
+"downloads": 3728,
 "lang": "en"
 }
 },
@@ -1051,7 +1213,7 @@
 "url": "https://huggingface.co/nvidia/scenefields",
 "date": "2026-12-12",
 "summary": "",
-"score": 6,
+"score": 8,
 "extra": {
 "org": "nvidia",
 "publisher": "NVIDIA",
@@ -1075,7 +1237,7 @@
 "publisher": "Preferred Networks",
 "jp": true,
 "task": "image-text-to-text",
-"downloads": 189,
+"downloads": 190,
 "lang": "ja"
 }
 },
@@ -1093,7 +1255,7 @@
 "publisher": "Preferred Networks",
 "jp": true,
 "task": "image-text-to-text",
-"downloads": 140,
+"downloads": 142,
 "lang": "ja"
 }
 },
@@ -1105,13 +1267,13 @@
 "url": "https://huggingface.co/stockmark/Stockmark-OCR",
 "date": "2026-12-02",
 "summary": "",
-"score": 10,
+"score": 11,
 "extra": {
 "org": "stockmark",
 "publisher": "ストックマーク",
 "jp": true,
 "task": "image-text-to-text",
-"downloads": 2088,
+"downloads": 2159,
 "lang": "ja"
 }
 },
@@ -1123,13 +1285,13 @@
 "url": "https://huggingface.co/tencent/LIVoice-Simul-4B",
 "date": "2026-12-14",
 "summary": "",
-"score": 22,
+"score": 23,
 "extra": {
 "org": "tencent",
 "publisher": "Tencent",
 "jp": false,
 "task": "audio-to-audio",
-"downloads": 211,
+"downloads": 238,
 "lang": "en"
 }
 },
@@ -1141,13 +1303,13 @@
 "url": "https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8",
 "date": "2026-12-17",
 "summary": "",
-"score": 23,
+"score": 26,
 "extra": {
 "org": "tencent",
 "publisher": "Tencent",
 "jp": false,
 "task": "text-generation",
-"downloads": 3696,
+"downloads": 4533,
 "lang": "en"
 }
 },
@@ -1165,7 +1327,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "feature-extraction",
-"downloads": 1835,
+"downloads": 1859,
 "lang": "en"
 }
 },
@@ -1183,7 +1345,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "feature-extraction",
-"downloads": 1314,
+"downloads": 1341,
 "lang": "en"
 }
 },
@@ -1201,7 +1363,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "feature-extraction",
-"downloads": 1769,
+"downloads": 2152,
 "lang": "en"
 }
 },
@@ -1219,7 +1381,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "feature-extraction",
-"downloads": 3034,
+"downloads": 3157,
 "lang": "en"
 }
 },
@@ -1237,7 +1399,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "feature-extraction",
-"downloads": 275,
+"downloads": 287,
 "lang": "en"
 }
 },
@@ -1255,7 +1417,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "feature-extraction",
-"downloads": 10539,
+"downloads": 10648,
 "lang": "en"
 }
 },
@@ -1273,7 +1435,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "feature-extraction",
-"downloads": 1905,
+"downloads": 2041,
 "lang": "en"
 }
 },
@@ -1291,7 +1453,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "feature-extraction",
-"downloads": 349,
+"downloads": 360,
 "lang": "en"
 }
 },
@@ -1309,7 +1471,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "feature-extraction",
-"downloads": 54007,
+"downloads": 54107,
 "lang": "en"
 }
 },
@@ -1327,7 +1489,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "feature-extraction",
-"downloads": 1456,
+"downloads": 1511,
 "lang": "en"
 }
 },
@@ -1345,7 +1507,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "feature-extraction",
-"downloads": 268,
+"downloads": 278,
 "lang": "en"
 }
 },
@@ -1363,7 +1525,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "feature-extraction",
-"downloads": 2353,
+"downloads": 2393,
 "lang": "en"
 }
 },
@@ -1381,7 +1543,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "feature-extraction",
-"downloads": 2154,
+"downloads": 2200,
 "lang": "en"
 }
 },
@@ -1399,7 +1561,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "feature-extraction",
-"downloads": 323,
+"downloads": 333,
 "lang": "en"
 }
 },
@@ -1417,7 +1579,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "feature-extraction",
-"downloads": 3212,
+"downloads": 3397,
 "lang": "en"
 }
 },
@@ -1435,7 +1597,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "feature-extraction",
-"downloads": 3312,
+"downloads": 3481,
 "lang": "en"
 }
 },
@@ -1453,7 +1615,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "feature-extraction",
-"downloads": 4785,
+"downloads": 4807,
 "lang": "en"
 }
 },
@@ -1471,7 +1633,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "feature-extraction",
-"downloads": 3261,
+"downloads": 3742,
 "lang": "en"
 }
 },
@@ -1489,7 +1651,7 @@
 "publisher": "Tencent",
 "jp": false,
 "task": "image-text-to-text",
-"downloads": 3699,
+"downloads": 3715,
 "lang": "en"
 }
 }

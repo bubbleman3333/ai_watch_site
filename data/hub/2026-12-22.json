@@ -1,0 +1,550 @@
+{
+"datasets": [
+{
+"downloads": 866589,
+"id": "google/physical-engineerings-last-exam",
+"likes": 1058,
+"tags": [
+"task_categories:text-generation",
+"task_categories:question-answering",
+"language:en"
+]
+},
+{
+"downloads": 78939,
+"id": "harness-hub/UltraTerminal",
+"likes": 836,
+"tags": [
+"language:en"
+]
+},
+{
+"downloads": 7155,
+"id": "cyberplayground-bench/cyberplayground",
+"likes": 213,
+"tags": [
+"language:en"
+]
+},
+{
+"downloads": 8925,
+"id": "DSFFGFG456/fable-5-coding-and-debugging-traces",
+"likes": 342,
+"tags": [
+"task_categories:text-generation",
+"language:en"
+]
+},
+{
+"downloads": 0,
+"id": "maurienne-ai/annas_archive_index_2026-02-08_parquet",
+"likes": 48,
+"tags": []
+},
+{
+"downloads": 11523,
+"id": "r3nzsec/air-ds-2026-001-artex-mizan-chain",
+"likes": 604,
+"tags": [
+"language:en"
+]
+},
+{
+"downloads": 8725,
+"id": "ernie-research/Unlimited-SVG-Bench",
+"likes": 200,
+"tags": [
+"task_categories:image-to-text",
+"language:zh",
+"language:en"
+]
+},
+{
+"downloads": 24378,
+"id": "RPGForgeAI/librivox-character-voices",
+"likes": 630,
+"tags": [
+"task_categories:text-to-speech",
+"language:en"
+]
+},
+{
+"downloads": 1806,
+"id": "baselabs/nibbling-environments",
+"likes": 199,
+"tags": [
+"language:en"
+]
+},
+{
+"downloads": 2532579,
+"id": "nvidia/simready-assets",
+"likes": 2531,
+"tags": []
+},
+{
+"downloads": 26011,
+"id": "Spawning/PD12M",
+"likes": 393,
+"tags": [
+"language:en"
+]
+},
+{
+"downloads": 496681,
+"id": "HuggingFaceFW/fineweb",
+"likes": 3933,
+"tags": [
+"task_categories:text-generation",
+"language:en"
+]
+},
+{
+"downloads": 32199,
+"id": "gaia-benchmark/GAIA",
+"likes": 1464,
+"tags": [
+"language:en"
+]
+},
+{
+"downloads": 10321,
+"id": "TheAgenticDataCompany/open-yap-1k",
+"likes": 800,
+"tags": [
+"task_categories:audio-to-audio",
+"task_categories:automatic-speech-recognition",
+"task_categories:text-to-speech",
+"language:en"
+]
+},
+{
+"downloads": 2838,
+"id": "WhitzardAgent/CyberSecurity-1M",
+"likes": 493,
+"tags": [
+"task_categories:text-generation",
+"task_categories:summarization",
+"task_categories:question-answering",
+"task_categories:text-classification",
+"language:en",
+"language:zh"
+]
+},
+{
+"downloads": 1822,
+"id": "nvidia/Nemotron-Personas-Malaysia",
+"likes": 148,
+"tags": [
+"task_categories:text-generation",
+"language:ms"
+]
+},
+{
+"downloads": 5074,
+"id": "MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
+"likes": 1101,
+"tags": [
+"task_categories:text-generation",
+"task_categories:question-answering",
+"language:en"
+]
+},
+{
+"downloads": 49780,
+"id": "liumindmind/Fable-Kawaii-3D-ThreeJS",
+"likes": 662,
+"tags": [
+"task_categories:text-generation",
+"language:en",
+"language:zh",
+"language:ja"
+]
+},
+{
+"downloads": 6553,
+"id": "biglam/historical-newspaper-photographs",
+"likes": 326,
+"tags": [
+"task_categories:image-feature-extraction",
+"task_categories:zero-shot-image-classification",
+"task_categories:image-to-text",
+"language:de",
+"language:en",
+"language:et"
+]
+},
+{
+"downloads": 181,
+"id": "TinyNX/GroundInstruct",
+"likes": 35,
+"tags": [
+"task_categories:text-generation",
+"language:en"
+]
+},
+{
+"downloads": 20844,
+"id": "bones-studio/seed",
+"likes": 1087,
+"tags": [
+"task_categories:robotics",
+"task_categories:text-to-video",
+"task_categories:video-text-to-text",
+"language:en"
+]
+},
+{
+"downloads": 10490,
+"id": "AgentCyberRange/WebExploitBench-v1.2",
+"likes": 245,
+"tags": []
+},
+{
+"downloads": 6304,
+"id": "harness-hub/UltraCyber",
+"likes": 490,
+"tags": [
+"language:en"
+]
+},
+{
+"downloads": 74673,
+"id": "cais/hle",
+"likes": 1342,
+"tags": []
+},
+{
+"downloads": 281441,
+"id": "nvidia/PhysicalAI-Autonomous-Vehicles",
+"likes": 1713,
+"tags": []
+},
+{
+"downloads": 2231,
+"id": "HuggingFaceSwarms/antbench",
+"likes": 158,
+"tags": [
+"language:en"
+]
+},
+{
+"downloads": 98954,
+"id": "ILSVRC/imagenet-1k",
+"likes": 1738,
+"tags": [
+"task_categories:image-classification",
+"language:en"
+]
+},
+{
+"downloads": 148151,
+"id": "commoncrawl/atlantic-cc-v1.0",
+"likes": 658,
+"tags": [
+"task_categories:text-generation"
+]
+},
+{
+"downloads": 85973,
+"id": "ArnieRamesh/CounterStrike-Dataset",
+"likes": 679,
+"tags": [
+"task_categories:reinforcement-learning",
+"task_categories:image-segmentation",
+"task_categories:depth-estimation",
+"task_categories:object-detection"
+]
+},
+{
+"downloads": 16500,
+"id": "llamaindex/BackOfficeBench",
+"likes": 162,
+"tags": [
+"language:en"
+]
+}
+],
+"spaces": [
+{
+"desc": "",
+"id": "harness-hub/harness-leaderboard",
+"likes": 980,
+"sdk": "docker",
+"title": ""
+},
+{
+"desc": "",
+"id": "hugging-apps/bfs-best-face-swap",
+"likes": 1465,
+"sdk": "gradio",
+"title": ""
+},
+{
+"desc": "",
+"id": "Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
+"likes": 153,
+"sdk": "gradio",
+"title": ""
+},
+{
+"desc": "",
+"id": "facebook/ActionMeshV2",
+"likes": 77,
+"sdk": "gradio",
+"title": ""
+},
+{
+"desc": "",
+"id": "HuggingFaceTB/smol-training-playbook",
+"likes": 3513,
+"sdk": "docker",
+"title": ""
+},
+{
+"desc": "",
+"id": "ACE-Music/ACE-Music-V1-Flash",
+"likes": 130,
+"sdk": "gradio",
+"title": ""
+},
+{
+"desc": "",
+"id": "Poij3012/Myspace",
+"likes": 100,
+"sdk": "gradio",
+"title": ""
+},
+{
+"desc": "",
+"id": "Amazon-FAR/Ora",
+"likes": 68,
+"sdk": "docker",
+"title": ""
+},
+{
+"desc": "",
+"id": "Lakonik/pi-H3",
+"likes": 556,
+"sdk": "gradio",
+"title": ""
+},
+{
+"desc": "",
+"id": "MiniMaxAI/minimax-h3-image",
+"likes": 718,
+"sdk": "gradio",
+"title": ""
+},
+{
+"desc": "",
+"id": "webgpu-kernels/diffusers.js",
+"likes": 52,
+"sdk": "static",
+"title": ""
+},
+{
+"desc": "",
+"id": "Daankular/qwen-image-2.1-uncensored-aio-loras",
+"likes": 418,
+"sdk": "gradio",
+"title": ""
+},
+{
+"desc": "",
+"id": "zerogpu-aoti/wan2-2-fp8da-aoti-faster",
+"likes": 4050,
+"sdk": "gradio",
+"title": ""
+},
+{
+"desc": "",
+"id": "KingNish/Chotu-TTS",
+"likes": 43,
+"sdk": "static",
+"title": ""
+},
+{
+"desc": "",
+"id": "AST-1320/Qwen-2511-Plus-Flux.2-klein",
+"likes": 542,
+"sdk": "gradio",
+"title": ""
+},
+{
+"desc": "",
+"id": "unisper/Krea2T-Revamped-unrestricted",
+"likes": 59,
+"sdk": "gradio",
+"title": ""
+},
+{
+"desc": "",
+"id": "PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental",
+"likes": 64,
+"sdk": "gradio",
+"title": ""
+},
+{
+"desc": "",
+"id": "facebook/grog3d",
+"likes": 69,
+"sdk": "gradio",
+"title": ""
+},
+{
+"desc": "",
+"id": "kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+"likes": 469,
+"sdk": "gradio",
+"title": ""
+},
+{
+"desc": "",
+"id": "CohereLabs/cohere-transcribe-2.0",
+"likes": 180,
+"sdk": "gradio",
+"title": ""
+},
+{
+"desc": "",
+"id": "townbox/FLiTo",
+"likes": 32,
+"sdk": "gradio",
+"title": ""
+},
+{
+"desc": "",
+"id": "webml-community/songpress-studio",
+"likes": 32,
+"sdk": "static",
+"title": ""
+},
+{
+"desc": "",
+"id": "AST-1320/Wan-2.2-14B-Image-to-Video-Lightning",
+"likes": 119,
+"sdk": "gradio",
+"title": ""
+},
+{
+"desc": "",
+"id": "ideogram-ai/ideogram-4.6",
+"likes": 119,
+"sdk": "gradio",
+"title": ""
+},
+{
+"desc": "",
+"id": "FrameAI4687/Omni-Video-Factory",
+"likes": 1785,
+"sdk": "gradio",
+"title": ""
+},
+{
+"desc": "",
+"id": "selfit-camera/Omni-Image-Editor",
+"likes": 3059,
+"sdk": "gradio",
+"title": ""
+},
+{
+"desc": "",
+"id": "shaka556/LTX-2.3-10Eros",
+"likes": 33,
+"sdk": "gradio",
+"title": ""
+},
+{
+"desc": "",
+"id": "KSYJA/Ksyjawan-2.2-REF",
+"likes": 64,
+"sdk": "gradio",
+"title": ""
+},
+{
+"desc": "",
+"id": "Roh29/qwen-image-21-uncensored",
+"likes": 43,
+"sdk": "gradio",
+"title": ""
+},
+{
+"desc": "",
+"id": "tencent/Hunyuan3D-2.1",
+"likes": 2538,
+"sdk": "gradio",
+"title": ""
+},
+{
+"desc": "",
+"id": "harness-hub/traj-analyser",
+"likes": 28,
+"sdk": "docker",
+"title": ""
+},
+{
+"desc": "",
+"id": "weikaih/BLIP-3D",
+"likes": 39,
+"sdk": "gradio",
+"title": ""
+},
+{
+"desc": "",
+"id": "AlexSinHF/MiniMax-H3-Turbo-Loras",
+"likes": 47,
+"sdk": "gradio",
+"title": ""
+},
+{
+"desc": "",
+"id": "mhh7icc/H3EROS",
+"likes": 98,
+"sdk": "gradio",
+"title": ""
+},
+{
+"desc": "",
+"id": "makes-sense/keyboard",
+"likes": 36,
+"sdk": "static",
+"title": ""
+},
+{
+"desc": "",
+"id": "prashant-AI-ML/Wan-2.2-pro-Superb",
+"likes": 179,
+"sdk": "gradio",
+"title": ""
+},
+{
+"desc": "",
+"id": "SeanO12138/Krea-2-Turbo_v2-improved",
+"likes": 21,
+"sdk": "gradio",
+"title": ""
+},
+{
+"desc": "",
+"id": "baidu/Unlimited-SVG",
+"likes": 342,
+"sdk": "gradio",
+"title": ""
+},
+{
+"desc": "",
+"id": "Lynote/best-youtube-transcript",
+"likes": 155,
+"sdk": "static",
+"title": ""
+},
+{
+"desc": "",
+"id": "apuapi2020/qwen-image-2.1-uncensored-aio-loras",
+"likes": 53,
+"sdk": "gradio",
+"title": ""
+}
+]
+}

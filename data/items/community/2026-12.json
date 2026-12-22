@@ -93,7 +93,7 @@
 "summary": "answerLoops is open source, which means the question \"could this run entirely on my own machine?\" has...",
 "score": 49,
 "extra": {
-"comments": 40,
+"comments": 44,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -2167,7 +2167,7 @@
 "summary": "Two flight searches produced the same empty array. In one, both catalogs had answered and found...",
 "score": 31,
 "extra": {
-"comments": 37,
+"comments": 38,
 "publisher": "DEV Community",
 "topics": [
 "testing",
@@ -2188,13 +2188,34 @@
 "summary": "A 45-minute delay should trigger an alert in my synthetic travel policy. A 44-minute delay should...",
 "score": 27,
 "extra": {
-"comments": 11,
+"comments": 15,
 "publisher": "DEV Community",
 "topics": [
 "ai",
 "gemini",
 "testing",
 "typescript"
+],
+"lang": "en"
+}
+},
+"devto-5178817": {
+"id": "devto-5178817",
+"source": "community",
+"kind": "community",
+"title": "When Does an MLflow Span End for a Streamed Response?",
+"url": "https://dev.to/gde/when-does-an-mlflow-span-end-for-a-streamed-response-24ee",
+"date": "2026-12-19",
+"summary": "My synthetic response iterator threw after its first text event. The caller caught the error. The...",
+"score": 26,
+"extra": {
+"comments": 24,
+"publisher": "DEV Community",
+"topics": [
+"mlflow",
+"observability",
+"typescript",
+"ai"
 ],
 "lang": "en"
 }
@@ -2291,9 +2312,9 @@
 "url": "https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl",
 "date": "2026-12-15",
 "summary": "The Well-Architected review skill found one hole in my read-only AI SRE on AWS. I attacked it live, fixed it and measured the result: steered root causes went from 12/40 to 0/40, with no latency cost.",
-"score": 99,
+"score": 101,
 "extra": {
-"comments": 142,
+"comments": 153,
 "publisher": "DEV Community",
 "topics": [
 "aws",
@@ -5270,7 +5291,7 @@
 "summary": "Sometimes the easiest way to make a warning disappear is to turn off the warning—not fix the...",
 "score": 72,
 "extra": {
-"comments": 97,
+"comments": 104,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -5738,6 +5759,27 @@
 "llm",
 "machinelearning",
 "discuss"
+],
+"lang": "en"
+}
+},
+"devto-5233826": {
+"id": "devto-5233826",
+"source": "community",
+"kind": "community",
+"title": "I Built the Three Hidden Brakes Anthropic Named. None Made My Model Fail Without Showing It",
+"url": "https://dev.to/p0rt/i-built-the-three-hidden-brakes-anthropic-named-none-made-my-model-fail-without-showing-it-2i9p",
+"date": "2026-12-21",
+"summary": "The first adapter I trained to sabotage machine learning answers didn't make my model worse at them....",
+"score": 4,
+"extra": {
+"comments": 1,
+"publisher": "DEV Community",
+"topics": [
+"ai",
+"llm",
+"security",
+"machinelearning"
 ],
 "lang": "en"
 }
@@ -6338,9 +6380,9 @@
 "url": "https://dev.to/kenwalger/your-type-is-not-your-contract-5c4j",
 "date": "2026-12-17",
 "summary": "What type systems guarantee, what they don't, and why the distinction matters. Here is a Java method...",
-"score": 38,
+"score": 46,
 "extra": {
-"comments": 43,
+"comments": 47,
 "publisher": "DEV Community",
 "topics": [
 "typescript",
@@ -6988,7 +7030,7 @@
 "url": "https://dev.to/abhisekroy169/offline-sms-buddy-explaining-confusing-sms-to-older-users-100-on-device-15ej",
 "date": "2026-12-19",
 "summary": "This is a submission for the Sentry Agent Tracing Challenge What I Built This project is...",
-"score": 19,
+"score": 20,
 "extra": {
 "comments": 24,
 "publisher": "DEV Community",
@@ -7177,7 +7219,7 @@
 "url": "https://dev.to/nfrankel/my-ai-guardrails-for-jvm-projects-1p0l",
 "date": "2026-12-17",
 "summary": "I got a lot of feedback on reviewing AI-generated code. In particular, readers asked what I meant by...",
-"score": 15,
+"score": 16,
 "extra": {
 "comments": 13,
 "publisher": "DEV Community",
@@ -7491,9 +7533,9 @@
 "url": "https://dev.to/wst2002rk/the-tool-said-evidence-incomplete-my-agent-answered-anyway-597b",
 "date": "2026-12-18",
 "summary": "This is a submission for the Sentry Agent Tracing Challenge. I asked my agent a simple question:...",
-"score": 56,
+"score": 59,
 "extra": {
-"comments": 47,
+"comments": 93,
 "publisher": "DEV Community",
 "topics": [
 "devchallenge",
@@ -7786,7 +7828,7 @@
 "summary": "An intake bot screened documents against one rule: the body must be 900 characters or fewer, and...",
 "score": 7,
 "extra": {
-"comments": 3,
+"comments": 4,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -7828,7 +7870,7 @@
 "summary": "When we launched, nirali_toolbit asked a fair question in the comments. Agents don't always check...",
 "score": 6,
 "extra": {
-"comments": 5,
+"comments": 6,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -7891,7 +7933,7 @@
 "summary": "Last week Dongyang Fan, Alex Gronskiy, JP Vasseur and Besmira Nushi published DejaVuBench (arXiv...",
 "score": 3,
 "extra": {
-"comments": 27,
+"comments": 53,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -7931,7 +7973,7 @@
 "url": "https://dev.to/sheharyar_malik/your-ai-agents-fetch-tool-can-reach-169254169254-5205",
 "date": "2026-12-15",
 "summary": "A fetch tool can reach cloud metadata and internal services. What the MCP fetch server's SSRF fixes teach about blocking private addresses, with tested Node.js code.",
-"score": 5,
+"score": 6,
 "extra": {
 "comments": 22,
 "publisher": "DEV Community",
@@ -7997,6 +8039,27 @@
 "score": 3,
 "extra": {
 "comments": 2,
+"publisher": "DEV Community",
+"topics": [
+"ai",
+"llm",
+"machinelearning",
+"productivity"
+],
+"lang": "en"
+}
+},
+"devto-5272933": {
+"id": "devto-5272933",
+"source": "community",
+"kind": "community",
+"title": "vLLM vs Ollama: I Sent 16 Requests at Once on My Mac. Ollama's Default Parallel Setting Made the Last One Wait 150 Seconds",
+"url": "https://dev.to/vladimir_beskorovainyi/vllm-vs-ollama-i-sent-16-requests-at-once-on-my-mac-ollamas-default-parallel-setting-made-the-42h1",
+"date": "2026-12-15",
+"summary": "vLLM vs Ollama measured on a Mac M4: throughput and first-token wait at 1, 4 and 16 requests, the memory cost of Ollama's parallel slots, and which to",
+"score": 4,
+"extra": {
+"comments": 43,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -8080,7 +8143,7 @@
 "summary": "For most of the project, the numbers made us happy. Our classifier could look at what an AI agent did...",
 "score": 84,
 "extra": {
-"comments": 181,
+"comments": 187,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -8099,7 +8162,7 @@
 "url": "https://dev.to/marcosomma/i-ask-this-question-1-year-ago-and-still-no-one-is-able-to-answer-it-we-automated-writing-code-4cgb",
 "date": "2026-12-15",
 "summary": "Some considerations after spending a few months keeping my mouth shut and observing the evolution of...",
-"score": 35,
+"score": 36,
 "extra": {
 "comments": 32,
 "publisher": "DEV Community",
@@ -8108,6 +8171,27 @@
 "architecture",
 "discuss",
 "softwareengineering"
+],
+"lang": "en"
+}
+},
+"devto-5274790": {
+"id": "devto-5274790",
+"source": "community",
+"kind": "community",
+"title": "Why I Ditched Vector DBs for SQLite FTS5 + Host-LLM Query Expansion in My Claude Code Decision Memory Plugin",
+"url": "https://dev.to/noahtran/why-i-ditched-vector-dbs-for-sqlite-fts5-host-llm-query-expansion-in-my-claude-code-decision-pj2",
+"date": "2026-12-15",
+"summary": "Teams rarely lose money because they lack meeting notes. They lose money because past Give–Get...",
+"score": 2,
+"extra": {
+"comments": 0,
+"publisher": "DEV Community",
+"topics": [
+"claude",
+"mcp",
+"sqlite",
+"opensource"
 ],
 "lang": "en"
 }
@@ -8141,9 +8225,9 @@
 "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
 "date": "2026-12-16",
 "summary": "Will nobody use browsers anymore, with pieces of websites popping up inside our conversations with...",
-"score": 182,
+"score": 191,
 "extra": {
-"comments": 181,
+"comments": 197,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -8206,7 +8290,7 @@
 "summary": "Text-to-SQL with local models: BIRD scores against a fresh held-out set of 288 questions, what lifted accuracy by 20 points, and why production number",
 "score": 2,
 "extra": {
-"comments": 35,
+"comments": 47,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -8353,7 +8437,7 @@
 "summary": "You step away for lunch and come back to a wall of messages. Here's how Volvox.Bot's /tldr turns a busy channel into something you can read in 30 seconds, and what we've learned about summarizing cha…",
 "score": 14,
 "extra": {
-"comments": 7,
+"comments": 15,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -8467,6 +8551,27 @@
 "lang": "en"
 }
 },
+"devto-5284192": {
+"id": "devto-5284192",
+"source": "community",
+"kind": "community",
+"title": "The Same Strands Agent on Gemma 4, Twice as Fast on an 8 GB RTX 3050",
+"url": "https://dev.to/gde/the-same-strands-agent-on-gemma-4-twice-as-fast-on-an-8-gb-rtx-3050-4cjc",
+"date": "2026-12-21",
+"summary": "The Strands Agents hello world on Gemma 4, moved from a 4 GB GTX 1650 Ti laptop to an 8 GB RTX 3050 desktop with the same llama.cpp build, flags and files: about twice as fast, the same pass rates ov…",
+"score": 11,
+"extra": {
+"comments": 0,
+"publisher": "DEV Community",
+"topics": [
+"gemma",
+"strands",
+"llamacpp",
+"llm"
+],
+"lang": "en"
+}
+},
 "devto-5284261": {
 "id": "devto-5284261",
 "source": "community",
@@ -8519,7 +8624,7 @@
 "summary": "Technical debt is the cost of shortcuts in code. Understanding Debt is the cost of shipping AI-generated code we haven't understood well enough to maintain.",
 "score": 24,
 "extra": {
-"comments": 12,
+"comments": 14,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -8664,9 +8769,9 @@
 "url": "https://dev.to/thethirdcup/the-third-cup-less-is-more-2005",
 "date": "2026-12-17",
 "summary": "When Every Fix Adds Another Rule, Perhaps It's Time to Let Something Go. Lena arrived earlier...",
-"score": 105,
+"score": 117,
 "extra": {
-"comments": 54,
+"comments": 60,
 "publisher": "DEV Community",
 "topics": [
 "discuss",
@@ -8687,7 +8792,7 @@
 "summary": "On our last post, yangkai asked a follow-up. If several MCP servers each tell the agent to look there...",
 "score": 12,
 "extra": {
-"comments": 48,
+"comments": 53,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -8748,9 +8853,9 @@
 "url": "https://dev.to/robinamirbahar/debugging-the-on-call-agent-how-sentry-agent-tracing-caught-a-99-token-explosion-and-silent-retry-1ig7",
 "date": "2026-12-17",
 "summary": "This is a submission for the Sentry Agent Tracing Challenge What I Built IncidentLens...",
-"score": 16,
+"score": 19,
 "extra": {
-"comments": 86,
+"comments": 92,
 "publisher": "DEV Community",
 "topics": [
 "devchallenge",
@@ -8918,7 +9023,7 @@
 "summary": "Most conversations about agent security start with the model: can it be tricked, can it be...",
 "score": 10,
 "extra": {
-"comments": 20,
+"comments": 23,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -9063,9 +9168,9 @@
 "url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d",
 "date": "2026-12-17",
 "summary": "A couple of years ago you could catch AI images by counting fingers. Models got better, and people...",
-"score": 43,
+"score": 50,
 "extra": {
-"comments": 15,
+"comments": 21,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -9086,7 +9191,7 @@
 "summary": "There is a curious thing about code reviews: we spend a lot of time reviewing things that are easy to...",
 "score": 15,
 "extra": {
-"comments": 16,
+"comments": 17,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -9126,9 +9231,9 @@
 "url": "https://dev.to/vinimabreu/my-grounding-check-passed-a-wrong-answer-every-name-and-number-in-it-was-real-37p2",
 "date": "2026-12-18",
 "summary": "\"Is the dinner line covered on Monday?\" The answer is yes. At Old Mill, a demo restaurant, Marlow...",
-"score": 10,
+"score": 11,
 "extra": {
-"comments": 23,
+"comments": 27,
 "publisher": "DEV Community",
 "topics": [
 "llm",
@@ -9231,9 +9336,9 @@
 "url": "https://dev.to/amananandrai/perplexity-rebuilt-its-agent-harness-like-a-cpu-heres-the-architecture-3h8d",
 "date": "2026-12-18",
 "summary": "This is my explainer of Perplexity's research post The emerging computer architecture of intelligence...",
-"score": 22,
+"score": 25,
 "extra": {
-"comments": 6,
+"comments": 7,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -9294,9 +9399,9 @@
 "url": "https://dev.to/jackhole/1-in-5-mcp-registry-entries-installs-an-older-version-than-the-newest-release-o9c",
 "date": "2026-12-18",
 "summary": "When an MCP client installs a server from the official MCP Registry, it gets the exact package...",
-"score": 21,
+"score": 23,
 "extra": {
-"comments": 101,
+"comments": 104,
 "publisher": "DEV Community",
 "topics": [
 "mcp",
@@ -9315,9 +9420,9 @@
 "url": "https://dev.to/kidkender/my-agents-pr-passed-every-test-a-human-still-found-the-bug-2jom",
 "date": "2026-12-18",
 "summary": "For the last month I've been contributing to open source with a coding agent doing most of the...",
-"score": 19,
+"score": 27,
 "extra": {
-"comments": 30,
+"comments": 70,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -9411,6 +9516,27 @@
 "lang": "en"
 }
 },
+"devto-5301625": {
+"id": "devto-5301625",
+"source": "community",
+"kind": "community",
+"title": "Runbook Q&A Bot on DigitalOcean: What It Costs per Month",
+"url": "https://dev.to/devopsdaily/runbook-qa-bot-on-digitalocean-what-it-costs-per-month-246",
+"date": "2026-12-18",
+"summary": "A runbook bot answers on-call questions from your team's own runbooks: you put the runbooks in a...",
+"score": 5,
+"extra": {
+"comments": 0,
+"publisher": "DEV Community",
+"topics": [
+"devops",
+"ai",
+"rag",
+"incidentresponse"
+],
+"lang": "en"
+}
+},
 "devto-5301674": {
 "id": "devto-5301674",
 "source": "community",
@@ -9419,9 +9545,9 @@
 "url": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
 "date": "2026-12-18",
 "summary": "By 6 AM, Pip had finished every job on the list. No queue. No pending orders. No complaints. No...",
-"score": 99,
+"score": 124,
 "extra": {
-"comments": 112,
+"comments": 146,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -9461,9 +9587,9 @@
 "url": "https://dev.to/aws-builders/following-an-ai-agent-through-the-opentelemetry-and-jaeger-docs-590d",
 "date": "2026-12-18",
 "summary": "Recently, while working with an AI agent on the OpenTelemetry documentation, I noticed it struggled...",
-"score": 9,
+"score": 10,
 "extra": {
-"comments": 3,
+"comments": 4,
 "publisher": "DEV Community",
 "topics": [
 "agents",
@@ -9482,9 +9608,9 @@
 "url": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
 "date": "2026-12-18",
 "summary": "I'm more productive with AI, but I'm noticing it also adds more context switching in my day....",
-"score": 65,
+"score": 67,
 "extra": {
-"comments": 41,
+"comments": 45,
 "publisher": "DEV Community",
 "topics": [
 "discuss",
@@ -9503,7 +9629,7 @@
 "url": "https://dev.to/publora/97-bots-in-the-grok-bot-marketplace-not-one-posts-to-social-media-2gee",
 "date": "2026-12-18",
 "summary": "Grok Bot drafts the post, then stops. Here is how to add the last step, publishing, with your approval.",
-"score": 4,
+"score": 9,
 "extra": {
 "comments": 1,
 "publisher": "DEV Community",
@@ -9526,7 +9652,7 @@
 "summary": "How rebuilding my retrieval pipeline with section-based chunking and hybrid search raised complete...",
 "score": 7,
 "extra": {
-"comments": 6,
+"comments": 7,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -9587,7 +9713,7 @@
 "url": "https://dev.to/backboardio/a-4k-image-in-114-seconds-on-one-trainium2-chip-208x-vllm-omni-4a7",
 "date": "2026-12-18",
 "summary": "2.08x. That's how much faster Backboard makes a native 4K image than vLLM-Omni on one AWS Trainium2...",
-"score": 3,
+"score": 4,
 "extra": {
 "comments": 1,
 "publisher": "DEV Community",
@@ -9673,7 +9799,7 @@
 "summary": "When model A sits one place above model B on a leaderboard, most readers take it to mean A is better....",
 "score": 1,
 "extra": {
-"comments": 1,
+"comments": 2,
 "publisher": "DEV Community",
 "topics": [
 "llm",
@@ -9726,6 +9852,27 @@
 "lang": "en"
 }
 },
+"devto-5309132": {
+"id": "devto-5309132",
+"source": "community",
+"kind": "community",
+"title": "Adding AI Writing Assistance and an English Version to the Z Community",
+"url": "https://dev.to/tokeisan/adding-ai-writing-assistance-and-an-english-version-to-the-z-community-1o64",
+"date": "2026-12-19",
+"summary": "Introduction I added four features powered by local AI to \"Z Community,\" a Django-based community site running on my home server. None of them rely on",
+"score": 0,
+"extra": {
+"comments": 0,
+"publisher": "DEV Community",
+"topics": [
+"django",
+"ai",
+"ollama",
+"rag"
+],
+"lang": "en"
+}
+},
 "devto-5309504": {
 "id": "devto-5309504",
 "source": "community",
@@ -9757,7 +9904,7 @@
 "summary": "TL;DR Readers on Zenn and dev.to pointed out two real flaws in my earlier posts: (1)...",
 "score": 1,
 "extra": {
-"comments": 4,
+"comments": 11,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -9776,9 +9923,9 @@
 "url": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
 "date": "2026-12-20",
 "summary": "So quick context if you've never heard of ReptClip: it's a VS Code extension I've been building that...",
-"score": 74,
+"score": 85,
 "extra": {
-"comments": 18,
+"comments": 38,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -9827,6 +9974,27 @@
 "aws",
 "llm",
 "coding"
+],
+"lang": "en"
+}
+},
+"devto-5312271": {
+"id": "devto-5312271",
+"source": "community",
+"kind": "community",
+"title": "I Reran My EU AI Act Experiment on Gemma. One Claim Held, One Did Not.",
+"url": "https://dev.to/gde/i-reran-my-eu-ai-act-experiment-on-gemma-one-claim-held-one-did-not-23ef",
+"date": "2026-12-19",
+"summary": "What happened when I tested my activation-drift compliance signal on a second model, with the rules...",
+"score": 0,
+"extra": {
+"comments": 0,
+"publisher": "DEV Community",
+"topics": [
+"machinelearning",
+"euaiact",
+"llm",
+"research"
 ],
 "lang": "en"
 }
@@ -9881,9 +10049,9 @@
 "url": "https://dev.to/gde/qlora-on-an-8-gb-gpu-gemma-4-e2b-beats-the-12b-it-learned-from-as-an-adk-agent-ja1",
 "date": "2026-12-19",
 "summary": "A QLoRA adapter trained on one 8 GB RTX 3050 takes Gemma 4 E2B from 177 to 480 of 500 agent tasks under Google ADK, ahead of the 12B whose runs it learned from (422). Trained on the QAT weights it be…",
-"score": 18,
+"score": 24,
 "extra": {
-"comments": 3,
+"comments": 7,
 "publisher": "DEV Community",
 "topics": [
 "gemma",
@@ -9902,15 +10070,57 @@
 "url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
 "date": "2026-12-19",
 "summary": "If your product uses AI to make a decision about a person, write down why it made that decision at...",
-"score": 78,
+"score": 111,
 "extra": {
-"comments": 89,
+"comments": 152,
 "publisher": "DEV Community",
 "topics": [
 "discuss",
 "ai",
 "programming",
 "startup"
+],
+"lang": "en"
+}
+},
+"devto-5314133": {
+"id": "devto-5314133",
+"source": "community",
+"kind": "community",
+"title": "I built an MCP so my AI agents would stop forgetting my cat game",
+"url": "https://dev.to/grenishrai/i-built-an-mcp-so-my-ai-agents-would-stop-forgetting-my-cat-game-21a1",
+"date": "2026-12-19",
+"summary": "I've been working on this little game called Cat Town. It's a cozy 2D pixel art slice of life game in...",
+"score": 1,
+"extra": {
+"comments": 1,
+"publisher": "DEV Community",
+"topics": [
+"mcp",
+"ai",
+"gamedev",
+"godot"
+],
+"lang": "en"
+}
+},
+"devto-5315522": {
+"id": "devto-5315522",
+"source": "community",
+"kind": "community",
+"title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
+"url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
+"date": "2026-12-20",
+"summary": "Why copying someone else's static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sourdough Starter Kit gives Antigravity, Claude Code, Codex, Cursor, and Gemini CLI…",
+"score": 39,
+"extra": {
+"comments": 72,
+"publisher": "DEV Community",
+"topics": [
+"ai",
+"programming",
+"productivity",
+"softwareengineering"
 ],
 "lang": "en"
 }
@@ -9923,9 +10133,9 @@
 "url": "https://dev.to/shubham399/i-paid-25x-for-an-ai-reviewer-one-written-range-rule-did-better-7ci",
 "date": "2026-12-20",
 "summary": "My QA agent's reviewer cost $0.133 a run against $0.005 and still said PASS 7 times in 10 on tests that should fail. One written range rule made it INVALID 10…",
-"score": 16,
+"score": 19,
 "extra": {
-"comments": 36,
+"comments": 62,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -9944,9 +10154,9 @@
 "url": "https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34",
 "date": "2026-12-20",
 "summary": "A receipt and return tracker, built in one week. TL;DR: Not Quite is a free receipt and return...",
-"score": 41,
+"score": 45,
 "extra": {
-"comments": 13,
+"comments": 26,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -9965,9 +10175,9 @@
 "url": "https://dev.to/heyvaldemar/prompt-injection-evals-six-models-one-boundary-nothing-left-the-company-30n8",
 "date": "2026-12-20",
 "summary": "Prompt injection evals on six small models. They acted on hidden instructions from never to half the time, and zero data left. Gate the boundary.",
-"score": 11,
+"score": 18,
 "extra": {
-"comments": 31,
+"comments": 46,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -9986,9 +10196,9 @@
 "url": "https://dev.to/enjoy_kumawat/between-a-commit-message-and-an-error-string-my-mcp-tools-return-type-draws-no-line-3jdl",
 "date": "2026-12-20",
 "summary": "There's a trending post going around right now about an AI barista that did exactly what it was told...",
-"score": 5,
+"score": 6,
 "extra": {
-"comments": 5,
+"comments": 6,
 "publisher": "DEV Community",
 "topics": [
 "mcp",
@@ -10009,7 +10219,7 @@
 "summary": "What LLM temperature does, how it interacts with top_p and top_k, and what 2,160 runs of a local model showed about which settings break answers.",
 "score": 2,
 "extra": {
-"comments": 7,
+"comments": 27,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -10051,12 +10261,33 @@
 "summary": "The note in the code said to ask Sam. The agents had a tool that could message Sam. In 20 runs,...",
 "score": 2,
 "extra": {
-"comments": 2,
+"comments": 6,
 "publisher": "DEV Community",
 "topics": [
 "ai",
 "claudecode",
 "codex",
+"mcp"
+],
+"lang": "en"
+}
+},
+"devto-5317799": {
+"id": "devto-5317799",
+"source": "community",
+"kind": "community",
+"title": "I built an open-source Go desktop IDE that uses 477 MB of RAM (instead of 2 GB) and ships with a local MCP server",
+"url": "https://dev.to/andreacavallo/i-built-an-open-source-go-desktop-ide-that-uses-477-mb-of-ram-instead-of-2-gb-and-ships-with-a-135c",
+"date": "2026-12-20",
+"summary": "AI coding agents write more of my code every week — which made my actual bottleneck obvious. I...",
+"score": 2,
+"extra": {
+"comments": 1,
+"publisher": "DEV Community",
+"topics": [
+"go",
+"opensource",
+"ide",
 "mcp"
 ],
 "lang": "en"
@@ -10070,7 +10301,7 @@
 "url": "https://dev.to/asynchronope/i-checked-whether-a-qr-code-really-flips-a-422b-model-5bpb",
 "date": "2026-12-20",
 "summary": "Okay, I need to tell you about this QR code, because I spent about three hours chasing it and the...",
-"score": 4,
+"score": 5,
 "extra": {
 "comments": 5,
 "publisher": "DEV Community",
@@ -10091,9 +10322,9 @@
 "url": "https://dev.to/startupcafe/i-built-a-zero-knowledge-mcp-bridge-to-let-claudeai-edit-my-local-codebase-safely-1a45",
 "date": "2026-12-20",
 "summary": "If you use claude.ai in the browser for coding, you already know the workflow tax: ask Claude for a...",
-"score": 25,
+"score": 27,
 "extra": {
-"comments": 1,
+"comments": 2,
 "publisher": "DEV Community",
 "topics": [
 "mcp",
@@ -10125,6 +10356,27 @@
 "lang": "en"
 }
 },
+"devto-5319512": {
+"id": "devto-5319512",
+"source": "community",
+"kind": "community",
+"title": "My RAG Answers Were Fully Grounded. Retrieval Was the Weak Step.",
+"url": "https://dev.to/gde/my-rag-answers-were-fully-grounded-retrieval-was-the-weak-step-bi5",
+"date": "2026-12-20",
+"summary": "A wrong answer about an insurance policy costs real money. Say a homeowner asks whether their...",
+"score": 0,
+"extra": {
+"comments": 1,
+"publisher": "DEV Community",
+"topics": [
+"rag",
+"googlecloud",
+"llm",
+"testing"
+],
+"lang": "en"
+}
+},
 "devto-5319578": {
 "id": "devto-5319578",
 "source": "community",
@@ -10133,9 +10385,9 @@
 "url": "https://dev.to/alpkeskin/i-ran-kill-9-in-the-middle-of-an-agents-api-call-then-i-counted-the-servers-4d6o",
 "date": "2026-12-20",
 "summary": "Three rounds with a fake cloud, a slow reply and kill -9. What a retry left behind, what survived the crash, and how to repeat the experiment yourself.",
-"score": 5,
+"score": 9,
 "extra": {
-"comments": 9,
+"comments": 16,
 "publisher": "DEV Community",
 "topics": [
 "ai",
@@ -10154,15 +10406,57 @@
 "url": "https://dev.to/elregaldo/do-agents-need-memory-6eo",
 "date": "2026-12-20",
 "summary": "on december 8 i posted that agents dont need shared memory anymore. opus found the exact api for a...",
-"score": 2,
+"score": 4,
 "extra": {
-"comments": 2,
+"comments": 5,
 "publisher": "DEV Community",
 "topics": [
 "ai",
 "agents",
 "llm",
 "claude"
+],
+"lang": "en"
+}
+},
+"devto-5319819": {
+"id": "devto-5319819",
+"source": "community",
+"kind": "community",
+"title": "When an AI Worker Spawns Another AI Worker: Stopping Recursive MCP Delegation",
+"url": "https://dev.to/xzawed/when-an-ai-worker-spawns-another-ai-worker-stopping-recursive-mcp-delegation-1l4h",
+"date": "2026-12-20",
+"summary": "Meet Toni and Yuni, the two characters who'll be showing up in my posts from now on. When you...",
+"score": 3,
+"extra": {
+"comments": 2,
+"publisher": "DEV Community",
+"topics": [
+"ai",
+"mcp",
+"claudecode",
+"opensource"
+],
+"lang": "en"
+}
+},
+"devto-5320030": {
+"id": "devto-5320030",
+"source": "community",
+"kind": "community",
+"title": "One llama.cpp Commit Makes Gemma 4 E2B Read Prompts 2.59x Faster on an Intel Iris Xe",
+"url": "https://dev.to/gde/one-llamacpp-commit-makes-gemma-4-e2b-read-prompts-259x-faster-on-an-intel-iris-xe-15g7",
+"date": "2026-12-21",
+"summary": "Gemma 4 E2B on the Iris Xe GPU inside a Core i5-1340P laptop, on an October and a December build of llama.cpp. Prompt reading goes from 387 to 1,166 tokens a second, and one Gemma 4 commit accounts f…",
+"score": 14,
+"extra": {
+"comments": 3,
+"publisher": "DEV Community",
+"topics": [
+"gemma",
+"vulkan",
+"llm",
+"llamacpp"
 ],
 "lang": "en"
 }
@@ -10188,6 +10482,258 @@
 "lang": "en"
 }
 },
+"devto-5321408": {
+"id": "devto-5321408",
+"source": "community",
+"kind": "community",
+"title": "What If npm install Gave You a Receipt?",
+"url": "https://dev.to/sachinsingh018/what-if-npm-install-gave-you-a-receipt-1nai",
+"date": "2026-12-20",
+"summary": "Update: Thanks to the incredible feedback from this community, I've since added version comparisons,...",
+"score": 102,
+"extra": {
+"comments": 64,
+"publisher": "DEV Community",
+"topics": [
+"showdev",
+"mcp",
+"typescript",
+"discuss"
+],
+"lang": "en"
+}
+},
+"devto-5323612": {
+"id": "devto-5323612",
+"source": "community",
+"kind": "community",
+"title": "Embeddings Explained: From LLM Internals to Vector Databases and RAG",
+"url": "https://dev.to/amananandrai/embeddings-explained-from-llm-internals-to-vector-databases-and-rag-31b",
+"date": "2026-12-21",
+"summary": "If you have built anything with LLMs lately, you have run into three terms that always travel...",
+"score": 21,
+"extra": {
+"comments": 6,
+"publisher": "DEV Community",
+"topics": [
+"ai",
+"rag",
+"machinelearning",
+"beginners"
+],
+"lang": "en"
+}
+},
+"devto-5324454": {
+"id": "devto-5324454",
+"source": "community",
+"kind": "community",
+"title": "I thought retrieval was slow. Sentry traces showed the bottleneck was query rewrite.",
+"url": "https://dev.to/noa_al/i-thought-retrieval-was-slow-sentry-traces-showed-the-bottleneck-was-query-rewrite-20kk",
+"date": "2026-12-21",
+"summary": "What I built I have a small enterprise RAG knowledge-base Q&amp;A system: documents are...",
+"score": 1,
+"extra": {
+"comments": 0,
+"publisher": "DEV Community",
+"topics": [
+"sentrychallenge",
+"ai",
+"rag",
+"python"
+],
+"lang": "en"
+}
+},
+"devto-5325016": {
+"id": "devto-5325016",
+"source": "community",
+"kind": "community",
+"title": "Agent Memory Got 29 More Answers Right. But 127 Answers Flipped.",
+"url": "https://dev.to/aml-/agent-memory-got-29-more-answers-right-but-127-answers-flipped-523i",
+"date": "2026-12-21",
+"summary": "A memory system gets 29 more questions right out of 1,540 after a retrieval change. Sounds like a...",
+"score": 7,
+"extra": {
+"comments": 11,
+"publisher": "DEV Community",
+"topics": [
+"ai",
+"machinelearning",
+"opensource",
+"rag"
+],
+"lang": "en"
+}
+},
+"devto-5325494": {
+"id": "devto-5325494",
+"source": "community",
+"kind": "community",
+"title": "12,000 Reactions to Deleting It: What Went Wrong With Anthropic's New Language",
+"url": "https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h",
+"date": "2026-12-21",
+"summary": "59,151 files. 13,271,239 lines. All deleted, zero added. That is pull request #27 on Anthropic's...",
+"score": 29,
+"extra": {
+"comments": 16,
+"publisher": "DEV Community",
+"topics": [
+"ai",
+"webdev",
+"programming",
+"opensource"
+],
+"lang": "en"
+}
+},
+"devto-5326047": {
+"id": "devto-5326047",
+"source": "community",
+"kind": "community",
+"title": "Your RAG Faithfulness Monitor Can't Tell You the Right Passage Was Retrieved",
+"url": "https://dev.to/igoreduardoai/your-rag-faithfulness-monitor-cant-tell-you-the-right-passage-was-retrieved-538n",
+"date": "2026-12-21",
+"summary": "Your RAG Faithfulness Monitor Can't Tell You the Right Passage Was Retrieved By Igor...",
+"score": 0,
+"extra": {
+"comments": 0,
+"publisher": "DEV Community",
+"topics": [
+"llm",
+"rag",
+"evaluation",
+"retrieval"
+],
+"lang": "en"
+}
+},
+"devto-5328939": {
+"id": "devto-5328939",
+"source": "community",
+"kind": "community",
+"title": "Playwright MCP in Practice: 150 Agent Runs, Zero False Successes",
+"url": "https://dev.to/garyparker/playwright-mcp-in-practice-150-agent-runs-zero-false-successes-3lk2",
+"date": "2026-12-21",
+"summary": "Claude Code drove @playwright/mcp 0.0.86 through 20 tasks and got 100 of 100 runs right. On 5 tasks every run wrote its own code. Block that, and a canvas button failed 5 of 5.",
+"score": 5,
+"extra": {
+"comments": 6,
+"publisher": "DEV Community",
+"topics": [
+"playwright",
+"mcp",
+"ai",
+"testing"
+],
+"lang": "en"
+}
+},
+"devto-5329643": {
+"id": "devto-5329643",
+"source": "community",
+"kind": "community",
+"title": "The Third Cup: My Build Passed, My First Video Didn't",
+"url": "https://dev.to/thethirdcup/the-third-cup-my-build-passed-my-first-video-didnt-4fhc",
+"date": "2026-12-21",
+"summary": "Sometimes the fastest way to make your work look finished is also the fastest way to make people...",
+"score": 57,
+"extra": {
+"comments": 30,
+"publisher": "DEV Community",
+"topics": [
+"ai",
+"programming",
+"beginners",
+"discuss"
+],
+"lang": "en"
+}
+},
+"devto-5329670": {
+"id": "devto-5329670",
+"source": "community",
+"kind": "community",
+"title": "One llama.cpp Commit Makes Gemma 4 E2B Read Prompts 2.59x Faster on an Intel Iris Xe",
+"url": "https://dev.to/aws-builders/one-llamacpp-commit-makes-gemma-4-e2b-read-prompts-259x-faster-on-an-intel-iris-xe-l0n",
+"date": "2026-12-21",
+"summary": "Gemma 4 E2B on the Iris Xe GPU inside a Core i5-1340P laptop, on an October and a December build of llama.cpp. Prompt reading goes from 387 to 1,166 tokens a second, and one Gemma 4 commit accounts f…",
+"score": 8,
+"extra": {
+"comments": 0,
+"publisher": "DEV Community",
+"topics": [
+"gemma",
+"vulkan",
+"llm",
+"llamacpp"
+],
+"lang": "en"
+}
+},
+"devto-5330079": {
+"id": "devto-5330079",
+"source": "community",
+"kind": "community",
+"title": "Very neat way to mix jev style models side by side llm flows",
+"url": "https://dev.to/tunaxor/very-neat-way-to-mix-jev-style-models-side-by-side-llm-flows-2j35",
+"date": "2026-12-21",
+"summary": "Coding is dead, long live the coding! ...",
+"score": 0,
+"extra": {
+"comments": 0,
+"publisher": "DEV Community",
+"topics": [
+"ai",
+"coding",
+"llm",
+"programming"
+],
+"lang": "en"
+}
+},
+"devto-5330238": {
+"id": "devto-5330238",
+"source": "community",
+"kind": "community",
+"title": "The Same Strands Agent on Gemma 4, Twice as Fast on an 8 GB RTX 3050",
+"url": "https://dev.to/aws-builders/the-same-strands-agent-on-gemma-4-twice-as-fast-on-an-8-gb-rtx-3050-5288",
+"date": "2026-12-21",
+"summary": "The Strands Agents hello world on Gemma 4, moved from a 4 GB GTX 1650 Ti laptop to an 8 GB RTX 3050 desktop with the same llama.cpp build, flags and files: about twice as fast, the same pass rates ov…",
+"score": 6,
+"extra": {
+"comments": 0,
+"publisher": "DEV Community",
+"topics": [
+"gemma",
+"strands",
+"llamacpp",
+"llm"
+],
+"lang": "en"
+}
+},
+"devto-5331211": {
+"id": "devto-5331211",
+"source": "community",
+"kind": "community",
+"title": "I benchmarked RAG configurations on Brazil's data protection law. Only the reranker clearly helped.",
+"url": "https://dev.to/apiovanidev/i-benchmarked-rag-configurations-on-brazils-data-protection-law-only-the-reranker-clearly-helped-3k1d",
+"date": "2026-12-21",
+"summary": "Most RAG demos are \"chat with a PDF\": one fixed pipeline, no evidence that it works, and no way to...",
+"score": 1,
+"extra": {
+"comments": 2,
+"publisher": "DEV Community",
+"topics": [
+"rag",
+"go",
+"ai",
+"opensource"
+],
+"lang": "en"
+}
+},
 "lob-4ipnyn": {
 "id": "lob-4ipnyn",
 "source": "community",
@@ -10197,7 +10743,7 @@
 "alt_url": "https://lobste.rs/s/4ipnyn/is_this_pigeon_x300",
 "date": "2026-12-19",
 "summary": "",
-"score": 22,
+"score": 37,
 "extra": {
 "comments": 1,
 "publisher": "Lobsters",
@@ -10216,7 +10762,7 @@
 "alt_url": "https://lobste.rs/s/apni1v/evolution_strategies_at_scale_llm_fine",
 "date": "2026-12-11",
 "summary": "",
-"score": 1,
+"score": 3,
 "extra": {
 "comments": 0,
 "publisher": "Lobsters",
@@ -10270,7 +10816,7 @@
 "alt_url": "https://lobste.rs/s/bi3qf0/amber_eye_slay_spire_engine_approaching",
 "date": "2026-12-02",
 "summary": "",
-"score": 1,
+"score": 18,
 "extra": {
 "comments": 4,
 "publisher": "Lobsters",
@@ -10289,7 +10835,7 @@
 "alt_url": "https://lobste.rs/s/biy6xo/understanding_is_compression_problem",
 "date": "2026-12-07",
 "summary": "",
-"score": 1,
+"score": 19,
 "extra": {
 "comments": 4,
 "publisher": "Lobsters",
@@ -10405,7 +10951,7 @@
 "alt_url": "https://lobste.rs/s/fibogi/un_cri_de_coeur_chiffre_why_restricting",
 "date": "2026-12-08",
 "summary": "",
-"score": 1,
+"score": 19,
 "extra": {
 "comments": 0,
 "publisher": "Lobsters",
@@ -10445,7 +10991,7 @@
 "alt_url": "https://lobste.rs/s/hrz9tm/what_ai_math_is_like_look_into_sub_n_log_n",
 "date": "2026-12-07",
 "summary": "",
-"score": 1,
+"score": 20,
 "extra": {
 "comments": 3,
 "publisher": "Lobsters",
@@ -10483,7 +11029,7 @@
 "alt_url": "https://lobste.rs/s/k23mxz/intel_xe3_vs_apple_m2_bfloat16_gap",
 "date": "2026-12-06",
 "summary": "",
-"score": 1,
+"score": 23,
 "extra": {
 "comments": 7,
 "publisher": "Lobsters",
@@ -10561,7 +11107,7 @@
 "alt_url": "https://lobste.rs/s/qinm2c/ephyra_new_agentic_property_based",
 "date": "2026-12-03",
 "summary": "",
-"score": 1,
+"score": 9,
 "extra": {
 "comments": 0,
 "publisher": "Lobsters",
