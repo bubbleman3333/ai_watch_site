@@ -5560,10 +5560,10 @@
 "alt_url": "https://arxiv.org/abs/2612.04365",
 "date": "2026-12-21",
 "summary": "Synthetic instruction-tuning data is usually written by another language model. We study the opposite extreme, multi-hop deduction problems and solutions written by a short program, which are correct by construction and contain no world knowledge.",
-"score": 1,
+"score": 3,
 "extra": {
 "github": "https://github.com/Thiggel/Spinning-Straw-into-Gold",
-"stars": 0,
+"stars": 1,
 "comments": 2
 }
 },
@@ -7416,7 +7416,7 @@
 "alt_url": "https://arxiv.org/abs/2612.08468",
 "date": "2026-12-21",
 "summary": "Recent advances in vision-language models (VLMs) enable smart home systems to understand human activities. Collaborative inference keeps raw video local by sending an embedding from the device to the cloud.",
-"score": 7,
+"score": 14,
 "extra": {
 "github": "https://github.com/carlosh93/ppvlm",
 "stars": 0,
@@ -8216,10 +8216,10 @@
 "alt_url": "https://arxiv.org/abs/2612.10994",
 "date": "2026-12-21",
 "summary": "Environment scaling expands the set of executable tasks available for training terminal agents. We introduce Recursive Task Evolution (RTE), which uses a model's attempts on existing tasks to decide what to build next.",
-"score": 67,
+"score": 71,
 "extra": {
 "github": "https://github.com/Recursive-Task-Evolution/recursive-task-evolution.github.io",
-"stars": 0,
+"stars": 2,
 "comments": 2
 }
 },
@@ -8952,10 +8952,10 @@
 "alt_url": "https://arxiv.org/abs/2612.12272",
 "date": "2026-12-21",
 "summary": "Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence.",
-"score": 136,
+"score": 151,
 "extra": {
 "github": "https://github.com/Irisicy4/DemystifyingTWI",
-"stars": 0,
+"stars": 2,
 "comments": 4
 }
 },
@@ -11295,6 +11295,22 @@
 "comments": 3
 }
 },
+"paper-2612.18102": {
+"id": "paper-2612.18102",
+"source": "hf_papers",
+"kind": "paper",
+"title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+"url": "https://huggingface.co/papers/2612.18102",
+"alt_url": "https://arxiv.org/abs/2612.18102",
+"date": "2026-12-22",
+"summary": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism.",
+"score": 166,
+"extra": {
+"github": "https://github.com/cyberplayground-bench/cyberplayground",
+"stars": 53,
+"comments": 3
+}
+},
 "paper-2612.18167": {
 "id": "paper-2612.18167",
 "source": "hf_papers",
@@ -11519,6 +11535,22 @@
 "comments": 2
 }
 },
+"paper-2612.18871": {
+"id": "paper-2612.18871",
+"source": "hf_papers",
+"kind": "paper",
+"title": "ITDRBench: An Agent in a China Shop",
+"url": "https://huggingface.co/papers/2612.18871",
+"alt_url": "https://arxiv.org/abs/2612.18871",
+"date": "2026-12-22",
+"summary": "In a live incident, a defensive agent must manage the tension between acting quickly to contain the attacker and keeping production workloads running. A change can be urgent before the agent knows which services it could disrupt.",
+"score": 1,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 1
+}
+},
 "paper-2612.18922": {
 "id": "paper-2612.18922",
 "source": "hf_papers",
@@ -11615,6 +11647,22 @@
 "comments": 2
 }
 },
+"paper-2612.19105": {
+"id": "paper-2612.19105",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models",
+"url": "https://huggingface.co/papers/2612.19105",
+"alt_url": "https://arxiv.org/abs/2612.19105",
+"date": "2026-12-22",
+"summary": "Omni models possess diverse perceptual capabilities, yet whether they can jointly use the evidence required by a question and distinguish it from cross-modal distractions remains insufficiently understood.",
+"score": 13,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 1
+}
+},
 "paper-2612.19433": {
 "id": "paper-2612.19433",
 "source": "hf_papers",
@@ -11660,6 +11708,22 @@
 "extra": {
 "github": "https://github.com/3dlg-hcvc/fulldexart",
 "stars": 12,
+"comments": 2
+}
+},
+"paper-2612.19876": {
+"id": "paper-2612.19876",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Sys0.5: Decoupling Action Generation from Physical Execution for Dexterous Manipulation",
+"url": "https://huggingface.co/papers/2612.19876",
+"alt_url": "https://arxiv.org/abs/2612.19876",
+"date": "2026-12-22",
+"summary": "Remote robot APIs can bring general-purpose foundation models to robots with modest onboard compute, but their responses are long and variable, with a median response time of 845 ms in one measured configuration.",
+"score": 2,
+"extra": {
+"github": "",
+"stars": 0,
 "comments": 2
 }
 },
@@ -11736,10 +11800,10 @@
 "alt_url": "https://arxiv.org/abs/2612.19990",
 "date": "2026-12-21",
 "summary": "Recent studies suggest that pretrained video generation models already have visual reasoning potential, and apply post-training to develop generalizable reasoning.",
-"score": 51,
+"score": 60,
 "extra": {
 "github": "https://github.com/VideoGym/VideoGym",
-"stars": 14,
+"stars": 19,
 "comments": 2
 }
 },
@@ -11855,6 +11919,22 @@
 "comments": 2
 }
 },
+"paper-2612.20310": {
+"id": "paper-2612.20310",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Waifu2D: We Animate Illustrations For You",
+"url": "https://huggingface.co/papers/2612.20310",
+"alt_url": "https://arxiv.org/abs/2612.20310",
+"date": "2026-12-22",
+"summary": "In VTubing, visual novels and 2D games, illustrated characters are animated through hand-built rigs. An artist cuts the image into layers and keyframes how each deforms. Image-to-video models skip this labor but output fixed clips that cannot react to input.",
+"score": 9,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 1
+}
+},
 "paper-2612.20313": {
 "id": "paper-2612.20313",
 "source": "hf_papers",
@@ -11928,11 +12008,11 @@
 "alt_url": "https://arxiv.org/abs/2612.20556",
 "date": "2026-12-21",
 "summary": "Agent harnesses control what large language models (LLMs) see and what they can do on a user's machine. Bugs in a harness can silently corrupt agent reasoning and local execution.",
-"score": 13,
+"score": 14,
 "extra": {
 "github": "https://github.com/vharness/veriDSH",
-"stars": 146,
-"comments": 6
+"stars": 218,
+"comments": 11
 }
 },
 "paper-2612.20721": {
@@ -12475,7 +12555,7 @@
 "score": 1,
 "extra": {
 "github": "https://github.com/szqwu/GenMap",
-"stars": 42,
+"stars": 44,
 "comments": 2
 }
 },
@@ -12799,6 +12879,22 @@
 "comments": 4
 }
 },
+"paper-2612.24815": {
+"id": "paper-2612.24815",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Don't Restart the Loop: Carrying State in Looped Diffusion Language Models",
+"url": "https://huggingface.co/papers/2612.24815",
+"alt_url": "https://arxiv.org/abs/2612.24815",
+"date": "2026-12-22",
+"summary": "Looped diffusion language models combine masked diffusion, which unmasks a sequence over many denoising steps, with looped transformers, which apply the same block of layers several times.",
+"score": 2,
+"extra": {
+"github": "https://github.com/sdi1100041/carry-looped-diffusion",
+"stars": 1,
+"comments": 1
+}
+},
 "paper-2612.24835": {
 "id": "paper-2612.24835",
 "source": "hf_papers",
@@ -13007,6 +13103,22 @@
 "comments": 2
 }
 },
+"paper-2612.25624": {
+"id": "paper-2612.25624",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion",
+"url": "https://huggingface.co/papers/2612.25624",
+"alt_url": "https://arxiv.org/abs/2612.25624",
+"date": "2026-12-22",
+"summary": "Coding agents increasingly build repositories whose code becomes the starting point for future work, yet benchmarks usually score only passing immediate tests.",
+"score": 11,
+"extra": {
+"github": "https://github.com/COOLPKU/SpaghettiCodeBench",
+"stars": 2,
+"comments": 1
+}
+},
 "paper-2612.25628": {
 "id": "paper-2612.25628",
 "source": "hf_papers",
@@ -13112,10 +13224,10 @@
 "alt_url": "https://arxiv.org/abs/2612.25872",
 "date": "2026-12-21",
 "summary": "Weight-space programming (WSP) has recently gained rapid traction for enabling frontier LLM agents to directly edit models' weights without gradients, raising the question of whether it can replace reinforcement learning for post-training.",
-"score": 9,
+"score": 24,
 "extra": {
 "github": "https://github.com/Day333/wsp-vs-grpo",
-"stars": 0,
+"stars": 1,
 "comments": 2
 }
 },
@@ -13373,6 +13485,22 @@
 "github": "",
 "stars": 0,
 "comments": 6
+}
+},
+"paper-2612.26994": {
+"id": "paper-2612.26994",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
+"url": "https://huggingface.co/papers/2612.26994",
+"alt_url": "https://arxiv.org/abs/2612.26994",
+"date": "2026-12-22",
+"summary": "Reinforcement learning (RL) is emerging as a powerful way to push visual generation beyond the capabilities acquired through pretraining.",
+"score": 4,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 1
 }
 },
 "paper-2612.27029": {
@@ -13768,7 +13896,7 @@
 "alt_url": "https://arxiv.org/abs/2612.28863",
 "date": "2026-12-21",
 "summary": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts.",
-"score": 45,
+"score": 47,
 "extra": {
 "github": "https://github.com/TraceLite-AI/TwinEnv-Bench",
 "stars": 2,
@@ -13803,7 +13931,7 @@
 "score": 21,
 "extra": {
 "github": "https://github.com/WZDTHU/NativeRUA",
-"stars": 11,
+"stars": 13,
 "comments": 2
 }
 },
@@ -13935,6 +14063,22 @@
 "comments": 3
 }
 },
+"paper-2612.29217": {
+"id": "paper-2612.29217",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Large language models tailor political information to users' stated and inferred beliefs",
+"url": "https://huggingface.co/papers/2612.29217",
+"alt_url": "https://arxiv.org/abs/2612.29217",
+"date": "2026-12-22",
+"summary": "As LLMs replace search engines as gateways to information, they increasingly shape which facts people encounter. We evaluate LLMs as potential echo chambers: informational environments that provide facts and opinions congenial to users' opinions.",
+"score": 3,
+"extra": {
+"github": "https://github.com/Miandari/llm-claim-tailoring",
+"stars": 0,
+"comments": 1
+}
+},
 "paper-2612.29238": {
 "id": "paper-2612.29238",
 "source": "hf_papers",
@@ -13997,6 +14141,22 @@
 "github": "https://github.com/sambalshikhar/WelllLogBench",
 "stars": 1,
 "comments": 3
+}
+},
+"paper-2612.29342": {
+"id": "paper-2612.29342",
+"source": "hf_papers",
+"kind": "paper",
+"title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+"url": "https://huggingface.co/papers/2612.29342",
+"alt_url": "https://arxiv.org/abs/2612.29342",
+"date": "2026-12-22",
+"summary": "While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution.",
+"score": 33,
+"extra": {
+"github": "https://github.com/DAGroup-PKU/SwiftWAM",
+"stars": 4,
+"comments": 1
 }
 },
 "paper-2612.29360": {
@@ -14168,10 +14328,10 @@
 "alt_url": "https://arxiv.org/abs/2612.29558",
 "date": "2026-12-21",
 "summary": "Animating a 3D asset should change how it moves, not what it is.",
-"score": 6,
+"score": 10,
 "extra": {
 "github": "https://github.com/facebookresearch/ActionMeshV2",
-"stars": 105,
+"stars": 244,
 "comments": 2
 }
 },
@@ -14223,6 +14383,22 @@
 "comments": 2
 }
 },
+"paper-2612.30011": {
+"id": "paper-2612.30011",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering",
+"url": "https://huggingface.co/papers/2612.30011",
+"alt_url": "https://arxiv.org/abs/2612.30011",
+"date": "2026-12-22",
+"summary": "Capturing view- and time-dependent appearance with explicit Gaussian models can be costly when every primitive receives a full angular-temporal basis.",
+"score": 2,
+"extra": {
+"github": "https://github.com/BinCVER/Flash4DGS",
+"stars": 40,
+"comments": 1
+}
+},
 "paper-2612.30215": {
 "id": "paper-2612.30215",
 "source": "hf_papers",
@@ -14232,10 +14408,10 @@
 "alt_url": "https://arxiv.org/abs/2612.30215",
 "date": "2026-12-21",
 "summary": "Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs).",
-"score": 2,
+"score": 6,
 "extra": {
 "github": "https://github.com/ZYT-AIM/WorldWalker",
-"stars": 2,
+"stars": 5,
 "comments": 2
 }
 },
@@ -14248,7 +14424,7 @@
 "alt_url": "https://arxiv.org/abs/2612.30218",
 "date": "2026-12-21",
 "summary": "General embodied navigation requires a robot to understand requests in any form and reach the right place in any environment. We present Etak, which combines an off-the-shelf vision-language model (VLM) and an off-the-shelf VLN model.",
-"score": 0,
+"score": 1,
 "extra": {
 "github": "",
 "stars": 0,
@@ -14264,7 +14440,7 @@
 "alt_url": "https://arxiv.org/abs/2612.30317",
 "date": "2026-12-21",
 "summary": "Small-scale language model pretraining routinely guides billion-parameter recipe and architecture choices, yet cost-saving shortcuts often obscure random seed noise.",
-"score": 3,
+"score": 4,
 "extra": {
 "github": "",
 "stars": 0,
@@ -14283,7 +14459,7 @@
 "score": 20,
 "extra": {
 "github": "https://github.com/yizhangagi/PITA",
-"stars": 13,
+"stars": 28,
 "comments": 2
 }
 },
@@ -14299,7 +14475,7 @@
 "score": 1,
 "extra": {
 "github": "https://github.com/CVL-UESTC/SP-AR",
-"stars": 12,
+"stars": 16,
 "comments": 2
 }
 },
@@ -14312,7 +14488,7 @@
 "alt_url": "https://arxiv.org/abs/2612.30467",
 "date": "2026-12-21",
 "summary": "Does weight averaging of fine-tuned language models genuinely combine each parent's specialized knowledge, or does it preserve shared capabilities while quietly erasing branch-exclusive facts?",
-"score": 3,
+"score": 4,
 "extra": {
 "github": "",
 "stars": 0,
@@ -14328,7 +14504,7 @@
 "alt_url": "https://arxiv.org/abs/2612.30758",
 "date": "2026-12-21",
 "summary": "Feed-forward reconstruction models such as VGGT perform well on small- and medium-scale scenes but degrade in both accuracy and efficiency on large-scale scenes, largely due to the use of global attention, whose cost grows quadratically with the number of vie…",
-"score": 21,
+"score": 23,
 "extra": {
 "github": "",
 "stars": 0,
@@ -14360,7 +14536,7 @@
 "alt_url": "https://arxiv.org/abs/2612.30946",
 "date": "2026-12-21",
 "summary": "Activation oracles (AOs) are models trained to answer natural-language questions about a model's activations. Here, we investigate to what extent activation oracles are suitable as chain-of-thought (CoT) monitors to flag potentially dangerous reasoning traces.",
-"score": 10,
+"score": 11,
 "extra": {
 "github": "https://github.com/namazifard/cotwatch",
 "stars": 0,
@@ -14379,7 +14555,7 @@
 "score": 1,
 "extra": {
 "github": "https://github.com/ExecWorld/execworld",
-"stars": 2,
+"stars": 5,
 "comments": 2
 }
 },
@@ -14392,7 +14568,7 @@
 "alt_url": "https://arxiv.org/abs/2612.31221",
 "date": "2026-12-21",
 "summary": "We introduce jina-embeddings-v5.1-omni-nano (0.95B parameters) and jina-embeddings-v5.1-omni-small (1.56B), two omni-modal embedding models for text, image, documents, video and audio.",
-"score": 2,
+"score": 5,
 "extra": {
 "github": "",
 "stars": 0,
@@ -14408,7 +14584,7 @@
 "alt_url": "https://arxiv.org/abs/2612.31262",
 "date": "2026-12-21",
 "summary": "While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm.",
-"score": 31,
+"score": 32,
 "extra": {
 "github": "",
 "stars": 0,
@@ -14424,11 +14600,27 @@
 "alt_url": "https://arxiv.org/abs/2612.31328",
 "date": "2026-12-21",
 "summary": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck.",
-"score": 2,
+"score": 3,
 "extra": {
 "github": "",
 "stars": 0,
 "comments": 2
+}
+},
+"paper-2612.31362": {
+"id": "paper-2612.31362",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+"url": "https://huggingface.co/papers/2612.31362",
+"alt_url": "https://arxiv.org/abs/2612.31362",
+"date": "2026-12-22",
+"summary": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI).",
+"score": 29,
+"extra": {
+"github": "https://github.com/spatial-agi/awesome-spatial-intelligence",
+"stars": 22,
+"comments": 1
 }
 },
 "paper-2612.31363": {
@@ -14440,11 +14632,667 @@
 "alt_url": "https://arxiv.org/abs/2612.31363",
 "date": "2026-12-21",
 "summary": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams.",
-"score": 81,
+"score": 84,
 "extra": {
 "github": "https://github.com/Wang-pengfei/WorldMirror-3",
-"stars": 107,
+"stars": 122,
 "comments": 3
+}
+},
+"paper-2612.31529": {
+"id": "paper-2612.31529",
+"source": "hf_papers",
+"kind": "paper",
+"title": "StateFlow: Modeling Out-of-Sight State Evolution of Video World Model",
+"url": "https://huggingface.co/papers/2612.31529",
+"alt_url": "https://arxiv.org/abs/2612.31529",
+"date": "2026-12-22",
+"summary": "Current world models can predict future videos conditioned on control signals and historical observations, but mostly focus on static scenes and fail to model how the world evolves out of sight.",
+"score": 8,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 1
+}
+},
+"paper-2612.31544": {
+"id": "paper-2612.31544",
+"source": "hf_papers",
+"kind": "paper",
+"title": "GameCrafter: An Agentic Framework for Multi-Gameplay Game World Generation",
+"url": "https://huggingface.co/papers/2612.31544",
+"alt_url": "https://arxiv.org/abs/2612.31544",
+"date": "2026-12-22",
+"summary": "Recent advances in generative models and agentic workflows make it increasingly feasible to automate game creation.",
+"score": 5,
+"extra": {
+"github": "https://github.com/YeyingLab/GameCrafter",
+"stars": 9,
+"comments": 1
+}
+},
+"paper-2612.31683": {
+"id": "paper-2612.31683",
+"source": "hf_papers",
+"kind": "paper",
+"title": "What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis",
+"url": "https://huggingface.co/papers/2612.31683",
+"alt_url": "https://arxiv.org/abs/2612.31683",
+"date": "2026-12-22",
+"summary": "If two theorems have similar representations in Lean, do their English descriptions also have similar representations? This study examines how far this agreement depends on the names of mathematical constants and on the logical structure of the statements.",
+"score": 1,
+"extra": {
+"github": "https://github.com/fatihkutlu/lean-english-alignment",
+"stars": 0,
+"comments": 1
+}
+},
+"paper-2612.31735": {
+"id": "paper-2612.31735",
+"source": "hf_papers",
+"kind": "paper",
+"title": "NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks",
+"url": "https://huggingface.co/papers/2612.31735",
+"alt_url": "https://arxiv.org/abs/2612.31735",
+"date": "2026-12-22",
+"summary": "Production Indonesian AI deployments across enterprises, education, law, primary care, GovTech engineering, agriculture, and public services fail systematically under off-the-shelf English-centric model stacks due to short context limits, unredacted national…",
+"score": 0,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 1
+}
+},
+"paper-2612.31817": {
+"id": "paper-2612.31817",
+"source": "hf_papers",
+"kind": "paper",
+"title": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift",
+"url": "https://huggingface.co/papers/2612.31817",
+"alt_url": "https://arxiv.org/abs/2612.31817",
+"date": "2026-12-22",
+"summary": "LoRA fine-tuning rapidly adapts open-weight language models to new domains, but often harms general reasoning, instruction following, and safety alignment.",
+"score": 2,
+"extra": {
+"github": "https://github.com/SoheylM/ccf-lora",
+"stars": 0,
+"comments": 2
+}
+},
+"paper-2612.31846": {
+"id": "paper-2612.31846",
+"source": "hf_papers",
+"kind": "paper",
+"title": "HistoDelta: Forecasting Serial Histology by Learning Only What Changes",
+"url": "https://huggingface.co/papers/2612.31846",
+"alt_url": "https://arxiv.org/abs/2612.31846",
+"date": "2026-12-22",
+"summary": "Pathologists cut serial sections for extra stains and deeper levels, yet each costly section stays unknown until it is cut and stained. A world model that forecasts, from the current section, how the next one changes could preview it before cutting.",
+"score": 1,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 1
+}
+},
+"paper-2612.32063": {
+"id": "paper-2612.32063",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Reframing GUI Grounding as Intent-Level Object Detection",
+"url": "https://huggingface.co/papers/2612.32063",
+"alt_url": "https://arxiv.org/abs/2612.32063",
+"date": "2026-12-22",
+"summary": "Currently, Vision-Language Model (VLM)-based GUI agents formulate grounding as coordinate prediction, forcing the model to learn a mapping from spatial locations to discrete coordinate tokens without explicit spatial supervision.",
+"score": 4,
+"extra": {
+"github": "https://github.com/fansunqi/IntentLoc",
+"stars": 1,
+"comments": 2
+}
+},
+"paper-2612.32148": {
+"id": "paper-2612.32148",
+"source": "hf_papers",
+"kind": "paper",
+"title": "ANCHOR Your Data: Grounded Synthetic Supervision with Unique Support for End-to-End Retrieval-Augmented Generation",
+"url": "https://huggingface.co/papers/2612.32148",
+"alt_url": "https://arxiv.org/abs/2612.32148",
+"date": "2026-12-22",
+"summary": "Synthetic training data for retrieval-augmented generation (RAG) is usually accepted once the passage it was written from answers the generated question, and nothing checks whether that passage's neighbors in the corpus answer it just as well.",
+"score": 1,
+"extra": {
+"github": "https://github.com/FKarl/anchor",
+"stars": 0,
+"comments": 1
+}
+},
+"paper-2612.32252": {
+"id": "paper-2612.32252",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
+"url": "https://huggingface.co/papers/2612.32252",
+"alt_url": "https://arxiv.org/abs/2612.32252",
+"date": "2026-12-22",
+"summary": "In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean.",
+"score": 13,
+"extra": {
+"github": "https://github.com/waltonfuture/Riemann-8K",
+"stars": 3,
+"comments": 1
+}
+},
+"paper-2612.32296": {
+"id": "paper-2612.32296",
+"source": "hf_papers",
+"kind": "paper",
+"title": "The Evidence Is Not in the Pixels: Code-Rendered AI Video and the Limits of Artifact-Based Detection and Labeling",
+"url": "https://huggingface.co/papers/2612.32296",
+"alt_url": "https://arxiv.org/abs/2612.32296",
+"date": "2026-12-22",
+"summary": "A growing share of AI-generated video is produced not by sampling pixels from a visual generative model, but by having a large language model (LLM) write code that a weight-free deterministic engine (e.g., Manim, Remotion, Blender) renders locally.",
+"score": 1,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 1
+}
+},
+"paper-2612.32299": {
+"id": "paper-2612.32299",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Rosace: Serving Many Few-Step Diffusion Models for Image Generation and Editing",
+"url": "https://huggingface.co/papers/2612.32299",
+"alt_url": "https://arxiv.org/abs/2612.32299",
+"date": "2026-12-22",
+"summary": "Model-as-a-service platforms serve a growing catalog of image generation and editing models, many of which are now distilled from 50-100 denoising steps down to 4-8.",
+"score": 1,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 1
+}
+},
+"paper-2612.32326": {
+"id": "paper-2612.32326",
+"source": "hf_papers",
+"kind": "paper",
+"title": "MiaodaBench: Benchmarking End-to-End Application Construction",
+"url": "https://huggingface.co/papers/2612.32326",
+"alt_url": "https://arxiv.org/abs/2612.32326",
+"date": "2026-12-22",
+"summary": "Coding agents increasingly build complete applications from natural-language prompts, yet existing benchmarks evaluate function synthesis, repository issue fixing, or single-page web generation under holistic preference, leaving end-to-end delivery of runnabl…",
+"score": 19,
+"extra": {
+"github": "https://github.com/baidubce/Miaoda-Bench",
+"stars": 10,
+"comments": 2
+}
+},
+"paper-2612.32383": {
+"id": "paper-2612.32383",
+"source": "hf_papers",
+"kind": "paper",
+"title": "LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework",
+"url": "https://huggingface.co/papers/2612.32383",
+"alt_url": "https://arxiv.org/abs/2612.32383",
+"date": "2026-12-22",
+"summary": "End-to-end full-duplex speech models continuously process incoming audio and autonomously decide when to listen and speak, enabling more natural interaction than turn-based cascades.",
+"score": 3,
+"extra": {
+"github": "https://github.com/ictnlp/LiveAct",
+"stars": 4,
+"comments": 1
+}
+},
+"paper-2612.32684": {
+"id": "paper-2612.32684",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators",
+"url": "https://huggingface.co/papers/2612.32684",
+"alt_url": "https://arxiv.org/abs/2612.32684",
+"date": "2026-12-22",
+"summary": "Video diffusion models generate in the latent space from a separately trained autoencoder. Therefore, their outputs can never be sharper than what autoencoder reconstructs.",
+"score": 7,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 1
+}
+},
+"paper-2612.33053": {
+"id": "paper-2612.33053",
+"source": "hf_papers",
+"kind": "paper",
+"title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
+"url": "https://huggingface.co/papers/2612.33053",
+"alt_url": "https://arxiv.org/abs/2612.33053",
+"date": "2026-12-22",
+"summary": "Large language model (LLM) agents increasingly rely on external agent harnesses that manage context, tools, and execution strategies beyond the underlying model.",
+"score": 7,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 1
+}
+},
+"paper-2612.33102": {
+"id": "paper-2612.33102",
+"source": "hf_papers",
+"kind": "paper",
+"title": "DNPMorph: Direct Noise-Path Optimization for Smooth and Consistent Diffusion Morphing",
+"url": "https://huggingface.co/papers/2612.33102",
+"alt_url": "https://arxiv.org/abs/2612.33102",
+"date": "2026-12-22",
+"summary": "Text-to-image diffusion models possess vast knowledge of our visual world, however unlocking this prior for the task of image morphing remains a significant challenge.",
+"score": 3,
+"extra": {
+"github": "https://github.com/harel147/DNPMorph",
+"stars": 2,
+"comments": 1
+}
+},
+"paper-2612.33569": {
+"id": "paper-2612.33569",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation",
+"url": "https://huggingface.co/papers/2612.33569",
+"alt_url": "https://arxiv.org/abs/2612.33569",
+"date": "2026-12-22",
+"summary": "Frontier multimodal large language models (MLLMs) are increasingly used as robot-use agents (RUAs), and their rapid progress quickly saturates fixed evaluation suites.",
+"score": 8,
+"extra": {
+"github": "https://github.com/YS-IMTech/EmbodiedStudio",
+"stars": 7,
+"comments": 1
+}
+},
+"paper-2612.33656": {
+"id": "paper-2612.33656",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+"url": "https://huggingface.co/papers/2612.33656",
+"alt_url": "https://arxiv.org/abs/2612.33656",
+"date": "2026-12-22",
+"summary": "Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and…",
+"score": 75,
+"extra": {
+"github": "https://github.com/GigaCode-AI/MegaCode-Embeddings",
+"stars": 1,
+"comments": 4
+}
+},
+"paper-2612.33907": {
+"id": "paper-2612.33907",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Clicking the Past: When Screen History Misdirects Computer-Use Agents",
+"url": "https://huggingface.co/papers/2612.33907",
+"alt_url": "https://arxiv.org/abs/2612.33907",
+"date": "2026-12-22",
+"summary": "Computer-use agents (CUAs) are shifting from static screenshots to desktop video streams (e.g., OpenAI's Skydive). We uncover clicking the past: prepending screen history to the current frame pulls clicks toward where a moved target used to be.",
+"score": 5,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 2
+}
+},
+"paper-2612.33947": {
+"id": "paper-2612.33947",
+"source": "hf_papers",
+"kind": "paper",
+"title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
+"url": "https://huggingface.co/papers/2612.33947",
+"alt_url": "https://arxiv.org/abs/2612.33947",
+"date": "2026-12-22",
+"summary": "Coding agents have made substantial progress in bug fixing and feature development, yet their ability to independently build complete, real-world software remains insufficiently evaluated.",
+"score": 16,
+"extra": {
+"github": "https://github.com/Einsia/ProgramBench-Pro",
+"stars": 20,
+"comments": 1
+}
+},
+"paper-2612.33998": {
+"id": "paper-2612.33998",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+"url": "https://huggingface.co/papers/2612.33998",
+"alt_url": "https://arxiv.org/abs/2612.33998",
+"date": "2026-12-22",
+"summary": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems.",
+"score": 0,
+"extra": {
+"github": "https://github.com/xiarunyang/awesome-Rua-Harness",
+"stars": 9,
+"comments": 1
+}
+},
+"paper-2612.34022": {
+"id": "paper-2612.34022",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Experience Prompting: In-context Adaptation to Object Physics in Video Models",
+"url": "https://huggingface.co/papers/2612.34022",
+"alt_url": "https://arxiv.org/abs/2612.34022",
+"date": "2026-12-22",
+"summary": "Video generative models hold great promise as visual world models for embodied agents.",
+"score": 1,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 1
+}
+},
+"paper-2612.34071": {
+"id": "paper-2612.34071",
+"source": "hf_papers",
+"kind": "paper",
+"title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+"url": "https://huggingface.co/papers/2612.34071",
+"alt_url": "https://arxiv.org/abs/2612.34071",
+"date": "2026-12-22",
+"summary": "Real-world trial and error is costly, limiting opportunities for robots to acquire experience.",
+"score": 37,
+"extra": {
+"github": "https://github.com/cyw-3d/CoSiT",
+"stars": 11,
+"comments": 1
+}
+},
+"paper-2612.34078": {
+"id": "paper-2612.34078",
+"source": "hf_papers",
+"kind": "paper",
+"title": "DragAV: Motion-Controllable Joint Audio-Video Generation",
+"url": "https://huggingface.co/papers/2612.34078",
+"alt_url": "https://arxiv.org/abs/2612.34078",
+"date": "2026-12-22",
+"summary": "We present DragAV, a motion-control framework for joint audio-video generation.",
+"score": 2,
+"extra": {
+"github": "https://github.com/guangzhaoli/DragAV",
+"stars": 2,
+"comments": 1
+}
+},
+"paper-2612.34082": {
+"id": "paper-2612.34082",
+"source": "hf_papers",
+"kind": "paper",
+"title": "RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories",
+"url": "https://huggingface.co/papers/2612.34082",
+"alt_url": "https://arxiv.org/abs/2612.34082",
+"date": "2026-12-22",
+"summary": "To run quantum experiments autonomously, AI agents must design circuits, adapt them to hardware constraints, and use noisy measurements to decide what to test next.",
+"score": 15,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 1
+}
+},
+"paper-2612.34300": {
+"id": "paper-2612.34300",
+"source": "hf_papers",
+"kind": "paper",
+"title": "UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders",
+"url": "https://huggingface.co/papers/2612.34300",
+"alt_url": "https://arxiv.org/abs/2612.34300",
+"date": "2026-12-22",
+"summary": "Ranking models in recommender systems have long been developed along two major directions: feature interaction and sequence modeling. However, they have largely developed independently. This separation makes their joint optimization difficult.",
+"score": 6,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 1
+}
+},
+"paper-2612.34550": {
+"id": "paper-2612.34550",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Ichnia: From General to Medical Deep Research",
+"url": "https://huggingface.co/papers/2612.34550",
+"alt_url": "https://arxiv.org/abs/2612.34550",
+"date": "2026-12-22",
+"summary": "Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports.",
+"score": 45,
+"extra": {
+"github": "https://github.com/AQ-MedAI/Ichnia",
+"stars": 25,
+"comments": 1
+}
+},
+"paper-2612.34577": {
+"id": "paper-2612.34577",
+"source": "hf_papers",
+"kind": "paper",
+"title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
+"url": "https://huggingface.co/papers/2612.34577",
+"alt_url": "https://arxiv.org/abs/2612.34577",
+"date": "2026-12-22",
+"summary": "We present LLScenes, a collection of editable 3D scenes reconstructed from images of real environments. The models reproduce the captured views and provide a starting point for physical simulation.",
+"score": 41,
+"extra": {
+"github": "https://github.com/lllab-org/llscenes",
+"stars": 11,
+"comments": 2
+}
+},
+"paper-2612.34617": {
+"id": "paper-2612.34617",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Turath-Nusantara: A Clean-Room Unicode 16.0 Benchmark and Neuro-Symbolic Toolkit for Kitab Kuning, Pegon, Jawi, and Pesantren Makna Gandul",
+"url": "https://huggingface.co/papers/2612.34617",
+"alt_url": "https://arxiv.org/abs/2612.34617",
+"date": "2026-12-22",
+"summary": "Southeast Asian Islamic textual heritage, spanning unvocalized Classical Arabic (Kitab Kuning Gundul), Javanese/Sundanese/Madurese Aksara Pegon, Malay Aksara Jawi, and Pesantren interlinear grammatical glosses (Makna Gandul / rumuz), remains severely underser…",
+"score": 0,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 1
+}
+},
+"paper-2612.34622": {
+"id": "paper-2612.34622",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation",
+"url": "https://huggingface.co/papers/2612.34622",
+"alt_url": "https://arxiv.org/abs/2612.34622",
+"date": "2026-12-22",
+"summary": "We introduce Hy-World 3, a multimodal world model that systematically advances Hy-World 2 toward high-resolution, large-scale, and editable 3D world generation.",
+"score": 3,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 1
+}
+},
+"paper-2612.34628": {
+"id": "paper-2612.34628",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+"url": "https://huggingface.co/papers/2612.34628",
+"alt_url": "https://arxiv.org/abs/2612.34628",
+"date": "2026-12-22",
+"summary": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it.",
+"score": 176,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 7
+}
+},
+"paper-2612.35038": {
+"id": "paper-2612.35038",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Measuring progress in embodied AI for autonomous scientific experimentation",
+"url": "https://huggingface.co/papers/2612.35038",
+"alt_url": "https://arxiv.org/abs/2612.35038",
+"date": "2026-12-22",
+"summary": "Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-driving laboratories built on bespoke automation.",
+"score": 7,
+"extra": {
+"github": "https://github.com/CSU-JPG/LabAtlas",
+"stars": 32,
+"comments": 1
+}
+},
+"paper-2612.35146": {
+"id": "paper-2612.35146",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
+"url": "https://huggingface.co/papers/2612.35146",
+"alt_url": "https://arxiv.org/abs/2612.35146",
+"date": "2026-12-22",
+"summary": "We study how to post-train open-weight vision-language models as native robot-use agents (RUAs) that generate text commands directly from images, robot state, and instructions.",
+"score": 15,
+"extra": {
+"github": "https://github.com/bennidict23/Datum-4B",
+"stars": 19,
+"comments": 1
+}
+},
+"paper-2612.35160": {
+"id": "paper-2612.35160",
+"source": "hf_papers",
+"kind": "paper",
+"title": "SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing",
+"url": "https://huggingface.co/papers/2612.35160",
+"alt_url": "https://arxiv.org/abs/2612.35160",
+"date": "2026-12-22",
+"summary": "In academic writing, researchers use large language models to draft new passages and revise existing prose. These diverse uses blur the boundary between human and AI writing, complicating the detection of AI-generated academic text.",
+"score": 6,
+"extra": {
+"github": "https://github.com/SpeedAI-Lab/SciDet-Bench",
+"stars": 3,
+"comments": 1
+}
+},
+"paper-2612.35187": {
+"id": "paper-2612.35187",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding",
+"url": "https://huggingface.co/papers/2612.35187",
+"alt_url": "https://arxiv.org/abs/2612.35187",
+"date": "2026-12-22",
+"summary": "Hybrid reasoning models, which may either answer directly or reason first, have become widely adopted, allowing a single model to trade inference cost for accuracy on demand.",
+"score": 3,
+"extra": {
+"github": "https://github.com/johnhalloran321/sand-steer",
+"stars": 1,
+"comments": 1
+}
+},
+"paper-2612.35234": {
+"id": "paper-2612.35234",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Keep Moving, Robot",
+"url": "https://huggingface.co/papers/2612.35234",
+"alt_url": "https://arxiv.org/abs/2612.35234",
+"date": "2026-12-22",
+"summary": "Vision-language models (VLMs) have emerged as native robot-use agents (RUAs). Given camera views, robot states, and a language instruction, an RUA can directly generate one end-effector (EEF) command per inference.",
+"score": 40,
+"extra": {
+"github": "https://github.com/SuhZhang/AsyncRUA",
+"stars": 34,
+"comments": 2
+}
+},
+"paper-2612.35267": {
+"id": "paper-2612.35267",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Getting It Right, Under Constraint: Evaluating and Improving LLM Creativity",
+"url": "https://huggingface.co/papers/2612.35267",
+"alt_url": "https://arxiv.org/abs/2612.35267",
+"date": "2026-12-22",
+"summary": "One psychological account defines creativity as constrained problem solving, shaped by five situational factors: pressure, pleasure, opportunity, prototypes (earlier works to imitate and transform), and helpers.",
+"score": 3,
+"extra": {
+"github": "https://github.com/Zahra1998Dehghani/creativity-under-constraint",
+"stars": 1,
+"comments": 1
+}
+},
+"paper-2612.35377": {
+"id": "paper-2612.35377",
+"source": "hf_papers",
+"kind": "paper",
+"title": "The Cost of Sounding Different: Accent Bias in Audio Language Models",
+"url": "https://huggingface.co/papers/2612.35377",
+"alt_url": "https://arxiv.org/abs/2612.35377",
+"date": "2026-12-22",
+"summary": "Audio language models (LMs) are now integrated into high-stakes, decision-oriented settings: hiring pipelines, oral assessments, and language proficiency tests.",
+"score": 4,
+"extra": {
+"github": "https://github.com/arunasrivastava/ImplicitAccentBias",
+"stars": 4,
+"comments": 2
+}
+},
+"paper-2612.35428": {
+"id": "paper-2612.35428",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Intellect-4",
+"url": "https://huggingface.co/papers/2612.35428",
+"alt_url": "https://arxiv.org/abs/2612.35428",
+"date": "2026-12-22",
+"summary": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure.",
+"score": 25,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 3
+}
+},
+"paper-2612.35477": {
+"id": "paper-2612.35477",
+"source": "hf_papers",
+"kind": "paper",
+"title": "SyncStream: Implicit Two-View Video Streaming",
+"url": "https://huggingface.co/papers/2612.35477",
+"alt_url": "https://arxiv.org/abs/2612.35477",
+"date": "2026-12-22",
+"summary": "We introduce SyncStream, an implicit few-step model that streams synchronised two-view video: two views of one dynamic scene, generated jointly in four denoising steps per chunk, with the first frames ready in about a second.",
+"score": 14,
+"extra": {
+"github": "https://github.com/ebartrum/syncstream",
+"stars": 1,
+"comments": 1
+}
+},
+"paper-2612.35519": {
+"id": "paper-2612.35519",
+"source": "hf_papers",
+"kind": "paper",
+"title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+"url": "https://huggingface.co/papers/2612.35519",
+"alt_url": "https://arxiv.org/abs/2612.35519",
+"date": "2026-12-22",
+"summary": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters.",
+"score": 4,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 1
 }
 }
 }

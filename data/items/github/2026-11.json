@@ -291,7 +291,7 @@
 "url": "https://github.com/Aenvo/MuseLink",
 "date": "2026-11-24",
 "summary": "MuseLink extends what Muse can do on your own computers: dispatch tasks to local coding agents with approval and Git-evidence review, run sandboxed commands, and manage multiple devices — through Mus…",
-"score": 900,
+"score": 909,
 "extra": {
 "lang": "Rust",
 "topics": [
@@ -621,7 +621,7 @@
 "url": "https://github.com/Caistro-Labs/poros",
 "date": "2026-11-24",
 "summary": "Poros is a streaming LoRA fine-tuning engine for models larger than GPU or unified memory.",
-"score": 31,
+"score": 32,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -871,7 +871,7 @@
 "url": "https://github.com/DicSeek/gemlatch",
 "date": "2026-11-30",
 "summary": "Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antigravity — Zero plugins, 100% official MCP, single Rust binary, any language, sandboxed patch & rollb…",
-"score": 508,
+"score": 512,
 "extra": {
 "lang": "Rust",
 "topics": [
@@ -1376,7 +1376,7 @@
 "url": "https://github.com/Gradiated/grad",
 "date": "2026-11-26",
 "summary": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
-"score": 1577,
+"score": 1627,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -1628,7 +1628,7 @@
 "url": "https://github.com/IgorAherne/Spellcast3d",
 "date": "2026-11-25",
 "summary": "Generate high-quality 3D assets. Fast \"image->3d->retopo->texture\" pipeline. For game devs with 8GB+ vram",
-"score": 526,
+"score": 529,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -2397,7 +2397,7 @@
 "url": "https://github.com/Michaelzhao9/cms-harness",
 "date": "2026-11-24",
 "summary": "A whole app environment in one Rust binary, built to be run by AI: say what you need, it builds the pages, back end and data as drafts, and you publish. 一个让 AI 来搭、由人发布的应用环境。",
-"score": 279,
+"score": 300,
 "extra": {
 "lang": "Rust",
 "topics": [
@@ -2627,7 +2627,7 @@
 "url": "https://github.com/Oathbreaker-AI/oathburn",
 "date": "2026-11-28",
 "summary": "Make abliterated models: automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker.",
-"score": 542,
+"score": 551,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -2965,7 +2965,7 @@
 "url": "https://github.com/Robbyant/lingbot-map-v2",
 "date": "2026-11-26",
 "summary": "LingBot-Map 2.0: Reconsolidatable Streaming 3D Reconstruction",
-"score": 824,
+"score": 828,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -3087,7 +3087,7 @@
 "url": "https://github.com/ScienceGradient/shoal",
 "date": "2026-11-30",
 "summary": "Shoal on your computer: one sign-in, and every coding agent you use works on Shoal.",
-"score": 107,
+"score": 108,
 "extra": {
 "lang": "Rust",
 "topics": [
@@ -3109,7 +3109,7 @@
 "url": "https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook",
 "date": "2026-11-26",
 "summary": "AI Visual Prompt Cookbook: Reusable JSON Style Prompts for Consistent Image Generation",
-"score": 161,
+"score": 162,
 "extra": {
 "lang": "HTML",
 "topics": [
@@ -3161,7 +3161,7 @@
 "url": "https://github.com/StanislavV01/pdfctx",
 "date": "2026-11-27",
 "summary": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
-"score": 1057,
+"score": 1105,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -4281,7 +4281,7 @@
 "url": "https://github.com/White-YC/pixelmatte",
 "date": "2026-11-25",
 "summary": "Official repository of \"High-Fidelity Image Matting with Pixel-Space Diffusion Transformers\"",
-"score": 196,
+"score": 197,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -4677,6 +4677,32 @@
 "license": ""
 }
 },
+"repo-ZakeryZhu__Agent-for-Research": {
+"id": "repo-ZakeryZhu__Agent-for-Research",
+"source": "github",
+"kind": "repo",
+"title": "ZakeryZhu/Agent-for-Research",
+"url": "https://github.com/ZakeryZhu/Agent-for-Research",
+"date": "2026-11-29",
+"summary": "A Zotero research assistant for Windows and Apple Silicon. Install one plugin for PDF reading, OCR, indexing, cited answers and online literature search.",
+"score": 76,
+"extra": {
+"lang": "Python",
+"topics": [
+"academic-research",
+"ai-agent",
+"antigravity",
+"claude-code",
+"codex",
+"deepseek",
+"deepseek-harness",
+"literature-review",
+"literature-search",
+"mcp"
+],
+"license": "MIT"
+}
+},
 "repo-ZhikangNiu__VoxCanvas": {
 "id": "repo-ZhikangNiu__VoxCanvas",
 "source": "github",
@@ -4960,7 +4986,7 @@
 "url": "https://github.com/alesha-pro/llm.asm",
 "date": "2026-11-25",
 "summary": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-"score": 9342,
+"score": 9399,
 "extra": {
 "lang": "Assembly",
 "topics": [
@@ -5115,7 +5141,7 @@
 "url": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
 "date": "2026-11-25",
 "summary": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK…",
-"score": 1017,
+"score": 1037,
 "extra": {
 "lang": "TypeScript",
 "topics": [
@@ -5141,7 +5167,7 @@
 "url": "https://github.com/ankurmans/caldrin-search-oss",
 "date": "2026-11-25",
 "summary": "SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.",
-"score": 940,
+"score": 942,
 "extra": {
 "lang": "TypeScript",
 "topics": [
@@ -5464,7 +5490,7 @@
 "url": "https://github.com/banbanzhige/zeqi",
 "date": "2026-11-30",
 "summary": "择栖 ZeQi · 面向普通人的免费本地 AI 求职决策工作台｜聚合 Boss直聘 / 智联 / 猎聘 / 51job/央国企/外聘网，打破市场信息不对称，查真实薪资与技能需求、量化筛岗推荐、自动蹲好岗即时推送抢先机，零代码零提示词一站搞定 AI 背调、专岗简历优化、面试备战与谈薪选 Offer。",
-"score": 288,
+"score": 292,
 "extra": {
 "lang": "Java",
 "topics": [
@@ -5761,7 +5787,7 @@
 "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
 "date": "2026-11-24",
 "summary": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
-"score": 1123,
+"score": 1261,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -5889,7 +5915,7 @@
 "url": "https://github.com/chen9965/shift",
 "date": "2026-11-30",
 "summary": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, web and desktop.",
-"score": 1392,
+"score": 1408,
 "extra": {
 "lang": "JavaScript",
 "topics": [
@@ -5993,20 +6019,20 @@
 "url": "https://github.com/codeWithNitish01/OpenUltron",
 "date": "2026-11-28",
 "summary": "Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter…",
-"score": 2723,
+"score": 3111,
 "extra": {
 "lang": "Python",
 "topics": [
+"ai-agent",
 "ai-assistant",
+"android",
+"computer-use",
 "jarvis",
 "llm",
 "local-first",
 "nemotron",
 "ollama",
-"openjarvis",
-"openrouter",
-"privacy",
-"python"
+"openjarvis"
 ],
 "license": "Apache-2.0"
 }
@@ -6748,7 +6774,7 @@
 "url": "https://github.com/gary23w/f-ck_data_brokers",
 "date": "2026-11-26",
 "summary": "fck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-"score": 11241,
+"score": 11393,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -6865,7 +6891,7 @@
 "url": "https://github.com/govijr/Vibe",
 "date": "2026-11-26",
 "summary": "Sleek, Minimal, Tiny & Fast Development environment for engineers and vibe coders.",
-"score": 68,
+"score": 69,
 "extra": {
 "lang": "Rust",
 "topics": [
@@ -7735,7 +7761,7 @@
 "url": "https://github.com/leostera/semguard",
 "date": "2026-11-24",
 "summary": "hammer your code into shape at every agent turn",
-"score": 107,
+"score": 108,
 "extra": {
 "lang": "Rust",
 "topics": [
@@ -7986,7 +8012,7 @@
 "url": "https://github.com/lumtekvn/lumreels",
 "date": "2026-11-27",
 "summary": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
-"score": 975,
+"score": 982,
 "extra": {
 "lang": "JavaScript",
 "topics": [
@@ -8141,7 +8167,7 @@
 "url": "https://github.com/meka-im/google-trends-for-agent",
 "date": "2026-11-25",
 "summary": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors",
-"score": 757,
+"score": 795,
 "extra": {
 "lang": "TypeScript",
 "topics": [
@@ -8569,7 +8595,7 @@
 "url": "https://github.com/nexu-io/opengame",
 "date": "2026-11-25",
 "summary": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publis…",
-"score": 7398,
+"score": 7472,
 "extra": {
 "lang": "TypeScript",
 "topics": [
@@ -9460,7 +9486,7 @@
 "url": "https://github.com/sherwinvishesh/Intelligent-Model-Router",
 "date": "2026-11-25",
 "summary": "Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest model that can do it. Up to 76% less.",
-"score": 1111,
+"score": 1109,
 "extra": {
 "lang": "Python",
 "topics": [
@@ -9486,7 +9512,7 @@
 "url": "https://github.com/sherwinvishesh/clara",
 "date": "2026-11-26",
 "summary": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
-"score": 1075,
+"score": 1076,
 "extra": {
 "lang": "TypeScript",
 "topics": [
@@ -9616,7 +9642,7 @@
 "url": "https://github.com/sol1560/Captae",
 "date": "2026-11-26",
 "summary": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-"score": 2575,
+"score": 2585,
 "extra": {
 "lang": "Rust",
 "topics": [
@@ -9787,7 +9813,7 @@
 "url": "https://github.com/superj0107/dsh-pojia",
 "date": "2026-11-26",
 "summary": "DeepSeek Harness 破甲融合包：宿主清洗 + 破甲内核双层合一，统一 /pojia 命令",
-"score": 385,
+"score": 393,
 "extra": {
 "lang": "JavaScript",
 "topics": [
@@ -9983,6 +10009,30 @@
 "license": "Apache-2.0"
 }
 },
+"repo-theoperatorlogs__operator-clipper": {
+"id": "repo-theoperatorlogs__operator-clipper",
+"source": "github",
+"kind": "repo",
+"title": "theoperatorlogs/operator-clipper",
+"url": "https://github.com/theoperatorlogs/operator-clipper",
+"date": "2026-11-28",
+"summary": "Live and past stream clipper: finds the moments, judges them with Claude, posts Shorts and Reels from your own accounts.",
+"score": 142,
+"extra": {
+"lang": "Python",
+"topics": [
+"ai",
+"claude",
+"clipping",
+"content-creation",
+"ffmpeg",
+"instagram-reels",
+"streaming",
+"youtube-shorts"
+],
+"license": "GPL-3.0"
+}
+},
 "repo-thesysdev__opendashboards": {
 "id": "repo-thesysdev__opendashboards",
 "source": "github",
@@ -10113,7 +10163,7 @@
 "url": "https://github.com/tmlr-group/AlphaHebe",
 "date": "2026-11-27",
 "summary": "A system for improving models and harnesses through agent measurements.",
-"score": 93,
+"score": 94,
 "extra": {
 "lang": "Python",
 "topics": [
