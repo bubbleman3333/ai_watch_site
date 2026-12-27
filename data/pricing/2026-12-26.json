@@ -733,8 +733,8 @@
 "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
 "created": "2026-12-14",
 "context": 1048576,
-"in": 0.027,
-"out": 0.163,
+"in": 0.026,
+"out": 0.151,
 "modality": "text+image->text"
 },
 {
@@ -1228,8 +1228,8 @@
 "name": "Google: Gemma 4 31B",
 "created": "2026-04-02",
 "context": 262144,
-"in": 0.089,
-"out": 0.148,
+"in": 0.049,
+"out": 0.082,
 "modality": "text+image+video->text"
 },
 {
@@ -1737,6 +1737,15 @@
 "modality": "text->text"
 },
 {
+"id": "mistralai/mistral-nemo:tee",
+"name": "Mistral: Mistral Nemo (TEE)",
+"created": "2024-07-19",
+"context": 131072,
+"in": 0.03,
+"out": 0.03,
+"modality": "text->text"
+},
+{
 "id": "mistralai/mistral-small-24b-instruct-2501",
 "name": "Mistral: Mistral Small 3",
 "created": "2025-01-30",
@@ -1858,8 +1867,8 @@
 "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
 "created": "2026-10-23",
 "context": 1048576,
-"in": 4.0,
-"out": 20.0,
+"in": 2.0,
+"out": 10.0,
 "modality": "text+image+video->text"
 },
 {
@@ -1878,15 +1887,6 @@
 "context": 1048576,
 "in": 2.28,
 "out": 11.4,
-"modality": "text+image+video->text"
-},
-{
-"id": "moonshotai/kimi-k3:tee",
-"name": "MoonshotAI: Kimi K3 (TEE)",
-"created": "2026-07-16",
-"context": 1048576,
-"in": 2.3,
-"out": 12.0,
 "modality": "text+image+video->text"
 },
 {
@@ -2817,6 +2817,15 @@
 "modality": "text->text"
 },
 {
+"id": "openai/gpt-oss-120b:tee",
+"name": "OpenAI: gpt-oss-120b (TEE)",
+"created": "2025-08-05",
+"context": 131072,
+"in": 0.09,
+"out": 0.36,
+"modality": "text->text"
+},
+{
 "id": "openai/gpt-oss-20b",
 "name": "OpenAI: gpt-oss-20b",
 "created": "2025-08-05",
@@ -3037,8 +3046,17 @@
 "name": "Qwen: Qwen3 30B A3B Instruct 2507",
 "created": "2025-07-29",
 "context": 262144,
-"in": 0.1,
+"in": 0.09,
 "out": 0.3,
+"modality": "text->text"
+},
+{
+"id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+"name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+"created": "2025-07-29",
+"context": 262144,
+"in": 0.1,
+"out": 0.32,
 "modality": "text->text"
 },
 {
@@ -3087,6 +3105,15 @@
 "modality": "text->text"
 },
 {
+"id": "qwen/qwen3-coder-next:tee",
+"name": "Qwen: Qwen3 Coder Next (TEE)",
+"created": "2026-02-04",
+"context": 262144,
+"in": 0.11,
+"out": 0.8,
+"modality": "text->text"
+},
+{
 "id": "qwen/qwen3-next-80b-a3b-instruct",
 "name": "Qwen: Qwen3 Next 80B A3B Instruct",
 "created": "2025-09-11",
@@ -3111,6 +3138,15 @@
 "context": 262144,
 "in": 0.15,
 "out": 0.6,
+"modality": "text+image->text"
+},
+{
+"id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+"name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
+"created": "2025-10-06",
+"context": 262144,
+"in": 0.17,
+"out": 0.65,
 "modality": "text+image->text"
 },
 {
@@ -3298,8 +3334,8 @@
 "name": "Qwen: Qwen3.8 27B",
 "created": "2026-08-14",
 "context": 1024000,
-"in": 0.06,
-"out": 1.96,
+"in": 0.04,
+"out": 2.3,
 "modality": "text+image+video->text"
 },
 {
@@ -3633,6 +3669,15 @@
 "context": 1048576,
 "in": 0.035,
 "out": 0.1405,
+"modality": "text+image->text"
+},
+{
+"id": "tencent/hy4.1-flash:tee",
+"name": "Tencent: Hy4.1 flash (TEE)",
+"created": "2026-12-24",
+"context": 1048576,
+"in": 0.15,
+"out": 0.6,
 "modality": "text+image->text"
 },
 {
@@ -4194,15 +4239,6 @@
 "modality": "text+image+video->text"
 },
 {
-"id": "~moonshotai/kimi-latest:tee",
-"name": "MoonshotAI: Kimi Latest (TEE)",
-"created": "2026-04-27",
-"context": 1048576,
-"in": 2.3,
-"out": 12.0,
-"modality": "text+image+video->text"
-},
-{
 "id": "~moonshotai/kimi-pro-latest",
 "name": "MoonshotAI: Kimi Pro Latest",
 "created": "2026-11-30",
@@ -4216,8 +4252,8 @@
 "name": "MoonshotAI: Kimi Pro Latest (TEE)",
 "created": "2026-11-30",
 "context": 1048576,
-"in": 4.0,
-"out": 20.0,
+"in": 2.0,
+"out": 10.0,
 "modality": "text+image+video->text"
 },
 {
