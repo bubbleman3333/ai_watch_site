@@ -1,0 +1,352 @@
+[
+{
+"repo": "ollama/ollama",
+"stars": 191625,
+"forks": 19939,
+"desc": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+"lang": "Go",
+"pushed": "2026-12-28",
+"release": "v0.40.26",
+"release_date": "2026-12-24"
+},
+{
+"repo": "ggml-org/llama.cpp",
+"stars": 140987,
+"forks": 27999,
+"desc": "LLM inference in C/C++",
+"lang": "C++",
+"pushed": "2026-12-27",
+"release": "v1.2.0",
+"release_date": "2026-12-16"
+},
+{
+"repo": "vllm-project/vllm",
+"stars": 99713,
+"forks": 26908,
+"desc": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+"lang": "Python",
+"pushed": "2026-12-27",
+"release": "v0.36.0",
+"release_date": "2026-12-25"
+},
+{
+"repo": "sgl-project/sglang",
+"stars": 40249,
+"forks": 12072,
+"desc": "SGLang is a high-performance serving framework for large language models and multimodal models.",
+"lang": "Python",
+"pushed": "2026-12-28",
+"release": "v1.0.1",
+"release_date": "2026-12-22"
+},
+{
+"repo": "huggingface/transformers",
+"stars": 170421,
+"forks": 35632,
+"desc": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference a…",
+"lang": "Python",
+"pushed": "2026-12-28",
+"release": "v5.27.1",
+"release_date": "2026-12-11"
+},
+{
+"repo": "langchain-ai/langchain",
+"stars": 151263,
+"forks": 25405,
+"desc": "The agent engineering platform.",
+"lang": "Python",
+"pushed": "2026-12-27",
+"release": "langchain-core==1.9.7",
+"release_date": "2026-12-26"
+},
+{
+"repo": "langchain-ai/langgraph",
+"stars": 46877,
+"forks": 8187,
+"desc": "Build resilient agents.",
+"lang": "Python",
+"pushed": "2026-12-27",
+"release": "1.3.6",
+"release_date": "2026-12-22"
+},
+{
+"repo": "run-llama/llama_index",
+"stars": 53413,
+"forks": 8954,
+"desc": "LlamaIndex is the document processing platform for AI",
+"lang": "Python",
+"pushed": "2026-12-22",
+"release": "v0.14.26",
+"release_date": "2026-11-13"
+},
+{
+"repo": "open-webui/open-webui",
+"stars": 162262,
+"forks": 23504,
+"desc": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+"lang": "Svelte",
+"pushed": "2026-12-28",
+"release": "v0.14.3",
+"release_date": "2026-12-18"
+},
+{
+"repo": "langgenius/dify",
+"stars": 163833,
+"forks": 26014,
+"desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move…",
+"lang": "Python",
+"pushed": "2026-12-27",
+"release": "1.21.1",
+"release_date": "2026-12-25"
+},
+{
+"repo": "n8n-io/n8n",
+"stars": 215753,
+"forks": 62015,
+"desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+"lang": "TypeScript",
+"pushed": "2026-12-27",
+"release": "n8n@3.7.6",
+"release_date": "2026-12-24"
+},
+{
+"repo": "Comfy-Org/ComfyUI",
+"stars": 153435,
+"forks": 18537,
+"desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+"lang": "Python",
+"pushed": "2026-12-27",
+"release": "v0.50.0",
+"release_date": "2026-12-23"
+},
+{
+"repo": "microsoft/autogen",
+"stars": 62048,
+"forks": 9482,
+"desc": "A programming framework for agentic AI",
+"lang": "Python",
+"pushed": "2026-11-12",
+"release": "python-v0.7.5",
+"release_date": "2025-09-30"
+},
+{
+"repo": "crewAIInc/crewAI",
+"stars": 62317,
+"forks": 9677,
+"desc": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, ta…",
+"lang": "Python",
+"pushed": "2026-12-27",
+"release": "1.15.56",
+"release_date": "2026-12-27"
+},
+{
+"repo": "modelcontextprotocol/servers",
+"stars": 93247,
+"forks": 12102,
+"desc": "Model Context Protocol Reference Servers",
+"lang": "TypeScript",
+"pushed": "2026-12-26",
+"release": "v2.10.0",
+"release_date": "2026-12-25"
+},
+{
+"repo": "anthropics/claude-code",
+"stars": 160695,
+"forks": 24890,
+"desc": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining…",
+"lang": "TypeScript",
+"pushed": "2026-12-27",
+"release": "v2.1.358",
+"release_date": "2026-12-24"
+},
+{
+"repo": "openai/codex",
+"stars": 140296,
+"forks": 22209,
+"desc": "Coding agent that runs in your terminal",
+"lang": "Rust",
+"pushed": "2026-12-27",
+"release": "rust-v0.180.0",
+"release_date": "2026-12-23"
+},
+{
+"repo": "google-gemini/gemini-cli",
+"stars": 110314,
+"forks": 15239,
+"desc": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+"lang": "TypeScript",
+"pushed": "2026-12-24",
+"release": "v0.74.1",
+"release_date": "2026-12-17"
+},
+{
+"repo": "BerriAI/litellm",
+"stars": 66245,
+"forks": 14466,
+"desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and…",
+"lang": "Python",
+"pushed": "2026-12-28",
+"release": "v1.115.1",
+"release_date": "2026-12-25"
+},
+{
+"repo": "unslothai/unsloth",
+"stars": 85464,
+"forks": 8030,
+"desc": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+"lang": "Python",
+"pushed": "2026-12-28",
+"release": "v0.1.942-beta",
+"release_date": "2026-12-24"
+},
+{
+"repo": "infiniflow/ragflow",
+"stars": 95963,
+"forks": 11758,
+"desc": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+"lang": "Go",
+"pushed": "2026-12-27",
+"release": "v1.1.0",
+"release_date": "2026-12-07"
+},
+{
+"repo": "mem0ai/mem0",
+"stars": 71049,
+"forks": 8519,
+"desc": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
+"lang": "Python",
+"pushed": "2026-12-16",
+"release": "ts-v3.3.1",
+"release_date": "2026-09-25"
+},
+{
+"repo": "browser-use/browser-use",
+"stars": 124512,
+"forks": 14003,
+"desc": "Stealth browser infrastructure for AI agents.",
+"lang": "Python",
+"pushed": "2026-12-26",
+"release": "1.0.12",
+"release_date": "2026-12-08"
+},
+{
+"repo": "microsoft/markitdown",
+"stars": 204865,
+"forks": 15780,
+"desc": "Python tool for converting files and office documents to Markdown.",
+"lang": "Python",
+"pushed": "2026-12-14",
+"release": "v0.1.10",
+"release_date": "2026-12-03"
+},
+{
+"repo": "docling-project/docling",
+"stars": 72502,
+"forks": 5800,
+"desc": "Get your documents ready for gen AI",
+"lang": "Python",
+"pushed": "2026-12-27",
+"release": "v2.159.2",
+"release_date": "2026-12-23"
+},
+{
+"repo": "FlowiseAI/Flowise",
+"stars": 55631,
+"forks": 25060,
+"desc": "Build AI Agents, Visually",
+"lang": "TypeScript",
+"pushed": "2026-08-13",
+"release": "flowise@3.1.4",
+"release_date": "2026-07-29"
+},
+{
+"repo": "lobehub/lobehub",
+"stars": 86967,
+"forks": 16513,
+"desc": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
+"lang": "TypeScript",
+"pushed": "2026-12-27",
+"release": "v2.3.12",
+"release_date": "2026-12-26"
+},
+{
+"repo": "mudler/LocalAI",
+"stars": 51180,
+"forks": 4753,
+"desc": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
+"lang": "Go",
+"pushed": "2026-12-27",
+"release": "v5.3.1",
+"release_date": "2026-12-23"
+},
+{
+"repo": "hiyouga/LlamaFactory",
+"stars": 76726,
+"forks": 9496,
+"desc": "Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024)",
+"lang": "Python",
+"pushed": "2026-12-25",
+"release": "v0.9.5",
+"release_date": "2026-05-30"
+},
+{
+"repo": "Mintplex-Labs/anything-llm",
+"stars": 69697,
+"forks": 7951,
+"desc": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience",
+"lang": "JavaScript",
+"pushed": "2026-12-24",
+"release": "v1.21.0",
+"release_date": "2026-12-11"
+},
+{
+"repo": "pytorch/pytorch",
+"stars": 106473,
+"forks": 30391,
+"desc": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+"lang": "Python",
+"pushed": "2026-12-27",
+"release": "v2.16.0",
+"release_date": "2026-12-17"
+},
+{
+"repo": "openai/whisper",
+"stars": 116275,
+"forks": 14112,
+"desc": "Robust Speech Recognition via Large-Scale Weak Supervision",
+"lang": "Python",
+"pushed": "2026-08-31",
+"release": "v20250625",
+"release_date": "2025-06-26"
+},
+{
+"repo": "huggingface/smolagents",
+"stars": 31014,
+"forks": 3400,
+"desc": "🤗 smolagents: a barebones library for agents that think in code.",
+"lang": "Python",
+"pushed": "2026-12-24",
+"release": "v1.26.2",
+"release_date": "2026-12-24"
+},
+{
+"repo": "stanfordnlp/dspy",
+"stars": 39698,
+"forks": 3666,
+"desc": "DSPy: The framework for programming—not prompting—language models",
+"lang": "Python",
+"pushed": "2026-12-27",
+"release": "3.5.1",
+"release_date": "2026-12-18"
+},
+{
+"repo": "pydantic/pydantic-ai",
+"stars": 21973,
+"forks": 3619,
+"desc": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
+"lang": "Python",
+"pushed": "2026-12-28",
+"release": "v2.84.0",
+"release_date": "2026-12-22"
+}
+]
