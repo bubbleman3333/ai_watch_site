@@ -13695,6 +13695,22 @@
 "comments": 4
 }
 },
+"paper-2612.27098": {
+"id": "paper-2612.27098",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+"url": "https://huggingface.co/papers/2612.27098",
+"alt_url": "https://arxiv.org/abs/2612.27098",
+"date": "2026-12-28",
+"summary": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence.",
+"score": 13,
+"extra": {
+"github": "https://github.com/Skywalker-yqz/SkydiveDuo",
+"stars": 14,
+"comments": 2
+}
+},
 "paper-2612.27215": {
 "id": "paper-2612.27215",
 "source": "hf_papers",
@@ -13787,6 +13803,22 @@
 "score": 5,
 "extra": {
 "github": "https://github.com/SonyResearch/Understudy",
+"stars": 0,
+"comments": 2
+}
+},
+"paper-2612.27322": {
+"id": "paper-2612.27322",
+"source": "hf_papers",
+"kind": "paper",
+"title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+"url": "https://huggingface.co/papers/2612.27322",
+"alt_url": "https://arxiv.org/abs/2612.27322",
+"date": "2026-12-28",
+"summary": "Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque.",
+"score": 1,
+"extra": {
+"github": "",
 "stars": 0,
 "comments": 2
 }
@@ -15295,6 +15327,22 @@
 "comments": 2
 }
 },
+"paper-2612.32646": {
+"id": "paper-2612.32646",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+"url": "https://huggingface.co/papers/2612.32646",
+"alt_url": "https://arxiv.org/abs/2612.32646",
+"date": "2026-12-28",
+"summary": "Powered by multimodal large language models, egocentric assistants on smart glasses promise to extend human memory by recalling details of daily life that people have forgotten.",
+"score": 7,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 2
+}
+},
 "paper-2612.32684": {
 "id": "paper-2612.32684",
 "source": "hf_papers",
@@ -15676,6 +15724,22 @@
 "extra": {
 "github": "",
 "stars": 0,
+"comments": 2
+}
+},
+"paper-2612.34357": {
+"id": "paper-2612.34357",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+"url": "https://huggingface.co/papers/2612.34357",
+"alt_url": "https://arxiv.org/abs/2612.34357",
+"date": "2026-12-28",
+"summary": "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape.",
+"score": 53,
+"extra": {
+"github": "https://github.com/AMAP-ML/ASM",
+"stars": 60,
 "comments": 2
 }
 },
@@ -16159,6 +16223,22 @@
 "comments": 3
 }
 },
+"paper-2612.35525": {
+"id": "paper-2612.35525",
+"source": "hf_papers",
+"kind": "paper",
+"title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+"url": "https://huggingface.co/papers/2612.35525",
+"alt_url": "https://arxiv.org/abs/2612.35525",
+"date": "2026-12-28",
+"summary": "Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks.",
+"score": 4,
+"extra": {
+"github": "https://github.com/robbyant-research/TRACER",
+"stars": 7,
+"comments": 2
+}
+},
 "paper-2612.35527": {
 "id": "paper-2612.35527",
 "source": "hf_papers",
@@ -16575,6 +16655,22 @@
 "comments": 9
 }
 },
+"paper-2612.37545": {
+"id": "paper-2612.37545",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+"url": "https://huggingface.co/papers/2612.37545",
+"alt_url": "https://arxiv.org/abs/2612.37545",
+"date": "2026-12-28",
+"summary": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science.",
+"score": 12,
+"extra": {
+"github": "https://github.com/Rhine-AI-Lab/basil",
+"stars": 54,
+"comments": 5
+}
+},
 "paper-2612.37602": {
 "id": "paper-2612.37602",
 "source": "hf_papers",
@@ -16589,6 +16685,22 @@
 "github": "https://github.com/AlienLab-Bench/AlienLab",
 "stars": 4,
 "comments": 2
+}
+},
+"paper-2612.37610": {
+"id": "paper-2612.37610",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+"url": "https://huggingface.co/papers/2612.37610",
+"alt_url": "https://arxiv.org/abs/2612.37610",
+"date": "2026-12-28",
+"summary": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment.",
+"score": 30,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 3
 }
 },
 "paper-2612.37697": {
@@ -16671,6 +16783,22 @@
 "comments": 2
 }
 },
+"paper-2612.37753": {
+"id": "paper-2612.37753",
+"source": "hf_papers",
+"kind": "paper",
+"title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+"url": "https://huggingface.co/papers/2612.37753",
+"alt_url": "https://arxiv.org/abs/2612.37753",
+"date": "2026-12-28",
+"summary": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept.",
+"score": 6,
+"extra": {
+"github": "https://github.com/UniVA-Verse/Univa-Skill",
+"stars": 10,
+"comments": 2
+}
+},
 "paper-2612.37754": {
 "id": "paper-2612.37754",
 "source": "hf_papers",
@@ -16748,6 +16876,22 @@
 "extra": {
 "github": "https://github.com/sizzziy/adaptive-gd-break-silver",
 "stars": 1,
+"comments": 2
+}
+},
+"paper-2612.38166": {
+"id": "paper-2612.38166",
+"source": "hf_papers",
+"kind": "paper",
+"title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
+"url": "https://huggingface.co/papers/2612.38166",
+"alt_url": "https://arxiv.org/abs/2612.38166",
+"date": "2026-12-28",
+"summary": "Many audio applications need fast decisions, for example about who is speaking, how, and where, rather than transcripts. Recent JEV models make audio decisions in a single forward pass, without decoding an answer.",
+"score": 1,
+"extra": {
+"github": "",
+"stars": 0,
 "comments": 2
 }
 },
@@ -17007,6 +17151,22 @@
 "comments": 2
 }
 },
+"paper-2612.39241": {
+"id": "paper-2612.39241",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+"url": "https://huggingface.co/papers/2612.39241",
+"alt_url": "https://arxiv.org/abs/2612.39241",
+"date": "2026-12-28",
+"summary": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls.",
+"score": 16,
+"extra": {
+"github": "https://github.com/uiuc-focal-lab/steergen",
+"stars": 5,
+"comments": 4
+}
+},
 "paper-2612.39286": {
 "id": "paper-2612.39286",
 "source": "hf_papers",
@@ -17263,6 +17423,22 @@
 "comments": 2
 }
 },
+"paper-2612.40074": {
+"id": "paper-2612.40074",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+"url": "https://huggingface.co/papers/2612.40074",
+"alt_url": "https://arxiv.org/abs/2612.40074",
+"date": "2026-12-28",
+"summary": "Language models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait.",
+"score": 10,
+"extra": {
+"github": "https://github.com/kkt94/trait-meaning",
+"stars": 1,
+"comments": 2
+}
+},
 "paper-2612.40097": {
 "id": "paper-2612.40097",
 "source": "hf_papers",
@@ -17277,6 +17453,54 @@
 "github": "",
 "stars": 0,
 "comments": 5
+}
+},
+"paper-2612.40160": {
+"id": "paper-2612.40160",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+"url": "https://huggingface.co/papers/2612.40160",
+"alt_url": "https://arxiv.org/abs/2612.40160",
+"date": "2026-12-28",
+"summary": "Ground radar networks supply near-real-time precipitation observations over large areas, providing essential decision support to transportation managers, aviators, hydrologists, and meteorologists across the contiguous United States (CONUS).",
+"score": 1,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 2
+}
+},
+"paper-2612.40423": {
+"id": "paper-2612.40423",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
+"url": "https://huggingface.co/papers/2612.40423",
+"alt_url": "https://arxiv.org/abs/2612.40423",
+"date": "2026-12-28",
+"summary": "Coding agents can now write editable CAD programs for 3D scans, yet on thin-walled parts they get the overall shape right and the junctions wrong: where walls, ribs and bosses meet, fillets are left sharp, ribs stop short of their wall, and gussets go missing.",
+"score": 2,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 3
+}
+},
+"paper-2612.40471": {
+"id": "paper-2612.40471",
+"source": "hf_papers",
+"kind": "paper",
+"title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+"url": "https://huggingface.co/papers/2612.40471",
+"alt_url": "https://arxiv.org/abs/2612.40471",
+"date": "2026-12-28",
+"summary": "Forecasting hand-object interaction (HOI) in 4D is challenging because severe occlusion and limited HOI annotations make it difficult to learn broad interaction priors from task-specific datasets alone.",
+"score": 2,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 2
 }
 },
 "paper-2612.40502": {
@@ -17311,6 +17535,22 @@
 "comments": 2
 }
 },
+"paper-2612.40707": {
+"id": "paper-2612.40707",
+"source": "hf_papers",
+"kind": "paper",
+"title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+"url": "https://huggingface.co/papers/2612.40707",
+"alt_url": "https://arxiv.org/abs/2612.40707",
+"date": "2026-12-28",
+"summary": "Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand.",
+"score": 3,
+"extra": {
+"github": "https://github.com/yixuantt/BenchSage",
+"stars": 2,
+"comments": 4
+}
+},
 "paper-2612.40749": {
 "id": "paper-2612.40749",
 "source": "hf_papers",
@@ -17324,6 +17564,54 @@
 "extra": {
 "github": "",
 "stars": 0,
+"comments": 2
+}
+},
+"paper-2612.40750": {
+"id": "paper-2612.40750",
+"source": "hf_papers",
+"kind": "paper",
+"title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
+"url": "https://huggingface.co/papers/2612.40750",
+"alt_url": "https://arxiv.org/abs/2612.40750",
+"date": "2026-12-28",
+"summary": "Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos.",
+"score": 2,
+"extra": {
+"github": "https://github.com/RedRoman/unilatent",
+"stars": 8,
+"comments": 2
+}
+},
+"paper-2612.40783": {
+"id": "paper-2612.40783",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+"url": "https://huggingface.co/papers/2612.40783",
+"alt_url": "https://arxiv.org/abs/2612.40783",
+"date": "2026-12-28",
+"summary": "Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch.",
+"score": 11,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 3
+}
+},
+"paper-2612.40950": {
+"id": "paper-2612.40950",
+"source": "hf_papers",
+"kind": "paper",
+"title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
+"url": "https://huggingface.co/papers/2612.40950",
+"alt_url": "https://arxiv.org/abs/2612.40950",
+"date": "2026-12-28",
+"summary": "Robust 4D reconstruction and tracking are crucial for understanding the dynamic world. While recent feed-forward 4D models scale effectively on synthetic data, adapting them to real-world videos remains largely underexplored.",
+"score": 0,
+"extra": {
+"github": "https://github.com/ZhengXunzhi/SIFT-4D",
+"stars": 2,
 "comments": 2
 }
 },
@@ -17455,6 +17743,22 @@
 "comments": 4
 }
 },
+"paper-2612.41334": {
+"id": "paper-2612.41334",
+"source": "hf_papers",
+"kind": "paper",
+"title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+"url": "https://huggingface.co/papers/2612.41334",
+"alt_url": "https://arxiv.org/abs/2612.41334",
+"date": "2026-12-28",
+"summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming.",
+"score": 15,
+"extra": {
+"github": "https://github.com/FreedomIntelligence/NumericBridge",
+"stars": 26,
+"comments": 3
+}
+},
 "paper-2612.41368": {
 "id": "paper-2612.41368",
 "source": "hf_papers",
@@ -17519,6 +17823,22 @@
 "comments": 2
 }
 },
+"paper-2612.41448": {
+"id": "paper-2612.41448",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Motion World Models for Robot Control",
+"url": "https://huggingface.co/papers/2612.41448",
+"alt_url": "https://arxiv.org/abs/2612.41448",
+"date": "2026-12-28",
+"summary": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning.",
+"score": 3,
+"extra": {
+"github": "https://github.com/LostXine/MWMs",
+"stars": 9,
+"comments": 2
+}
+},
 "paper-2612.41450": {
 "id": "paper-2612.41450",
 "source": "hf_papers",
@@ -17549,6 +17869,22 @@
 "github": "https://github.com/iPPLab/WAM-vs-VLA",
 "stars": 20,
 "comments": 4
+}
+},
+"paper-2612.41456": {
+"id": "paper-2612.41456",
+"source": "hf_papers",
+"kind": "paper",
+"title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+"url": "https://huggingface.co/papers/2612.41456",
+"alt_url": "https://arxiv.org/abs/2612.41456",
+"date": "2026-12-28",
+"summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit.",
+"score": 86,
+"extra": {
+"github": "https://github.com/H-EmbodVis/Uspace",
+"stars": 73,
+"comments": 3
 }
 }
 }
