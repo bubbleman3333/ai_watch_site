@@ -186,8 +186,8 @@
 "summary": "Automated skill extraction underpins workforce planning, yet most systems represent skills as flat labels with no notion of the responsibility level at which a skill is practiced.",
 "score": 2,
 "extra": {
-"github": "https://github.com/prdai/sfia-structured-skill-extraction",
-"stars": 1,
+"github": "https://github.com/prdai/sfia-skill-level-matching",
+"stars": 2,
 "comments": 2
 }
 },
@@ -14264,7 +14264,7 @@
 "alt_url": "https://arxiv.org/abs/2612.28931",
 "date": "2026-12-31",
 "summary": "Streaming video understanding requires retaining visual history before future queries are known and identifying relevant evidence once they arrive.",
-"score": 7,
+"score": 8,
 "extra": {
 "github": "",
 "stars": 0,
@@ -16616,7 +16616,7 @@
 "alt_url": "https://arxiv.org/abs/2612.36549",
 "date": "2026-12-31",
 "summary": "Reinforcement learning with verifiable rewards (RLVR) is a simple and effective recipe for improving the reasoning capabilities of large language models, but its sequence-level rewards provide only a coarse signal for credit assignment.",
-"score": 2,
+"score": 3,
 "extra": {
 "github": "https://github.com/aweers/cips",
 "stars": 0,
@@ -16936,7 +16936,7 @@
 "alt_url": "https://arxiv.org/abs/2612.37570",
 "date": "2026-12-30",
 "summary": "Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge. GRPO assigns the same trajectory-level advantage to all actions, despite their different contributions to task success.",
-"score": 18,
+"score": 19,
 "extra": {
 "github": "https://github.com/microsoft/FocalRL",
 "stars": 4,
@@ -18171,7 +18171,7 @@
 "score": 12,
 "extra": {
 "github": "https://github.com/Mahfaerac/DaCapo",
-"stars": 11,
+"stars": 17,
 "comments": 2
 }
 },
@@ -18299,7 +18299,7 @@
 "score": 4,
 "extra": {
 "github": "https://github.com/scene-graph/Awesome-Scene-Graph-Generation",
-"stars": 735,
+"stars": 736,
 "comments": 2
 }
 },
@@ -18568,10 +18568,10 @@
 "alt_url": "https://arxiv.org/abs/2612.43775",
 "date": "2026-12-30",
 "summary": "Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics,…",
-"score": 32,
+"score": 33,
 "extra": {
 "github": "https://github.com/Aixio-AI/DesignX",
-"stars": 25,
+"stars": 48,
 "comments": 2
 }
 },
@@ -18619,7 +18619,7 @@
 "score": 5,
 "extra": {
 "github": "https://github.com/nopnor/BlenderWorks",
-"stars": 5,
+"stars": 6,
 "comments": 2
 }
 },
@@ -18712,10 +18712,10 @@
 "alt_url": "https://arxiv.org/abs/2612.44245",
 "date": "2026-12-30",
 "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500.",
-"score": 91,
+"score": 99,
 "extra": {
 "github": "https://github.com/Xxxxxsun/weight-space-programming",
-"stars": 6,
+"stars": 7,
 "comments": 4
 }
 },
@@ -18747,7 +18747,7 @@
 "score": 1,
 "extra": {
 "github": "https://github.com/primotion-ai/Paidex",
-"stars": 131,
+"stars": 133,
 "comments": 3
 }
 },
@@ -18840,7 +18840,7 @@
 "alt_url": "https://arxiv.org/abs/2612.44628",
 "date": "2026-12-31",
 "summary": "Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions.",
-"score": 10,
+"score": 11,
 "extra": {
 "github": "",
 "stars": 0,
@@ -18856,7 +18856,7 @@
 "alt_url": "https://arxiv.org/abs/2612.44631",
 "date": "2026-12-31",
 "summary": "This paper shows how analysts can use MISP, an open-source threat intelligence platform, to investigate foreign information manipulation and interference (FIMI) and disinformation.",
-"score": 0,
+"score": 1,
 "extra": {
 "github": "https://github.com/adulau/fimi-misp-paper",
 "stars": 0,
@@ -19083,7 +19083,7 @@
 "score": 76,
 "extra": {
 "github": "https://github.com/merrick-lei/reelvolve",
-"stars": 18,
+"stars": 26,
 "comments": 3
 }
 },
@@ -19112,10 +19112,10 @@
 "alt_url": "https://arxiv.org/abs/2612.45409",
 "date": "2026-12-30",
 "summary": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence.",
-"score": 112,
+"score": 118,
 "extra": {
 "github": "https://github.com/YiMu-VidGen/YiMu",
-"stars": 125,
+"stars": 130,
 "comments": 2
 }
 },
@@ -19128,7 +19128,7 @@
 "alt_url": "https://arxiv.org/abs/2612.45443",
 "date": "2026-12-30",
 "summary": "Monocular 3D hand motion reconstruction remains challenging in hand-object interaction videos due to persistent occlusions and the resulting spatial ambiguity.",
-"score": 35,
+"score": 36,
 "extra": {
 "github": "",
 "stars": 0,
@@ -19167,6 +19167,22 @@
 "comments": 2
 }
 },
+"paper-2612.45789": {
+"id": "paper-2612.45789",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
+"url": "https://huggingface.co/papers/2612.45789",
+"alt_url": "https://arxiv.org/abs/2612.45789",
+"date": "2026-12-31",
+"summary": "Robustness evaluations of tool-using agents usually score one objective, unauthorized side effects or task completion; for agents acting on handed-off state that may be stale, either alone misleads.",
+"score": 0,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 2
+}
+},
 "paper-2612.45939": {
 "id": "paper-2612.45939",
 "source": "hf_papers",
@@ -19179,7 +19195,7 @@
 "score": 20,
 "extra": {
 "github": "https://github.com/Lankshdj/Loop",
-"stars": 5,
+"stars": 7,
 "comments": 3
 }
 },
@@ -19192,10 +19208,10 @@
 "alt_url": "https://arxiv.org/abs/2612.45943",
 "date": "2026-12-30",
 "summary": "The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms.",
-"score": 13,
+"score": 14,
 "extra": {
 "github": "https://github.com/KainingLiu/MemGist",
-"stars": 7,
+"stars": 9,
 "comments": 2
 }
 },
@@ -19227,7 +19243,7 @@
 "score": 7,
 "extra": {
 "github": "https://github.com/BeierLab/NEO-Omni",
-"stars": 22,
+"stars": 27,
 "comments": 2
 }
 },
@@ -19256,10 +19272,10 @@
 "alt_url": "https://arxiv.org/abs/2612.46094",
 "date": "2026-12-31",
 "summary": "Recent work on Weight-Space Programming (WSP) asks frontier LLMs to read, edit, or write neural network weights directly as if they were code.",
-"score": 2,
+"score": 3,
 "extra": {
 "github": "https://github.com/ahmedehabb/wsp-compiler",
-"stars": 17,
+"stars": 19,
 "comments": 2
 }
 },
@@ -19304,7 +19320,7 @@
 "alt_url": "https://arxiv.org/abs/2612.46308",
 "date": "2026-12-30",
 "summary": "Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive.",
-"score": 6,
+"score": 7,
 "extra": {
 "github": "",
 "stars": 0,
@@ -19323,7 +19339,7 @@
 "score": 26,
 "extra": {
 "github": "https://github.com/SLAI-AITP-Team/VisualFD-27K",
-"stars": 24,
+"stars": 27,
 "comments": 2
 }
 },
@@ -19368,7 +19384,7 @@
 "alt_url": "https://arxiv.org/abs/2612.46746",
 "date": "2026-12-30",
 "summary": "In multi-turn agent training, short actions alternate with long tool outputs. Only 9--15% of positions contribute to the loss in two agent corpora, yet later predictions can depend on the entire preceding context.",
-"score": 16,
+"score": 18,
 "extra": {
 "github": "https://github.com/ACEEE-1222/LossSlice",
 "stars": 11,
@@ -19432,11 +19448,11 @@
 "alt_url": "https://arxiv.org/abs/2612.46915",
 "date": "2026-12-30",
 "summary": "Reasoning models spend substantial compute on long chains of thought yet freeze their input key-value cache after prefill, reading the prompt only once. Across four reasoning models, adding candidate facts cuts multi-hop accuracy by 10.4-24.0 percentage point…",
-"score": 2,
+"score": 3,
 "extra": {
 "github": "https://github.com/Frevor/think-long-read-once",
 "stars": 3,
-"comments": 5
+"comments": 6
 }
 },
 "paper-2612.46990": {
@@ -19467,7 +19483,7 @@
 "score": 8,
 "extra": {
 "github": "https://github.com/PwP-360/PwP",
-"stars": 8,
+"stars": 12,
 "comments": 2
 }
 },
@@ -19496,7 +19512,7 @@
 "alt_url": "https://arxiv.org/abs/2612.47064",
 "date": "2026-12-30",
 "summary": "Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language (GLSL).",
-"score": 1,
+"score": 2,
 "extra": {
 "github": "https://github.com/x66ccff/code-world-formulas",
 "stars": 0,
@@ -19531,7 +19547,7 @@
 "score": 23,
 "extra": {
 "github": "https://github.com/Sphere-AI-Lab/PixelWorld",
-"stars": 45,
+"stars": 47,
 "comments": 5
 }
 },
@@ -19544,10 +19560,10 @@
 "alt_url": "https://arxiv.org/abs/2612.47164",
 "date": "2026-12-31",
 "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning.",
-"score": 108,
+"score": 119,
 "extra": {
 "github": "https://github.com/worv-ai/WoRV-0",
-"stars": 9,
+"stars": 11,
 "comments": 3
 }
 },
@@ -19563,7 +19579,7 @@
 "score": 14,
 "extra": {
 "github": "https://github.com/TencentARC/WorldBind",
-"stars": 7,
+"stars": 14,
 "comments": 2
 }
 },
@@ -19576,10 +19592,10 @@
 "alt_url": "https://arxiv.org/abs/2612.47191",
 "date": "2026-12-31",
 "summary": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation.",
-"score": 37,
+"score": 39,
 "extra": {
 "github": "https://github.com/luo0207/PreciseGen",
-"stars": 26,
+"stars": 27,
 "comments": 3
 }
 },
@@ -19592,7 +19608,7 @@
 "alt_url": "https://arxiv.org/abs/2612.47240",
 "date": "2026-12-31",
 "summary": "We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token.",
-"score": 10,
+"score": 13,
 "extra": {
 "github": "",
 "stars": 0,
@@ -19608,7 +19624,7 @@
 "alt_url": "https://arxiv.org/abs/2612.47551",
 "date": "2026-12-31",
 "summary": "Searching for a cheaper plan can consume the budget needed to execute it. DECAF coordinates three decisions on a plan graph under one budget.",
-"score": 3,
+"score": 4,
 "extra": {
 "github": "",
 "stars": 0,
@@ -19640,11 +19656,11 @@
 "alt_url": "https://arxiv.org/abs/2612.47620",
 "date": "2026-12-31",
 "summary": "Modern healthcare generates vast amounts of heterogeneous clinical data, yet integrating these data into unified patient representations that generalize across clinical tasks remains a fundamental challenge.",
-"score": 65,
+"score": 69,
 "extra": {
 "github": "",
 "stars": 0,
-"comments": 2
+"comments": 3
 }
 },
 "paper-2612.47693": {
@@ -19659,7 +19675,7 @@
 "score": 0,
 "extra": {
 "github": "https://github.com/dqj5182/ByteHand_RELEASE",
-"stars": 6,
+"stars": 8,
 "comments": 2
 }
 },
@@ -19672,7 +19688,7 @@
 "alt_url": "https://arxiv.org/abs/2612.47699",
 "date": "2026-12-31",
 "summary": "A transcript records what was said but may not identify the speaker. A robot action can be ambiguous without its coordinate frame.",
-"score": 3,
+"score": 4,
 "extra": {
 "github": "",
 "stars": 0,
@@ -19688,10 +19704,10 @@
 "alt_url": "https://arxiv.org/abs/2612.47762",
 "date": "2026-12-31",
 "summary": "Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive.",
-"score": 0,
+"score": 1,
 "extra": {
 "github": "https://github.com/dofiavatar/dofiavatar.github.io",
-"stars": 14,
+"stars": 16,
 "comments": 2
 }
 },
@@ -19720,7 +19736,7 @@
 "alt_url": "https://arxiv.org/abs/2612.47800",
 "date": "2026-12-31",
 "summary": "Complex robotic manipulation requires interpreting visual scenes and reasoning over physical interactions whose consequences compound across steps, yet existing benchmarks largely focus on short-horizon skills where actions remain weakly coupled.",
-"score": 4,
+"score": 5,
 "extra": {
 "github": "https://github.com/tower-benchmark/TOWER",
 "stars": 5,
@@ -19739,7 +19755,7 @@
 "score": 10,
 "extra": {
 "github": "https://github.com/YesianRohn/ocr-without-neural-nets",
-"stars": 28,
+"stars": 75,
 "comments": 2
 }
 },
@@ -19752,7 +19768,7 @@
 "alt_url": "https://arxiv.org/abs/2612.48085",
 "date": "2026-12-31",
 "summary": "Scaling generalist world action models (WAMs) has outgrown robot teleoperation alone, making public human, handheld, and robotic videos a compelling foundation.",
-"score": 11,
+"score": 12,
 "extra": {
 "github": "",
 "stars": 0,
@@ -19784,11 +19800,11 @@
 "alt_url": "https://arxiv.org/abs/2612.48191",
 "date": "2026-12-31",
 "summary": "Heterogeneous catalyst discovery depends on activation barriers across thermodynamically exposed facets and competing active sites, yet computational kinetics remains split between slow trajectory searches and fast, structure-free barrier regressors.",
-"score": 1,
+"score": 5,
 "extra": {
 "github": "https://github.com/littlepeachs/CatPass",
-"stars": 0,
-"comments": 1
+"stars": 2,
+"comments": 2
 }
 },
 "paper-2612.48479": {
@@ -19800,10 +19816,10 @@
 "alt_url": "https://arxiv.org/abs/2612.48479",
 "date": "2026-12-31",
 "summary": "Diffusion models have primarily scaled along two axes: increasing the number of model estimations and increasing the capacity of the denoiser.",
-"score": 23,
+"score": 27,
 "extra": {
 "github": "https://github.com/cosmosjhj/R-DiT",
-"stars": 4,
+"stars": 5,
 "comments": 2
 }
 },
@@ -19816,7 +19832,7 @@
 "alt_url": "https://arxiv.org/abs/2612.48633",
 "date": "2026-12-31",
 "summary": "We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone.",
-"score": 43,
+"score": 46,
 "extra": {
 "github": "",
 "stars": 0,
@@ -19832,7 +19848,7 @@
 "alt_url": "https://arxiv.org/abs/2612.48731",
 "date": "2026-12-31",
 "summary": "Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training.",
-"score": 14,
+"score": 15,
 "extra": {
 "github": "",
 "stars": 0,
@@ -19851,7 +19867,7 @@
 "score": 7,
 "extra": {
 "github": "https://github.com/onevfall/CineLong",
-"stars": 8,
+"stars": 9,
 "comments": 2
 }
 },
@@ -19864,11 +19880,11 @@
 "alt_url": "https://arxiv.org/abs/2612.48821",
 "date": "2026-12-31",
 "summary": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution.",
-"score": 48,
+"score": 80,
 "extra": {
 "github": "https://github.com/Accio-org/SkyCUA",
-"stars": 78,
-"comments": 2
+"stars": 846,
+"comments": 3
 }
 },
 "paper-2612.48898": {
@@ -19883,7 +19899,7 @@
 "score": 7,
 "extra": {
 "github": "https://github.com/NoeFlandre/PAMPA",
-"stars": 2,
+"stars": 4,
 "comments": 2
 }
 },
@@ -19896,10 +19912,10 @@
 "alt_url": "https://arxiv.org/abs/2612.48994",
 "date": "2026-12-31",
 "summary": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored.",
-"score": 93,
+"score": 107,
 "extra": {
 "github": "https://github.com/NJU-LINK/OmniALE",
-"stars": 16,
+"stars": 17,
 "comments": 2
 }
 },
@@ -19912,11 +19928,11 @@
 "alt_url": "https://arxiv.org/abs/2612.49042",
 "date": "2026-12-31",
 "summary": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu.",
-"score": 0,
+"score": 1,
 "extra": {
 "github": "https://github.com/ZihanChen1995/asking-or-confirming",
 "stars": 0,
-"comments": 2
+"comments": 3
 }
 },
 "paper-2612.49053": {

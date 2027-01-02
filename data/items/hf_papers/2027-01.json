@@ -1,0 +1,338 @@
+{
+"paper-2609.37656": {
+"id": "paper-2609.37656",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+"url": "https://huggingface.co/papers/2609.37656",
+"alt_url": "https://arxiv.org/abs/2609.37656",
+"date": "2027-01-01",
+"summary": "Large vision-language models (LVLMs) exhibit strong reasoning capabilities, yet the visual and textual evidence supporting the generated responses remains difficult to identify.",
+"score": 2,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 2
+}
+},
+"paper-2612.36489": {
+"id": "paper-2612.36489",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",
+"url": "https://huggingface.co/papers/2612.36489",
+"alt_url": "https://arxiv.org/abs/2612.36489",
+"date": "2027-01-01",
+"summary": "Imitation-learning datasets record whether a demonstration succeeded, not whether that success holds if the object becomes slightly heavier or contact more slippery.",
+"score": 0,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 1
+}
+},
+"paper-2612.39189": {
+"id": "paper-2612.39189",
+"source": "hf_papers",
+"kind": "paper",
+"title": "MetaEnv: Learning to Build an Agent-Native World",
+"url": "https://huggingface.co/papers/2612.39189",
+"alt_url": "https://arxiv.org/abs/2612.39189",
+"date": "2027-01-01",
+"summary": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents.",
+"score": 27,
+"extra": {
+"github": "https://github.com/Violet24K/MetaEnv",
+"stars": 0,
+"comments": 2
+}
+},
+"paper-2612.41929": {
+"id": "paper-2612.41929",
+"source": "hf_papers",
+"kind": "paper",
+"title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+"url": "https://huggingface.co/papers/2612.41929",
+"alt_url": "https://arxiv.org/abs/2612.41929",
+"date": "2027-01-01",
+"summary": "Semantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critical challenges such as excessive storage overhead and limited transmission bandwidth.",
+"score": 0,
+"extra": {
+"github": "https://github.com/CCSunrain/ACGaussian",
+"stars": 2,
+"comments": 2
+}
+},
+"paper-2612.43762": {
+"id": "paper-2612.43762",
+"source": "hf_papers",
+"kind": "paper",
+"title": "In Search of Lost Consistency in Dataset Distillation",
+"url": "https://huggingface.co/papers/2612.43762",
+"alt_url": "https://arxiv.org/abs/2612.43762",
+"date": "2027-01-01",
+"summary": "Dataset Distillation (DD) condenses large datasets into compact synthetic ones, promising comparable performance at a fraction of the training cost.",
+"score": 3,
+"extra": {
+"github": "https://github.com/Namelessness5/datadistillbed",
+"stars": 3,
+"comments": 2
+}
+},
+"paper-2612.44359": {
+"id": "paper-2612.44359",
+"source": "hf_papers",
+"kind": "paper",
+"title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+"url": "https://huggingface.co/papers/2612.44359",
+"alt_url": "https://arxiv.org/abs/2612.44359",
+"date": "2027-01-01",
+"summary": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge.",
+"score": 21,
+"extra": {
+"github": "https://github.com/NJUNLP/webProgramBench",
+"stars": 20,
+"comments": 5
+}
+},
+"paper-2612.47348": {
+"id": "paper-2612.47348",
+"source": "hf_papers",
+"kind": "paper",
+"title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+"url": "https://huggingface.co/papers/2612.47348",
+"alt_url": "https://arxiv.org/abs/2612.47348",
+"date": "2027-01-01",
+"summary": "Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery?",
+"score": 3,
+"extra": {
+"github": "https://github.com/chenyuen0103/causalmix-benchmark",
+"stars": 1,
+"comments": 2
+}
+},
+"paper-2612.47860": {
+"id": "paper-2612.47860",
+"source": "hf_papers",
+"kind": "paper",
+"title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+"url": "https://huggingface.co/papers/2612.47860",
+"alt_url": "https://arxiv.org/abs/2612.47860",
+"date": "2027-01-01",
+"summary": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly.",
+"score": 3,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 2
+}
+},
+"paper-2612.47935": {
+"id": "paper-2612.47935",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+"url": "https://huggingface.co/papers/2612.47935",
+"alt_url": "https://arxiv.org/abs/2612.47935",
+"date": "2027-01-01",
+"summary": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly.",
+"score": 13,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 2
+}
+},
+"paper-2612.48018": {
+"id": "paper-2612.48018",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+"url": "https://huggingface.co/papers/2612.48018",
+"alt_url": "https://arxiv.org/abs/2612.48018",
+"date": "2027-01-01",
+"summary": "When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and prompting barely helps.",
+"score": 0,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 2
+}
+},
+"paper-2612.48314": {
+"id": "paper-2612.48314",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Compiling Omni-Modality via Unified Programmatic Representation",
+"url": "https://huggingface.co/papers/2612.48314",
+"alt_url": "https://arxiv.org/abs/2612.48314",
+"date": "2027-01-01",
+"summary": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities.",
+"score": 9,
+"extra": {
+"github": "https://github.com/Omni-Galaxies/UniPR",
+"stars": 2,
+"comments": 2
+}
+},
+"paper-2612.48539": {
+"id": "paper-2612.48539",
+"source": "hf_papers",
+"kind": "paper",
+"title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+"url": "https://huggingface.co/papers/2612.48539",
+"alt_url": "https://arxiv.org/abs/2612.48539",
+"date": "2027-01-01",
+"summary": "Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail closed models in geometric accuracy.",
+"score": 1,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 3
+}
+},
+"paper-2612.49288": {
+"id": "paper-2612.49288",
+"source": "hf_papers",
+"kind": "paper",
+"title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+"url": "https://huggingface.co/papers/2612.49288",
+"alt_url": "https://arxiv.org/abs/2612.49288",
+"date": "2027-01-01",
+"summary": "Procedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them requires substantial expertise.",
+"score": 1,
+"extra": {
+"github": "https://github.com/iamNCJ/MatDuet",
+"stars": 88,
+"comments": 2
+}
+},
+"paper-2612.49296": {
+"id": "paper-2612.49296",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+"url": "https://huggingface.co/papers/2612.49296",
+"alt_url": "https://arxiv.org/abs/2612.49296",
+"date": "2027-01-01",
+"summary": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions.",
+"score": 9,
+"extra": {
+"github": "https://github.com/Zanue/Dropout-Forcing",
+"stars": 10,
+"comments": 2
+}
+},
+"paper-2612.49350": {
+"id": "paper-2612.49350",
+"source": "hf_papers",
+"kind": "paper",
+"title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
+"url": "https://huggingface.co/papers/2612.49350",
+"alt_url": "https://arxiv.org/abs/2612.49350",
+"date": "2027-01-01",
+"summary": "DINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images.",
+"score": 1,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 2
+}
+},
+"paper-2612.49429": {
+"id": "paper-2612.49429",
+"source": "hf_papers",
+"kind": "paper",
+"title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+"url": "https://huggingface.co/papers/2612.49429",
+"alt_url": "https://arxiv.org/abs/2612.49429",
+"date": "2027-01-01",
+"summary": "We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26.",
+"score": 2,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 2
+}
+},
+"paper-2612.49973": {
+"id": "paper-2612.49973",
+"source": "hf_papers",
+"kind": "paper",
+"title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+"url": "https://huggingface.co/papers/2612.49973",
+"alt_url": "https://arxiv.org/abs/2612.49973",
+"date": "2027-01-01",
+"summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor.",
+"score": 23,
+"extra": {
+"github": "https://github.com/SlowGuess/Abforge",
+"stars": 0,
+"comments": 2
+}
+},
+"paper-2612.50249": {
+"id": "paper-2612.50249",
+"source": "hf_papers",
+"kind": "paper",
+"title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+"url": "https://huggingface.co/papers/2612.50249",
+"alt_url": "https://arxiv.org/abs/2612.50249",
+"date": "2027-01-01",
+"summary": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct.",
+"score": 2,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 2
+}
+},
+"paper-2612.51060": {
+"id": "paper-2612.51060",
+"source": "hf_papers",
+"kind": "paper",
+"title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+"url": "https://huggingface.co/papers/2612.51060",
+"alt_url": "https://arxiv.org/abs/2612.51060",
+"date": "2027-01-01",
+"summary": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools.",
+"score": 2,
+"extra": {
+"github": "https://github.com/Skyress1/ARM-FAT",
+"stars": 1,
+"comments": 2
+}
+},
+"paper-2612.51119": {
+"id": "paper-2612.51119",
+"source": "hf_papers",
+"kind": "paper",
+"title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+"url": "https://huggingface.co/papers/2612.51119",
+"alt_url": "https://arxiv.org/abs/2612.51119",
+"date": "2027-01-01",
+"summary": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points.",
+"score": 4,
+"extra": {
+"github": "",
+"stars": 0,
+"comments": 2
+}
+},
+"paper-2612.51192": {
+"id": "paper-2612.51192",
+"source": "hf_papers",
+"kind": "paper",
+"title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+"url": "https://huggingface.co/papers/2612.51192",
+"alt_url": "https://arxiv.org/abs/2612.51192",
+"date": "2027-01-01",
+"summary": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks.",
+"score": 34,
+"extra": {
+"github": "https://github.com/jyzhang1208/DreamOne",
+"stars": 3,
+"comments": 3
+}
+}
+}
